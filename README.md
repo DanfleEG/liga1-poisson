@@ -15,7 +15,7 @@ Se modelan los goles por partido del equipo local y del visitante en la fase reg
 
 ## Estructura
 ```
-data/raw/          datos originales (FootyStats), sin modificar
+data/raw/          respuestas crudas de la API, sin modificar
 data/processed/    datos limpios
 notebooks/         01_limpieza → 06_altura
 src/liga1/         funciones reutilizables
@@ -33,7 +33,7 @@ make informe      # compila informe/main.pdf (requiere LaTeX con latexmk y biber
 Toda simulación usa la semilla `2026`. Todas las cifras, tablas y figuras del informe se generan desde el código.
 
 ## Datos
-Partidos de la Primera División del Perú descargados de [FootyStats](https://footystats.org/peru/primera-division/datasets) (Match CSV por temporada).
+Partidos de la Liga 1 peruana descargados de la API gratuita de [TheSportsDB](https://www.thesportsdb.com) (liga 4688) con `src/descarga_datos.py`. La API pública de ESPN se usó como verificación cruzada.
 
 ## Autores
 - Danilo David Estrella Guerra
