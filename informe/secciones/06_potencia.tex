@@ -7,23 +7,15 @@ La potencia de una prueba es la probabilidad de rechazar $H_0$ cuando la alterna
 \end{equation}
 El cálculo se verificó con una aproximación normal y por simulación: para cada escenario se generaron \simB{} muestras de $n$ partidos con goles Poisson (semilla 2026) y se registró la proporción de rechazos.
 
-La Tabla~\ref{tab:potencia} y la Figura~\ref{fig:potencia} muestran los resultados. Con los \nPartidos{} partidos de la muestra, la potencia para detectar una diferencia de 0.2 goles es \potDeltaDos{} y para 0.3 goles es prácticamente 1. Con un solo torneo (153 partidos) la potencia para 0.2 goles baja a \potDeltaDosTorneo{}. Para alcanzar una potencia del 80\% se necesitan \nOchentaDeltaDos{} partidos si $\delta = 0.2$ (algo más de una temporada), \nOchentaDeltaTres{} si $\delta = 0.3$ (un torneo) y \nOchentaDeltaCinco{} si $\delta = 0.5$. Una diferencia de apenas 0.1 goles exigiría \nOchentaDeltaUno{} partidos, unas cuatro temporadas.
+La Tabla~\ref{tab:potencia} y la Figura~\ref{fig:potencia} muestran los resultados. Con los \nPartidos{} partidos de la muestra, la potencia para detectar una diferencia de 0.2 goles es \potDeltaDos{} y para 0.3 goles es prácticamente 1. Con un solo torneo (153 partidos) la potencia para 0.2 goles baja a \potDeltaDosTorneo{}. Para alcanzar una potencia del 80\% se necesitan \nOchentaDeltaDos{} partidos si $\delta = 0.2$ (algo más de una temporada), \nOchentaDeltaTres{} si $\delta = 0.3$ (un torneo) y \nOchentaDeltaCinco{} si $\delta = 0.5$. Una diferencia de apenas 0.1 goles exigiría \nOchentaDeltaUno{} partidos, más del doble de toda la muestra.
 
 Bajo $H_0$ la probabilidad de rechazo con $n = \nPartidos$ es \tamanoReal{} (simulada: \tamanoRealSim), menor que el nivel nominal de 0.05: por ser discreta, la prueba exacta es ligeramente conservadora.
 
-\begin{table}[htbp]
-  \caption{Potencia de la prueba binomial condicional según la diferencia real y el número de partidos}
-  \label{tab:potencia}
-  \centering
-  \input{../tables/tab_potencia.tex}
-  \tablenote{Prueba unilateral con $\alpha = 0.05$ y $\lamV = \lambdaVDiseno$. Las columnas 153, 306 y \nPartidos{} dan la potencia exacta para un torneo, una temporada y la muestra completa; \enquote{sim.} es la potencia simulada con \simB{} réplicas. La última columna es el número de partidos necesario para una potencia del 80\%.}
-\end{table}
-
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
   \caption{Curvas de potencia de la prueba binomial condicional}
   \label{fig:potencia}
   \centering
-  \includegraphics[width=0.9\linewidth]{curva_potencia.pdf}
+  \includegraphics[width=0.75\linewidth]{curva_potencia.pdf}
   \figurenote{Líneas: potencia exacta. Puntos: potencia simulada con \simB{} réplicas por escenario y semilla 2026. La línea discontinua marca una potencia de 0.80 y la punteada el nivel de significancia.}
 \end{figure}
 

@@ -12,7 +12,7 @@ donde $\chi^2_{q,\,\nu}$ es el cuantil $q$ de una ji cuadrado con $\nu$ grados d
 
 Con $n = \nPartidos$ los tres métodos coinciden hasta la segunda cifra decimal (Tabla~\ref{tab:ic}). Con una confianza del 95\%, el local anota entre \icExactoLocalLI{} y \icExactoLocalLS{} goles por partido y el visitante entre \icExactoVisitanteLI{} y \icExactoVisitanteLS{}. Los intervalos no se superponen.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Intervalos de confianza al 95\% para las tasas de goles por partido}
   \label{tab:ic}
   \centering
@@ -42,7 +42,7 @@ Para la alternativa unilateral se usa la raíz con signo $r = \operatorname{sign
 
 Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo partido son independientes. La prueba pareada no lo requiere: con $D_i = X_i - Y_i$, el teorema del límite central da $Z = \bar D/(S_D/\sqrt{n}) \overset{a}{\sim} N(0,1)$ bajo $H_0$, y el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{0.975}\, S_D/\sqrt{n}$. Se obtuvo $Z = \parZ$ (\pPareada) y el intervalo al 95\% $[\icDifLI,\ \icDifLS]$. El intervalo de Wald que supone independencia, $[\icDifIndLI,\ \icDifIndLS]$, es casi idéntico, lo que confirma que la dependencia dentro del partido es despreciable. La Tabla~\ref{tab:pruebas} resume las tres pruebas.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Pruebas de $H_0: \lamL = \lamV$ frente a $H_1: \lamL > \lamV$}
   \label{tab:pruebas}
   \centering
@@ -55,15 +55,6 @@ Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo pa
 
 Se repitieron las pruebas excluyendo los \nPartidosBinacional{} partidos de Deportivo Binacional, el 12 a 0 de Sporting Cristal y ambos a la vez (Tabla~\ref{tab:sensibilidad}). La razón estimada se mueve entre \razonMinSens{} y \razonMaxSens{} y todos los valores $p$ siguen por debajo de 0.001, en la binomial y en la pareada. Las conclusiones no dependen de esas decisiones de limpieza.
 
-\begin{table}[htbp]
-  \caption{Sensibilidad de los resultados a la exclusión de observaciones particulares}
-  \label{tab:sensibilidad}
-  \centering
-  \small
-  \input{../tables/tab_sensibilidad.tex}
-  \tablenote{El intervalo de la diferencia es el de la prueba pareada. Los valores $p$ de la prueba pareada también son menores que 0.001 en los cuatro escenarios.}
-\end{table}
-
 \subsection{Extensión: el efecto de la altura}
 \label{sec:altura}
 
@@ -71,7 +62,7 @@ Cada partido se clasificó según la altitud de la ciudad donde el local juega h
 
 La ventaja de local existe en ambos grupos (Tabla~\ref{tab:altura}), pero es menor en altura: la razón es \razonAltura{} en altura y \razonLlano{} en llano, y $\hat\rho = \rhoAltura$ con intervalo al 95\% $[\rhoLI,\ \rhoLS]$. La prueba unilateral no rechaza $H_0$ (\pFisherAltura). Aunque la prueba bilateral de razón de verosimilitud sí detecta una diferencia en sentido opuesto ($G = \GAltura$, \pGAltura), ese resultado no responde a la hipótesis planteada y debe leerse como exploratorio. La diferencia proviene sobre todo del visitante, que anota \razonTasaVisitaAltLlano{} veces más goles en altura que en llano (\pTasaVisitaAltLlano), mientras que la tasa del local apenas cambia (\pTasaLocalAltLlano; Figura~\ref{fig:altura}).
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Ventaja de local según la altitud de la sede}
   \label{tab:altura}
   \centering
@@ -80,22 +71,13 @@ La ventaja de local existe en ambos grupos (Tabla~\ref{tab:altura}), pero es men
   \tablenote{Altura: sede del local a \umbralAltura{} m s.\,n.\,m. o más. El intervalo de la razón proviene del intervalo exacto de Clopper y Pearson y el de la diferencia, de la prueba pareada.}
 \end{table}
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
   \caption{Goles por partido del local y del visitante según la altitud de la sede}
   \label{fig:altura}
   \centering
-  \includegraphics[width=0.85\linewidth]{altura.pdf}
+  \includegraphics[width=0.72\linewidth]{altura.pdf}
   \figurenote{Puntos: estimaciones de máxima verosimilitud. Barras: intervalos exactos al 95\%.}
 \end{figure}
 
 Este patrón tiene una explicación plausible que no involucra la altitud. Los tres clubes con mayor rendimiento de la liga (Alianza Lima, Universitario y Sporting Cristal) juegan en Lima, de modo que el grupo de llano concentra las victorias amplias de equipos fuertes ante rivales más débiles, mientras que esos mismos equipos anotan con frecuencia cuando visitan la sierra. Al excluir sus partidos, $\hat\rho$ sube a \rhoSinGrandes{} con intervalo \rhoSinGrandesIC, que contiene al 1 (Tabla~\ref{tab:alturasens}). Con un umbral de 2000 m tampoco hay diferencia significativa ($\hat\rho = \rhoUmbralDosMil$, intervalo \rhoUmbralDosMilIC). En conclusión, no hay evidencia de que jugar en altura aumente la ventaja de local en la Liga~1; la diferencia aparente se explica mejor por la distinta calidad de los equipos de cada grupo.
 
-\begin{table}[htbp]
-  \caption{Sensibilidad de la comparación entre altura y llano}
-  \label{tab:alturasens}
-  \centering
-  \small
-  \setlength{\tabcolsep}{4pt}
-  \input{../tables/tab_altura_sensibilidad.tex}
-  \tablenote{Razón: $T_L/T_V$ en cada grupo. \enquote{Sin los tres grandes} excluye los partidos de Alianza Lima, Universitario y Sporting Cristal. $\hat\rho$: razón en altura dividida entre la razón en llano. Valor $p$ unilateral de la prueba exacta de Fisher para $H_1: \rho > 1$.}
-\end{table}

@@ -17,9 +17,14 @@
 \usepackage{siunitx}
 \sisetup{output-decimal-marker={.}, group-separator={\,}}
 
+% --- Interlineado: 1.5 para respetar el límite de 8 a 12 páginas del cuerpo
+\usepackage{setspace}
+\AtBeginDocument{\setstretch{1.5}}
+
 % --- Tablas, figuras y código -----------------------------------------
 \usepackage{booktabs}
 \usepackage{threeparttable}
+\usepackage{float}
 \usepackage{graphicx}
 \graphicspath{{../figures/}}
 \usepackage{xcolor}
@@ -78,7 +83,7 @@
 \professor{Prof.\ Bullón}
 \duedate{1 de diciembre de 2026}
 
-\abstract{\pendiente{resumen de 150 a 250 palabras, se redacta al final con los resultados del código}}
+\abstract{Se estudió la ventaja de local en la Liga~1 peruana modelando los goles por partido del local y del visitante como variables Poisson. Con \nPartidos{} partidos de fase regular de las temporadas 2024 y 2025, descargados de TheSportsDB, se verificaron los supuestos del modelo (índice de dispersión, bondad de ajuste, independencia y estabilidad entre temporadas) y se estimaron las tasas por máxima verosimilitud: \lambdaLocal{} goles por partido para el local y \lambdaVisitante{} para el visitante. La prueba binomial condicional exacta rechazó la igualdad de tasas a favor del local (\pBinom), resultado que confirmaron la prueba de razón de verosimilitud y una prueba pareada que no supone independencia dentro del partido. El local anota entre \icDifLI{} y \icDifLS{} goles más por partido (intervalo de confianza al 95\%), y su tasa equivale a entre \icRazonLI{} y \icRazonLS{} veces la del visitante. El análisis de potencia mostró que una ventaja de 0.3 goles es detectable con un solo torneo. Como extensión se comparó la ventaja en estadios por encima y por debajo de \umbralAltura{} m s.\,n.\,m.; no se encontró evidencia de que sea mayor en altura, y la diferencia aparente en sentido contrario desaparece al excluir a los tres clubes limeños de mayor rendimiento.}
 \keywords{distribución Poisson, máxima verosimilitud, prueba binomial condicional, ventaja de local, fútbol peruano}
 
 \begin{document}
@@ -96,6 +101,7 @@
 \printbibliography
 
 \appendix
+\input{secciones/anexo_tablas}
 \input{secciones/anexo_codigo}
 
 \end{document}

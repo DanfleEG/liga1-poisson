@@ -1,0 +1,48 @@
+% Apéndice A: tablas complementarias (no cuentan dentro de las 8 a 12 páginas del cuerpo)
+\section{Tablas complementarias}
+\label{anexo:tablas}
+
+Este apéndice reúne tablas de respaldo citadas en el cuerpo del informe: los registros excluidos durante la limpieza, la comparación de tasas entre temporadas y torneos, los análisis de sensibilidad y el detalle del análisis de potencia.
+
+\begin{table}[H]
+  \caption{Registros excluidos de la muestra}
+  \label{tab:exclusiones}
+  \centering
+  \input{../tables/tab_exclusiones.tex}
+  \tablenote{Todos los registros excluidos corresponden a la temporada 2025.}
+\end{table}
+
+\begin{table}[H]
+  \caption{Comparación de las tasas de goles entre temporadas y entre torneos}
+  \label{tab:estabilidad}
+  \centering
+  \input{../tables/tab_estabilidad.tex}
+  \tablenote{La tasa A corresponde al primer grupo de la comparación y la tasa B al segundo. Valor $p$ bilateral de la prueba binomial condicional exacta.}
+\end{table}
+
+\begin{table}[H]
+  \caption{Sensibilidad de los resultados a la exclusión de observaciones particulares}
+  \label{tab:sensibilidad}
+  \centering
+  \small
+  \input{../tables/tab_sensibilidad.tex}
+  \tablenote{El intervalo de la diferencia es el de la prueba pareada. Los valores $p$ de la prueba pareada también son menores que 0.001 en los cuatro escenarios.}
+\end{table}
+
+\begin{table}[H]
+  \caption{Sensibilidad de la comparación entre altura y llano}
+  \label{tab:alturasens}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \input{../tables/tab_altura_sensibilidad.tex}
+  \tablenote{Razón: $T_L/T_V$ en cada grupo. \enquote{Sin los tres grandes} excluye los partidos de Alianza Lima, Universitario y Sporting Cristal. $\hat\rho$: razón en altura dividida entre la razón en llano. Valor $p$ unilateral de la prueba exacta de Fisher para $H_1: \rho > 1$.}
+\end{table}
+
+\begin{table}[H]
+  \caption{Potencia de la prueba binomial condicional según la diferencia real y el número de partidos}
+  \label{tab:potencia}
+  \centering
+  \input{../tables/tab_potencia.tex}
+  \tablenote{Prueba unilateral con $\alpha = 0.05$ y $\lamV = \lambdaVDiseno$. Las columnas 153, 306 y \nPartidos{} dan la potencia exacta para un torneo, una temporada y la muestra completa; \enquote{sim.} es la potencia simulada con \simB{} réplicas. La última columna es el número de partidos necesario para una potencia del 80\%.}
+\end{table}

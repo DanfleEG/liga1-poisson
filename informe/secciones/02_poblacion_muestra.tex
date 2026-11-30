@@ -9,7 +9,7 @@ Los datos se obtuvieron de la interfaz de programación gratuita de TheSportsDB 
 
 Dos decisiones merecen mención. Primero, como la fuente numera las fechas de forma común para ambos torneos, cada partido se asignó al Apertura o al Clausura según fuera el primer o el segundo enfrentamiento del par de equipos en la temporada. Segundo, Deportivo Binacional fue descalificado durante el Clausura 2025; se conservaron sus \nPartidosBinacional{} partidos efectivamente jugados (\nPartidosBinacionalClausura{} de ellos en el Clausura), porque sus goles ocurrieron en condiciones normales de juego. En la sección \textit{\nameref{sec:pruebas}} se examina si excluirlos altera las conclusiones.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Partidos de fase regular incluidos en la muestra}
   \label{tab:muestra}
   \centering
@@ -17,22 +17,6 @@ Dos decisiones merecen mención. Primero, como la fuente numera las fechas de fo
   \tablenote{Elaboración propia con datos de TheSportsDB. En el Clausura 2025 Deportivo Binacional solo jugó \nPartidosBinacionalClausura{} partidos antes de su descalificación.}
 \end{table}
 
-\begin{table}[htbp]
-  \caption{Registros excluidos de la muestra}
-  \label{tab:exclusiones}
-  \centering
-  \input{../tables/tab_exclusiones.tex}
-  \tablenote{Todos los registros excluidos corresponden a la temporada 2025.}
-\end{table}
+\subsection{Variables, modelo y parámetros}
 
-\subsection{Variables y modelo}
-
-Para el partido $i = 1, \dots, n$ se definen $X_i$, los goles del equipo local, y $Y_i$, los goles del visitante. Se asume que
-\begin{equation}
-  X_i \sim \Pois(\lamL), \qquad Y_i \sim \Pois(\lamV),
-\end{equation}
-con observaciones independientes entre partidos.
-
-\subsection{Parámetros de interés}
-
-Los parámetros de interés son $\lamL$, $\lamV$, la diferencia $\lamL - \lamV$ (goles adicionales por partido a favor del local) y la razón $\lamL/\lamV$.
+Para el partido $i = 1, \dots, n$ se definen $X_i$, los goles del equipo local, e $Y_i$, los goles del visitante, y se asume que $X_i \sim \Pois(\lamL)$ e $Y_i \sim \Pois(\lamV)$, con observaciones independientes entre partidos. Los parámetros de interés son $\lamL$, $\lamV$, la diferencia $\lamL - \lamV$ (goles adicionales por partido a favor del local) y la razón $\lamL/\lamV$.

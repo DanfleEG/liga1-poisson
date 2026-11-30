@@ -6,7 +6,7 @@
 
 En los \nPartidos{} partidos el local anotó en promedio \mediaLocal{} goles y el visitante \mediaVisitante{} (Tabla~\ref{tab:descriptivos}). El local ganó el \pctGanaLocal\% de los partidos, el \pctEmpate\% terminó empatado y el visitante ganó el \pctGanaVisitante\%. El valor más extremo es la victoria de Sporting Cristal por 12 a 0 como visitante ante Unión Comercio en el Clausura 2024, resultado que se confirmó con una segunda fuente y que se conserva en la muestra.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Estadísticos descriptivos de los goles por partido}
   \label{tab:descriptivos}
   \centering
@@ -16,11 +16,11 @@ En los \nPartidos{} partidos el local anotó en promedio \mediaLocal{} goles y e
 
 La Figura~\ref{fig:frecuencias} compara las frecuencias observadas con las esperadas bajo una Poisson con $\lambda$ igual a la media muestral. En el local el ajuste es muy cercano en todas las categorías. En el visitante hay algo más de partidos con cero y dos goles, y menos con uno y tres, de lo que predice el modelo.
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
   \caption{Goles anotados por el local y el visitante: frecuencias observadas y esperadas bajo el modelo Poisson}
   \label{fig:frecuencias}
   \centering
-  \includegraphics[width=\linewidth]{frecuencias_goles.pdf}
+  \includegraphics[width=0.82\linewidth]{frecuencias_goles.pdf}
   \figurenote{Las frecuencias esperadas son $n \cdot P(X = k)$ con $\hat\lambda = \bar X$. La última categoría acumula cinco o más goles. Elaboración propia con datos de TheSportsDB.}
 \end{figure}
 
@@ -32,7 +32,7 @@ En la distribución Poisson la media y la varianza coinciden. Para detectar sobr
 \end{equation}
 con una prueba bilateral. Además se aplicó la prueba ji cuadrado de bondad de ajuste, agrupando la cola superior hasta que todas las frecuencias esperadas fueran al menos 5; como $\lambda$ se estima con los datos, los grados de libertad son el número de categorías menos dos.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Pruebas del supuesto Poisson: índice de dispersión y bondad de ajuste}
   \label{tab:supuestos}
   \centering
@@ -50,10 +50,3 @@ La prueba principal supone que, dentro de un mismo partido, los goles del local 
 
 Para juntar las dos temporadas y los dos torneos, las tasas no deberían diferir entre ellos. Se compararon con la prueba condicional exacta para dos tasas Poisson: si $T_1 \sim \Pois(n_1\lambda_1)$ y $T_2 \sim \Pois(n_2\lambda_2)$ son independientes, bajo $H_0: \lambda_1 = \lambda_2$ se cumple $T_1 \mid T_1 + T_2 \sim \Bin\!\left(T_1 + T_2,\ n_1/(n_1+n_2)\right)$. Ninguna comparación resulta significativa (Tabla~\ref{tab:estabilidad}), por lo que se trabaja con la muestra combinada.
 
-\begin{table}[htbp]
-  \caption{Comparación de las tasas de goles entre temporadas y entre torneos}
-  \label{tab:estabilidad}
-  \centering
-  \input{../tables/tab_estabilidad.tex}
-  \tablenote{La tasa A corresponde al primer grupo de la comparación y la tasa B al segundo. Valor $p$ bilateral de la prueba binomial condicional exacta.}
-\end{table}

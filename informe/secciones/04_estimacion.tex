@@ -29,7 +29,7 @@ Estas propiedades se comprobaron por simulación con \simB{} muestras de tamaño
 
 En la muestra el local anotó \golesLocal{} goles y el visitante \golesVisitante{}. Las estimaciones se presentan en la Tabla~\ref{tab:estimacion} y la Figura~\ref{fig:logver} muestra las funciones de log-verosimilitud. El local anota en promedio $\hat\lamL - \hat\lamV = \difLambda$ goles más por partido que el visitante, y su tasa equivale a $\hat\lamL/\hat\lamV = \razonLambda$ veces la del visitante; le corresponde una proporción $\hat p = \pHat$ de todos los goles.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
   \caption{Estimaciones de máxima verosimilitud de las tasas de goles por partido}
   \label{tab:estimacion}
   \centering
@@ -37,10 +37,10 @@ En la muestra el local anotó \golesLocal{} goles y el visitante \golesVisitante
   \tablenote{El estimador de momentos coincide con el de máxima verosimilitud. Error estándar estimado $\sqrt{\hat\lambda/n}$, con $n = \nPartidos$.}
 \end{table}
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
   \caption{Log-verosimilitud relativa de las tasas de goles del local y del visitante}
   \label{fig:logver}
   \centering
-  \includegraphics[width=0.9\linewidth]{logverosimilitud.pdf}
+  \includegraphics[width=0.72\linewidth]{logverosimilitud.pdf}
   \figurenote{Se grafica $\ell(\lambda) - \ell(\hat\lambda)$. La línea discontinua en $-\chi^2_{1;\,0.95}/2 \approx -1.92$ delimita el intervalo de verosimilitud al 95\%. Las dos curvas no se superponen en esa región.}
 \end{figure}

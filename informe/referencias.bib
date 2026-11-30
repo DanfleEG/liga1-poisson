@@ -1,5 +1,5 @@
 % Referencias tomadas de la nota S13 03 Datos y fuentes del vault.
-% Pendiente: confirmar volumen y páginas de los artículos antes de la entrega.
+% Volumen, número, páginas y DOI de los artículos verificados en Crossref el 2026-11-29.
 
 @book{casella2002,
   author    = {Casella, George and Berger, Roger L.},
@@ -23,7 +23,8 @@
   volume  = {36},
   number  = {3},
   pages   = {109--118},
-  year    = {1982}
+  year    = {1982},
+  doi     = {10.1111/j.1467-9574.1982.tb00782.x}
 }
 
 @article{dixon1997,
@@ -33,7 +34,8 @@
   volume  = {46},
   number  = {2},
   pages   = {265--280},
-  year    = {1997}
+  year    = {1997},
+  doi     = {10.1111/1467-9876.00065}
 }
 
 @article{pollard1986,
@@ -43,7 +45,8 @@
   volume  = {4},
   number  = {3},
   pages   = {237--248},
-  year    = {1986}
+  year    = {1986},
+  doi     = {10.1080/02640418608732122}
 }
 
 @misc{thesportsdb,
@@ -52,4 +55,20 @@
   year         = {2026},
   howpublished = {\url{https://www.thesportsdb.com/league/4688}},
   note         = {API gratuita v1, consultada el 29 de noviembre de 2026}
+}
+
+@misc{espn,
+  author       = {{ESPN}},
+  title        = {Peruvian Liga 1: marcadores y sedes por mes, temporadas 2024 y 2025},
+  year         = {2026},
+  howpublished = {\url{https://site.api.espn.com/apis/site/v2/sports/soccer/per.1/scoreboard}},
+  note         = {Interfaz pública, consultada el 29 de noviembre de 2026}
+}
+
+@misc{wikipedia,
+  author       = {{Wikipedia}},
+  title        = {Artículos de las ciudades sede de la Liga 1 (recuadro de altitud)},
+  year         = {2026},
+  howpublished = {\url{https://es.wikipedia.org}},
+  note         = {Consultado el 29 de noviembre de 2026; la URL de cada ciudad figura en data/raw/estadios\_altitud.csv}
 }

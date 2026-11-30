@@ -3,12 +3,20 @@
 
 \subsection{Interpretación}
 
-\pendiente{traducción de los resultados a goles por partido y a su significado para el fútbol peruano}
+Los datos respaldan con claridad la existencia de ventaja de local en la Liga~1. En la fase regular de 2024 y 2025 el local anotó en promedio \lambdaLocal{} goles por partido y el visitante \lambdaVisitante{}. La diferencia estimada es de \difLambda{} goles por partido, con un intervalo de confianza al 95\% entre \icDifLI{} y \icDifLS{}; dicho de otro modo, la tasa goleadora del local equivale a entre \icRazonLI{} y \icRazonLS{} veces la del visitante. Si ambos equipos tuvieran la misma capacidad goleadora, cada gol tendría la misma probabilidad de caer de uno u otro lado. Sin embargo, el local se quedó con una proporción \pHat{} de los \NGoles{} goles, y la probabilidad de observar un desequilibrio así por azar es del orden de $\pBinomExp$.
+
+La conclusión no depende de los supuestos de una prueba en particular ni de las decisiones de limpieza, y no se explica por un exceso de potencia: una diferencia como la observada habría sido detectable con un solo torneo.
+
+La extensión sobre la altura no confirma la creencia popular. La ventaja de local existe tanto en altura como en llano, pero no es mayor en la sierra; en los datos brutos incluso parece menor, porque los visitantes anotan más en las ciudades altas. Este patrón desaparece al excluir a los tres clubes limeños de mayor rendimiento, lo que sugiere que refleja diferencias de calidad entre los equipos de cada grupo y no un efecto de la altitud.
 
 \subsection{Limitaciones}
 
-\pendiente{tasa común para todos los equipos y sobredispersión \parencite{maher1982}; posible dependencia entre los goles de un mismo partido \parencite{dixon1997}; cambios de formato, sanciones y partidos a puerta cerrada; asociación frente a causalidad en el efecto de la altura}
+La principal limitación es que el modelo asigna la misma tasa $\lamL$ a todos los locales y la misma $\lamV$ a todos los visitantes, cuando en realidad hay equipos más fuertes y más débiles. Para la pregunta principal esto no invalida la comparación, porque, salvo por los partidos de 2025 que no llegaron a jugarse, cada equipo enfrentó a los mismos rivales una vez de local y otra de visitante, y las pruebas de dispersión y de bondad de ajuste no detectaron problemas salvo por una observación atípica. Para la extensión de altura, en cambio, la heterogeneidad sí importa, como mostró el análisis sin los equipos grandes. Un modelo con parámetros de ataque y defensa por equipo, como el de \textcite{maher1982}, o una regresión de Poisson o binomial negativa con la altitud como covariable, permitiría separar ambos efectos.
+
+En segundo lugar, se supuso independencia entre los goles del local y del visitante dentro de un partido. La correlación observada fue leve y no significativa, y la prueba pareada, que no requiere ese supuesto, dio el mismo resultado; aun así, \textcite{dixon1997} documentan dependencias en marcadores bajos que este análisis no modela. También se supuso independencia entre partidos, lo que ignora rachas, lesiones o cambios de entrenador a lo largo de la temporada.
+
+Respecto a los datos, se usó una sola fuente principal, verificada con ESPN en los casos dudosos, y la altitud se asignó según la sede habitual de cada local, aunque unos pocos partidos se jugaron en sedes alternas. Por último, el estudio es observacional: muestra una asociación entre jugar de local y anotar más, pero no identifica sus causas (el apoyo del público, los viajes, el conocimiento del campo o el arbitraje). En el caso de la altura, la altitud viaja junto con otros factores, como la distancia del viaje y el clima.
 
 \subsection{Conclusiones}
 
-\pendiente{respuesta directa a la pregunta de investigación}
+En la Liga~1 peruana el equipo local anota más goles que el visitante, alrededor de \difLambda{} goles más por partido, y esa diferencia es estadísticamente significativa bajo cualquiera de las pruebas aplicadas. El modelo Poisson describe bien los goles de cada lado. En cambio, no se encontró evidencia de que la ventaja de local sea mayor en los estadios de altura una vez considerada la calidad de los equipos.
