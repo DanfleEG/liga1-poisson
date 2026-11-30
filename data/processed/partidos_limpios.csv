@@ -1,0 +1,635 @@
+id_evento,temporada,torneo,fecha,dia,local,visitante,goles_local,goles_visitante,total_goles,diferencia,estadio
+1934329,2024,Apertura,1,2024-01-26,Universidad Técnica de Cajamarca,Deportivo Garcilaso,1,0,1,1,Estadio Héroes de San Ramón
+1934330,2024,Apertura,1,2024-01-26,Melgar,Cusco FC,2,3,5,-1,
+1934331,2024,Apertura,1,2024-01-27,Sporting Cristal,Asociación Deportiva Tarma,6,2,8,4,Estadio Alberto Gallardo
+1934332,2024,Apertura,1,2024-01-27,Sport Huancayo,Sport Boys,1,0,1,1,Estadio Huancayo
+1934333,2024,Apertura,1,2024-01-27,Cienciano,Comerciantes Unidos,1,0,1,1,Estadio Inca Garcilaso de la Vega
+1934334,2024,Apertura,1,2024-01-28,Atlético Grau,Alianza Atlético,1,1,2,0,
+1934335,2024,Apertura,1,2024-01-28,Carlos A. Mannucci,Universitario,0,4,4,-4,Estadio Mansiche
+1934336,2024,Apertura,1,2024-01-28,Alianza Lima,Universidad César Vallejo,2,1,3,1,Estadio Alejandro Villanueva
+1958627,2024,Apertura,1,2024-01-29,Los Chankas,Unión Comercio,2,1,3,1,Estadio Los Chankas
+1934746,2024,Apertura,2,2024-02-02,Cusco FC,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Inca Garcilaso de la Vega
+1934747,2024,Apertura,2,2024-02-02,Universidad César Vallejo,Melgar,3,2,5,1,
+1934748,2024,Apertura,2,2024-02-03,Asociación Deportiva Tarma,Cienciano,1,1,2,0,Estadio Unión Tarma
+1934749,2024,Apertura,2,2024-02-03,Unión Comercio,Carlos A. Mannucci,2,2,4,0,
+1934750,2024,Apertura,2,2024-02-03,Universitario,Atlético Grau,1,0,1,1,"Estadio Monumental ""U"""
+1934751,2024,Apertura,2,2024-02-04,Alianza Atlético,Alianza Lima,0,2,2,-2,Estadio Melanio Coloma
+1934752,2024,Apertura,2,2024-02-04,Sport Boys,Sporting Cristal,1,3,4,-2,Estadio Miguel Grau del Callao
+1934753,2024,Apertura,2,2024-02-04,Deportivo Garcilaso,Sport Huancayo,0,2,2,-2,Estadio Inca Garcilaso de la Vega
+1958628,2024,Apertura,2,2024-02-05,Comerciantes Unidos,Los Chankas,3,2,5,1,Estadio Juan Maldonado Gamarra
+1941115,2024,Apertura,3,2024-02-09,Universidad Técnica de Cajamarca,Universidad César Vallejo,4,0,4,4,Estadio Héroes de San Ramón
+1941116,2024,Apertura,3,2024-02-09,Cienciano,Sporting Cristal,2,2,4,0,Estadio Inca Garcilaso de la Vega
+1941117,2024,Apertura,3,2024-02-10,Melgar,Alianza Atlético,1,0,1,1,
+1941118,2024,Apertura,3,2024-02-10,Carlos A. Mannucci,Comerciantes Unidos,1,3,4,-2,Estadio Mansiche
+1941119,2024,Apertura,3,2024-02-10,Alianza Lima,Universitario,0,1,1,-1,Estadio Alejandro Villanueva
+1941121,2024,Apertura,3,2024-02-11,Sport Boys,Deportivo Garcilaso,2,0,2,2,Estadio Miguel Grau del Callao
+1941122,2024,Apertura,3,2024-02-11,Sport Huancayo,Cusco FC,2,0,2,2,Estadio Huancayo
+1953886,2024,Apertura,3,2024-02-11,Los Chankas,Asociación Deportiva Tarma,2,0,2,2,Estadio Los Chankas
+1941123,2024,Apertura,3,2024-02-12,Atlético Grau,Unión Comercio,1,0,1,1,
+1947311,2024,Apertura,4,2024-02-16,Alianza Atlético,Universidad Técnica de Cajamarca,2,0,2,2,Estadio Melanio Coloma
+1958587,2024,Apertura,4,2024-02-16,Sporting Cristal,Los Chankas,4,1,5,3,Estadio Alberto Gallardo
+1947312,2024,Apertura,4,2024-02-17,Asociación Deportiva Tarma,Carlos A. Mannucci,4,0,4,4,Estadio Unión Tarma
+1947313,2024,Apertura,4,2024-02-17,Cusco FC,Deportivo Garcilaso,1,0,1,1,Estadio Inca Garcilaso de la Vega
+1947314,2024,Apertura,4,2024-02-17,Universitario,Melgar,2,0,2,2,"Estadio Monumental ""U"""
+1947315,2024,Apertura,4,2024-02-18,Unión Comercio,Alianza Lima,1,3,4,-2,
+1947316,2024,Apertura,4,2024-02-18,Cienciano,Sport Boys,3,2,5,1,Estadio Inca Garcilaso de la Vega
+1947317,2024,Apertura,4,2024-02-18,Universidad César Vallejo,Sport Huancayo,1,1,2,0,
+1947318,2024,Apertura,4,2024-02-19,Comerciantes Unidos,Atlético Grau,2,2,4,0,Estadio Juan Maldonado Gamarra
+1953740,2024,Apertura,5,2024-02-23,Sport Huancayo,Alianza Atlético,4,0,4,4,Estadio Huancayo
+1953741,2024,Apertura,5,2024-02-24,Universidad Técnica de Cajamarca,Universitario,0,0,0,0,Estadio Héroes de San Ramón
+1953742,2024,Apertura,5,2024-02-24,Sport Boys,Cusco FC,3,0,3,3,Estadio Miguel Grau del Callao
+1953743,2024,Apertura,5,2024-02-24,Melgar,Unión Comercio,2,1,3,1,
+1953744,2024,Apertura,5,2024-02-24,Carlos A. Mannucci,Sporting Cristal,0,4,4,-4,Estadio Mansiche
+1953745,2024,Apertura,5,2024-02-25,Atlético Grau,Asociación Deportiva Tarma,2,2,4,0,
+1953746,2024,Apertura,5,2024-02-25,Alianza Lima,Comerciantes Unidos,5,1,6,4,Estadio Alejandro Villanueva
+1953747,2024,Apertura,5,2024-02-25,Deportivo Garcilaso,Universidad César Vallejo,2,0,2,2,Estadio Inca Garcilaso de la Vega
+1953748,2024,Apertura,5,2024-02-26,Los Chankas,Cienciano,1,2,3,-1,Estadio Los Chankas
+1958954,2024,Apertura,6,2024-02-29,Alianza Atlético,Deportivo Garcilaso,3,0,3,3,Estadio Melanio Coloma
+1958955,2024,Apertura,6,2024-03-01,Asociación Deportiva Tarma,Alianza Lima,2,0,2,2,Estadio Unión Tarma
+1958956,2024,Apertura,6,2024-03-01,Universitario,Sport Huancayo,2,0,2,2,"Estadio Monumental ""U"""
+1958957,2024,Apertura,6,2024-03-02,Sporting Cristal,Atlético Grau,1,0,1,1,Estadio Alberto Gallardo
+1958958,2024,Apertura,6,2024-03-02,Comerciantes Unidos,Melgar,0,0,0,0,Estadio Juan Maldonado Gamarra
+1958959,2024,Apertura,6,2024-03-02,Universidad César Vallejo,Cusco FC,2,2,4,0,
+1958960,2024,Apertura,6,2024-03-03,Los Chankas,Sport Boys,2,0,2,2,Estadio Los Chankas
+1958961,2024,Apertura,6,2024-03-03,Cienciano,Carlos A. Mannucci,2,2,4,0,Estadio Inca Garcilaso de la Vega
+1958962,2024,Apertura,6,2024-03-04,Unión Comercio,Universidad Técnica de Cajamarca,2,0,2,2,
+1965845,2024,Apertura,7,2024-03-07,Cusco FC,Alianza Atlético,2,0,2,2,Estadio Inca Garcilaso de la Vega
+1965846,2024,Apertura,7,2024-03-08,Universidad Técnica de Cajamarca,Comerciantes Unidos,2,3,5,-1,Estadio Héroes de San Ramón
+1965847,2024,Apertura,7,2024-03-08,Deportivo Garcilaso,Universitario,2,2,4,0,Estadio Inca Garcilaso de la Vega
+1965848,2024,Apertura,7,2024-03-09,Atlético Grau,Cienciano,1,1,2,0,
+1965849,2024,Apertura,7,2024-03-09,Melgar,Asociación Deportiva Tarma,3,1,4,2,
+1965850,2024,Apertura,7,2024-03-09,Carlos A. Mannucci,Los Chankas,2,1,3,1,Estadio Mansiche
+1965851,2024,Apertura,7,2024-03-09,Alianza Lima,Sporting Cristal,1,2,3,-1,Estadio Alejandro Villanueva
+1965852,2024,Apertura,7,2024-03-10,Sport Huancayo,Unión Comercio,2,2,4,0,Estadio Huancayo
+1965853,2024,Apertura,7,2024-03-10,Sport Boys,Universidad César Vallejo,2,0,2,2,Estadio Miguel Grau del Callao
+1967950,2024,Apertura,8,2024-03-12,Universitario,Cusco FC,1,0,1,1,"Estadio Monumental ""U"""
+1967946,2024,Apertura,8,2024-03-13,Sporting Cristal,Melgar,1,2,3,-1,Estadio Alberto Gallardo
+1967949,2024,Apertura,8,2024-03-13,Cienciano,Alianza Lima,2,1,3,1,Estadio Inca Garcilaso de la Vega
+1967948,2024,Apertura,8,2024-03-14,Comerciantes Unidos,Sport Huancayo,3,2,5,1,Estadio Juan Maldonado Gamarra
+1967952,2024,Apertura,8,2024-03-14,Alianza Atlético,Universidad César Vallejo,1,1,2,0,Estadio Melanio Coloma
+1967953,2024,Apertura,8,2024-03-14,Carlos A. Mannucci,Sport Boys,1,0,1,1,Estadio Mansiche
+1967945,2024,Apertura,8,2024-03-15,Unión Comercio,Deportivo Garcilaso,0,4,4,-4,
+1967951,2024,Apertura,8,2024-03-15,Los Chankas,Atlético Grau,0,1,1,-1,Estadio Los Chankas
+1967947,2024,Apertura,8,2024-03-16,Asociación Deportiva Tarma,Universidad Técnica de Cajamarca,2,1,3,1,Estadio Unión Tarma
+1967955,2024,Apertura,9,2024-03-28,Deportivo Garcilaso,Comerciantes Unidos,1,2,3,-1,Estadio Inca Garcilaso de la Vega
+1967961,2024,Apertura,9,2024-03-28,Alianza Lima,Los Chankas,3,0,3,3,Estadio Alejandro Villanueva
+1967956,2024,Apertura,9,2024-03-29,Cusco FC,Unión Comercio,1,0,1,1,Estadio Inca Garcilaso de la Vega
+1967954,2024,Apertura,9,2024-03-30,Melgar,Cienciano,2,0,2,2,
+1967960,2024,Apertura,9,2024-03-30,Atlético Grau,Carlos A. Mannucci,3,0,3,3,
+1967957,2024,Apertura,9,2024-03-31,Sport Huancayo,Asociación Deportiva Tarma,0,2,2,-2,Estadio Huancayo
+1967958,2024,Apertura,9,2024-03-31,Universidad Técnica de Cajamarca,Sporting Cristal,1,2,3,-1,Estadio Héroes de San Ramón
+1967959,2024,Apertura,9,2024-03-31,Universidad César Vallejo,Universitario,0,0,0,0,
+1967962,2024,Apertura,9,2024-03-31,Sport Boys,Alianza Atlético,0,0,0,0,Estadio Miguel Grau del Callao
+1967970,2024,Apertura,10,2024-04-05,Universitario,Alianza Atlético,1,0,1,1,"Estadio Monumental ""U"""
+1967971,2024,Apertura,10,2024-04-05,Atlético Grau,Sport Boys,0,0,0,0,
+1967964,2024,Apertura,10,2024-04-06,Los Chankas,Melgar,2,2,4,0,Estadio Los Chankas
+1967965,2024,Apertura,10,2024-04-06,Cienciano,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Inca Garcilaso de la Vega
+1967967,2024,Apertura,10,2024-04-06,Carlos A. Mannucci,Alianza Lima,0,4,4,-4,Estadio Mansiche
+1967969,2024,Apertura,10,2024-04-06,Unión Comercio,Universidad César Vallejo,2,2,4,0,
+1967963,2024,Apertura,10,2024-04-07,Asociación Deportiva Tarma,Deportivo Garcilaso,2,2,4,0,Estadio Unión Tarma
+1967966,2024,Apertura,10,2024-04-07,Sporting Cristal,Sport Huancayo,4,0,4,4,Estadio Alberto Gallardo
+1967968,2024,Apertura,10,2024-04-08,Comerciantes Unidos,Cusco FC,0,1,1,-1,Estadio Juan Maldonado Gamarra
+1967972,2024,Apertura,11,2024-04-12,Sport Huancayo,Cienciano,1,2,3,-1,Estadio Huancayo
+1967974,2024,Apertura,11,2024-04-13,Alianza Atlético,Unión Comercio,2,0,2,2,Estadio Melanio Coloma
+1967978,2024,Apertura,11,2024-04-13,Melgar,Carlos A. Mannucci,2,0,2,2,
+1967980,2024,Apertura,11,2024-04-13,Sport Boys,Universitario,1,2,3,-1,Estadio Miguel Grau del Callao
+1967973,2024,Apertura,11,2024-04-14,Universidad César Vallejo,Comerciantes Unidos,3,1,4,2,
+1967975,2024,Apertura,11,2024-04-14,Cusco FC,Asociación Deportiva Tarma,3,2,5,1,Estadio Inca Garcilaso de la Vega
+1967977,2024,Apertura,11,2024-04-14,Alianza Lima,Atlético Grau,2,0,2,2,Estadio Alejandro Villanueva
+1967976,2024,Apertura,11,2024-04-15,Deportivo Garcilaso,Sporting Cristal,2,3,5,-1,Estadio Inca Garcilaso de la Vega
+1967979,2024,Apertura,11,2024-04-15,Universidad Técnica de Cajamarca,Los Chankas,2,0,2,2,Estadio Héroes de San Ramón
+1967989,2024,Apertura,12,2024-04-18,Alianza Lima,Sport Boys,3,0,3,3,Estadio Alejandro Villanueva
+1967981,2024,Apertura,12,2024-04-19,Cienciano,Deportivo Garcilaso,0,2,2,-2,Estadio Inca Garcilaso de la Vega
+1967985,2024,Apertura,12,2024-04-19,Unión Comercio,Universitario,1,2,3,-1,
+1967983,2024,Apertura,12,2024-04-20,Carlos A. Mannucci,Universidad Técnica de Cajamarca,2,0,2,2,Estadio Mansiche
+1967984,2024,Apertura,12,2024-04-20,Los Chankas,Sport Huancayo,6,0,6,6,Estadio Los Chankas
+1967987,2024,Apertura,12,2024-04-20,Asociación Deportiva Tarma,Universidad César Vallejo,1,0,1,1,Estadio Unión Tarma
+1967982,2024,Apertura,12,2024-04-21,Atlético Grau,Melgar,1,2,3,-1,
+1967986,2024,Apertura,12,2024-04-21,Sporting Cristal,Cusco FC,2,0,2,2,Estadio Alberto Gallardo
+1967988,2024,Apertura,12,2024-04-22,Comerciantes Unidos,Alianza Atlético,0,0,0,0,Estadio Juan Maldonado Gamarra
+1967996,2024,Apertura,13,2024-04-26,Sport Huancayo,Carlos A. Mannucci,1,0,1,1,Estadio Huancayo
+1967990,2024,Apertura,13,2024-04-27,Cusco FC,Cienciano,2,0,2,2,Estadio Inca Garcilaso de la Vega
+1967995,2024,Apertura,13,2024-04-27,Universidad Técnica de Cajamarca,Atlético Grau,3,2,5,1,Estadio Héroes de San Ramón
+1967998,2024,Apertura,13,2024-04-27,Sport Boys,Unión Comercio,0,0,0,0,Estadio Miguel Grau del Callao
+1967991,2024,Apertura,13,2024-04-28,Alianza Atlético,Asociación Deportiva Tarma,1,2,3,-1,Estadio Melanio Coloma
+1967992,2024,Apertura,13,2024-04-28,Universitario,Comerciantes Unidos,6,0,6,6,"Estadio Monumental ""U"""
+1967994,2024,Apertura,13,2024-04-28,Melgar,Alianza Lima,1,0,1,1,
+1967997,2024,Apertura,13,2024-04-28,Deportivo Garcilaso,Los Chankas,1,1,2,0,Estadio Inca Garcilaso de la Vega
+1967993,2024,Apertura,13,2024-04-29,Universidad César Vallejo,Sporting Cristal,2,1,3,1,
+1968001,2024,Apertura,14,2024-05-03,Alianza Lima,Universidad Técnica de Cajamarca,1,0,1,1,Estadio Alejandro Villanueva
+1968003,2024,Apertura,14,2024-05-03,Asociación Deportiva Tarma,Universitario,2,0,2,2,Estadio Unión Tarma
+1968005,2024,Apertura,14,2024-05-03,Cienciano,Universidad César Vallejo,1,1,2,0,Estadio Inca Garcilaso de la Vega
+1967999,2024,Apertura,14,2024-05-04,Comerciantes Unidos,Unión Comercio,3,1,4,2,Estadio Juan Maldonado Gamarra
+1968000,2024,Apertura,14,2024-05-04,Carlos A. Mannucci,Deportivo Garcilaso,1,1,2,0,Estadio Mansiche
+1968004,2024,Apertura,14,2024-05-04,Los Chankas,Cusco FC,2,0,2,2,Estadio Los Chankas
+1968006,2024,Apertura,14,2024-05-05,Sporting Cristal,Alianza Atlético,2,1,3,1,Estadio Alberto Gallardo
+1968007,2024,Apertura,14,2024-05-05,Melgar,Sport Boys,2,1,3,1,
+1968002,2024,Apertura,14,2024-05-06,Atlético Grau,Sport Huancayo,0,0,0,0,
+1968010,2024,Apertura,15,2024-05-10,Unión Comercio,Asociación Deportiva Tarma,2,2,4,0,
+1968012,2024,Apertura,15,2024-05-11,Sport Huancayo,Alianza Lima,0,2,2,-2,Estadio Huancayo
+1968014,2024,Apertura,15,2024-05-11,Cusco FC,Carlos A. Mannucci,3,0,3,3,Estadio Inca Garcilaso de la Vega
+1968015,2024,Apertura,15,2024-05-11,Universidad César Vallejo,Los Chankas,1,1,2,0,
+1968016,2024,Apertura,15,2024-05-11,Sport Boys,Comerciantes Unidos,1,1,2,0,Estadio Miguel Grau del Callao
+1968009,2024,Apertura,15,2024-05-12,Universidad Técnica de Cajamarca,Melgar,2,6,8,-4,Estadio Héroes de San Ramón
+1968011,2024,Apertura,15,2024-05-12,Universitario,Sporting Cristal,4,1,5,3,"Estadio Monumental ""U"""
+1968013,2024,Apertura,15,2024-05-12,Deportivo Garcilaso,Atlético Grau,0,0,0,0,Estadio Inca Garcilaso de la Vega
+1968008,2024,Apertura,15,2024-05-13,Alianza Atlético,Cienciano,0,1,1,-1,Estadio Melanio Coloma
+1968022,2024,Apertura,16,2024-05-17,Atlético Grau,Cusco FC,4,0,4,4,
+1968019,2024,Apertura,16,2024-05-18,Sporting Cristal,Unión Comercio,5,1,6,4,Estadio Alberto Gallardo
+1968020,2024,Apertura,16,2024-05-18,Melgar,Sport Huancayo,4,1,5,3,
+1968017,2024,Apertura,16,2024-05-19,Alianza Lima,Deportivo Garcilaso,3,2,5,1,Estadio Alejandro Villanueva
+1968018,2024,Apertura,16,2024-05-19,Asociación Deportiva Tarma,Comerciantes Unidos,2,0,2,2,Estadio Unión Tarma
+1968023,2024,Apertura,16,2024-05-19,Carlos A. Mannucci,Universidad César Vallejo,0,0,0,0,Estadio Mansiche
+1968024,2024,Apertura,16,2024-05-19,Los Chankas,Alianza Atlético,2,0,2,2,Estadio Los Chankas
+1968021,2024,Apertura,16,2024-05-20,Cienciano,Universitario,0,0,0,0,Estadio Inca Garcilaso de la Vega
+1968025,2024,Apertura,16,2024-05-20,Universidad Técnica de Cajamarca,Sport Boys,2,4,6,-2,Estadio Héroes de San Ramón
+1968030,2024,Apertura,17,2024-05-24,Cusco FC,Alianza Lima,3,0,3,3,Estadio Inca Garcilaso de la Vega
+1968031,2024,Apertura,17,2024-05-24,Universidad César Vallejo,Atlético Grau,2,1,3,1,
+1968027,2024,Apertura,17,2024-05-25,Deportivo Garcilaso,Melgar,1,3,4,-2,Estadio Inca Garcilaso de la Vega
+1968028,2024,Apertura,17,2024-05-25,Sport Huancayo,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Huancayo
+1968029,2024,Apertura,17,2024-05-25,Comerciantes Unidos,Sporting Cristal,0,1,1,-1,Estadio Juan Maldonado Gamarra
+1968033,2024,Apertura,17,2024-05-25,Universitario,Los Chankas,4,0,4,4,"Estadio Monumental ""U"""
+1968032,2024,Apertura,17,2024-05-26,Alianza Atlético,Carlos A. Mannucci,0,0,0,0,Estadio Melanio Coloma
+1968034,2024,Apertura,17,2024-05-26,Sport Boys,Asociación Deportiva Tarma,1,0,1,1,Estadio Miguel Grau del Callao
+1968026,2024,Apertura,17,2024-05-27,Unión Comercio,Cienciano,1,1,2,0,
+2083082,2024,Clausura,1,2024-07-12,Unión Comercio,Los Chankas,1,2,3,-1,
+2083083,2024,Clausura,1,2024-07-12,Asociación Deportiva Tarma,Sporting Cristal,3,1,4,2,Estadio Unión Tarma
+2083084,2024,Clausura,1,2024-07-12,Deportivo Garcilaso,Universidad Técnica de Cajamarca,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2083085,2024,Clausura,1,2024-07-13,Comerciantes Unidos,Cienciano,1,2,3,-1,Estadio Juan Maldonado Gamarra
+2083086,2024,Clausura,1,2024-07-13,Universidad César Vallejo,Alianza Lima,2,3,5,-1,
+2083087,2024,Clausura,1,2024-07-13,Universitario,Carlos A. Mannucci,6,0,6,6,"Estadio Monumental ""U"""
+2083088,2024,Clausura,1,2024-07-14,Alianza Atlético,Atlético Grau,0,0,0,0,Estadio Melanio Coloma
+2083089,2024,Clausura,1,2024-07-14,Sport Boys,Sport Huancayo,2,1,3,1,Estadio Miguel Grau del Callao
+2083090,2024,Clausura,1,2024-07-14,Cusco FC,Melgar,0,3,3,-3,Estadio Inca Garcilaso de la Vega
+2090881,2024,Clausura,2,2024-07-19,Universidad Técnica de Cajamarca,Cusco FC,2,1,3,1,Estadio Héroes de San Ramón
+2090882,2024,Clausura,2,2024-07-19,Sport Huancayo,Deportivo Garcilaso,1,0,1,1,Estadio Huancayo
+2090883,2024,Clausura,2,2024-07-20,Los Chankas,Comerciantes Unidos,2,0,2,2,Estadio Los Chankas
+2090884,2024,Clausura,2,2024-07-20,Melgar,Universidad César Vallejo,5,2,7,3,
+2090885,2024,Clausura,2,2024-07-20,Alianza Lima,Alianza Atlético,2,0,2,2,Estadio Alejandro Villanueva
+2090886,2024,Clausura,2,2024-07-21,Atlético Grau,Universitario,1,1,2,0,
+2090887,2024,Clausura,2,2024-07-21,Carlos A. Mannucci,Unión Comercio,0,0,0,0,Estadio Mansiche
+2090888,2024,Clausura,2,2024-07-21,Sporting Cristal,Sport Boys,4,0,4,4,Estadio Alberto Gallardo
+2090889,2024,Clausura,2,2024-07-21,Cienciano,Asociación Deportiva Tarma,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2095213,2024,Clausura,3,2024-07-25,Alianza Atlético,Melgar,3,1,4,2,Estadio Melanio Coloma
+2095214,2024,Clausura,3,2024-07-25,Cusco FC,Sport Huancayo,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2095215,2024,Clausura,3,2024-07-25,Universidad César Vallejo,Universidad Técnica de Cajamarca,2,0,2,2,
+2095217,2024,Clausura,3,2024-07-26,Comerciantes Unidos,Carlos A. Mannucci,2,1,3,1,Estadio Juan Maldonado Gamarra
+2095218,2024,Clausura,3,2024-07-26,Deportivo Garcilaso,Sport Boys,2,0,2,2,Estadio Inca Garcilaso de la Vega
+2095219,2024,Clausura,3,2024-07-26,Universitario,Alianza Lima,2,1,3,1,"Estadio Monumental ""U"""
+2095220,2024,Clausura,3,2024-07-27,Sporting Cristal,Cienciano,5,1,6,4,Estadio Alberto Gallardo
+2095221,2024,Clausura,3,2024-07-27,Asociación Deportiva Tarma,Los Chankas,2,1,3,1,Estadio Unión Tarma
+2095222,2024,Clausura,4,2024-07-29,Deportivo Garcilaso,Cusco FC,0,2,2,-2,Estadio Inca Garcilaso de la Vega
+2095223,2024,Clausura,4,2024-07-30,Sport Huancayo,Universidad César Vallejo,1,0,1,1,Estadio Huancayo
+2095224,2024,Clausura,4,2024-07-30,Sport Boys,Cienciano,2,0,2,2,Estadio Miguel Grau del Callao
+2095225,2024,Clausura,4,2024-07-30,Alianza Lima,Unión Comercio,1,0,1,1,Estadio Alejandro Villanueva
+2095226,2024,Clausura,4,2024-07-31,Atlético Grau,Comerciantes Unidos,3,0,3,3,
+2095227,2024,Clausura,4,2024-07-31,Los Chankas,Sporting Cristal,3,3,6,0,Estadio Los Chankas
+2095228,2024,Clausura,4,2024-07-31,Carlos A. Mannucci,Asociación Deportiva Tarma,3,2,5,1,Estadio Mansiche
+2095229,2024,Clausura,4,2024-07-31,Melgar,Universitario,1,0,1,1,
+2095230,2024,Clausura,4,2024-08-01,Universidad Técnica de Cajamarca,Alianza Atlético,1,1,2,0,Estadio Héroes de San Ramón
+2095231,2024,Clausura,5,2024-08-03,Comerciantes Unidos,Alianza Lima,1,3,4,-2,Estadio Juan Maldonado Gamarra
+2095232,2024,Clausura,5,2024-08-03,Cienciano,Los Chankas,0,0,0,0,Estadio Inca Garcilaso de la Vega
+2095233,2024,Clausura,5,2024-08-03,Universidad César Vallejo,Deportivo Garcilaso,0,2,2,-2,
+2095234,2024,Clausura,5,2024-08-04,Sporting Cristal,Carlos A. Mannucci,4,0,4,4,Estadio Alberto Gallardo
+2095235,2024,Clausura,5,2024-08-04,Unión Comercio,Melgar,2,1,3,1,
+2095236,2024,Clausura,5,2024-08-04,Asociación Deportiva Tarma,Atlético Grau,1,2,3,-1,Estadio Unión Tarma
+2095237,2024,Clausura,5,2024-08-04,Universitario,Universidad Técnica de Cajamarca,1,0,1,1,"Estadio Monumental ""U"""
+2095238,2024,Clausura,5,2024-08-05,Alianza Atlético,Sport Huancayo,1,1,2,0,Estadio Melanio Coloma
+2095239,2024,Clausura,5,2024-08-05,Cusco FC,Sport Boys,3,1,4,2,Estadio Inca Garcilaso de la Vega
+2110003,2024,Clausura,6,2024-08-09,Universidad Técnica de Cajamarca,Unión Comercio,3,1,4,2,Estadio Héroes de San Ramón
+2110004,2024,Clausura,6,2024-08-10,Deportivo Garcilaso,Alianza Atlético,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2110005,2024,Clausura,6,2024-08-10,Sport Boys,Los Chankas,2,1,3,1,Estadio Miguel Grau del Callao
+2110007,2024,Clausura,6,2024-08-10,Alianza Lima,Asociación Deportiva Tarma,0,0,0,0,Estadio Alejandro Villanueva
+2110008,2024,Clausura,6,2024-08-11,Atlético Grau,Sporting Cristal,1,1,2,0,
+2110009,2024,Clausura,6,2024-08-11,Carlos A. Mannucci,Cienciano,1,2,3,-1,Estadio Mansiche
+2110010,2024,Clausura,6,2024-08-11,Sport Huancayo,Universitario,1,1,2,0,Estadio Huancayo
+2110011,2024,Clausura,6,2024-08-11,Cusco FC,Universidad César Vallejo,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2115064,2024,Clausura,7,2024-08-15,Comerciantes Unidos,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Juan Maldonado Gamarra
+2115069,2024,Clausura,7,2024-08-15,Alianza Atlético,Cusco FC,1,1,2,0,Estadio Melanio Coloma
+2115066,2024,Clausura,7,2024-08-16,Asociación Deportiva Tarma,Melgar,1,1,2,0,Estadio Unión Tarma
+2115068,2024,Clausura,7,2024-08-16,Universitario,Deportivo Garcilaso,3,1,4,2,"Estadio Monumental ""U"""
+2115071,2024,Clausura,7,2024-08-16,Universidad César Vallejo,Sport Boys,2,2,4,0,
+2115063,2024,Clausura,7,2024-08-17,Cienciano,Atlético Grau,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2115065,2024,Clausura,7,2024-08-17,Unión Comercio,Sport Huancayo,0,1,1,-1,
+2115067,2024,Clausura,7,2024-08-17,Sporting Cristal,Alianza Lima,0,0,0,0,Estadio Alberto Gallardo
+2115070,2024,Clausura,7,2024-08-18,Los Chankas,Carlos A. Mannucci,1,1,2,0,Estadio Los Chankas
+2115079,2024,Clausura,8,2024-08-19,Universidad César Vallejo,Alianza Atlético,0,0,0,0,
+2115074,2024,Clausura,8,2024-08-20,Universidad Técnica de Cajamarca,Asociación Deportiva Tarma,1,1,2,0,Estadio Héroes de San Ramón
+2115075,2024,Clausura,8,2024-08-20,Sport Huancayo,Comerciantes Unidos,2,2,4,0,Estadio Huancayo
+2115076,2024,Clausura,8,2024-08-20,Alianza Lima,Cienciano,3,0,3,3,Estadio Alejandro Villanueva
+2115077,2024,Clausura,8,2024-08-20,Cusco FC,Universitario,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2115072,2024,Clausura,8,2024-08-21,Deportivo Garcilaso,Unión Comercio,3,1,4,2,Estadio Inca Garcilaso de la Vega
+2115073,2024,Clausura,8,2024-08-21,Melgar,Sporting Cristal,2,0,2,2,
+2115078,2024,Clausura,8,2024-08-21,Atlético Grau,Los Chankas,1,1,2,0,
+2115080,2024,Clausura,8,2024-08-21,Sport Boys,Carlos A. Mannucci,2,6,8,-4,Estadio Miguel Grau del Callao
+2115086,2024,Clausura,9,2024-08-24,Universitario,Universidad César Vallejo,1,0,1,1,"Estadio Monumental ""U"""
+2115088,2024,Clausura,9,2024-08-24,Los Chankas,Alianza Lima,0,1,1,-1,Estadio Los Chankas
+2115089,2024,Clausura,9,2024-08-24,Alianza Atlético,Sport Boys,2,0,2,2,Estadio Melanio Coloma
+2115081,2024,Clausura,9,2024-08-25,Cienciano,Melgar,3,1,4,2,Estadio Inca Garcilaso de la Vega
+2115082,2024,Clausura,9,2024-08-25,Comerciantes Unidos,Deportivo Garcilaso,2,1,3,1,Estadio Juan Maldonado Gamarra
+2115084,2024,Clausura,9,2024-08-25,Asociación Deportiva Tarma,Sport Huancayo,2,1,3,1,Estadio Unión Tarma
+2115085,2024,Clausura,9,2024-08-25,Sporting Cristal,Universidad Técnica de Cajamarca,4,0,4,4,Estadio Alberto Gallardo
+2115083,2024,Clausura,9,2024-08-26,Unión Comercio,Cusco FC,3,3,6,0,
+2115087,2024,Clausura,9,2024-08-26,Carlos A. Mannucci,Atlético Grau,1,1,2,0,Estadio Mansiche
+2095216,2024,Clausura,3,2024-09-01,Unión Comercio,Atlético Grau,1,2,3,-1,
+2110006,2024,Clausura,6,2024-09-07,Melgar,Comerciantes Unidos,3,0,3,3,
+2115090,2024,Clausura,10,2024-09-13,Deportivo Garcilaso,Asociación Deportiva Tarma,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2115092,2024,Clausura,10,2024-09-13,Universidad Técnica de Cajamarca,Cienciano,1,2,3,-1,Estadio Héroes de San Ramón
+2115096,2024,Clausura,10,2024-09-13,Universidad César Vallejo,Unión Comercio,1,0,1,1,
+2115093,2024,Clausura,10,2024-09-14,Sport Huancayo,Sporting Cristal,1,2,3,-1,Estadio Huancayo
+2115094,2024,Clausura,10,2024-09-14,Alianza Lima,Carlos A. Mannucci,1,0,1,1,Estadio Alejandro Villanueva
+2115095,2024,Clausura,10,2024-09-14,Cusco FC,Comerciantes Unidos,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2115098,2024,Clausura,10,2024-09-14,Sport Boys,Atlético Grau,0,0,0,0,Estadio Miguel Grau del Callao
+2115091,2024,Clausura,10,2024-09-15,Melgar,Los Chankas,2,0,2,2,
+2115097,2024,Clausura,10,2024-09-15,Alianza Atlético,Universitario,0,3,3,-3,Estadio Melanio Coloma
+2115102,2024,Clausura,11,2024-09-17,Asociación Deportiva Tarma,Cusco FC,1,2,3,-1,Estadio Unión Tarma
+2115103,2024,Clausura,11,2024-09-17,Sporting Cristal,Deportivo Garcilaso,1,0,1,1,Estadio Alberto Gallardo
+2115099,2024,Clausura,11,2024-09-18,Cienciano,Sport Huancayo,3,1,4,2,Estadio Inca Garcilaso de la Vega
+2115100,2024,Clausura,11,2024-09-18,Comerciantes Unidos,Universidad César Vallejo,2,0,2,2,Estadio Juan Maldonado Gamarra
+2115104,2024,Clausura,11,2024-09-18,Atlético Grau,Alianza Lima,1,0,1,1,
+2115107,2024,Clausura,11,2024-09-18,Universitario,Sport Boys,3,0,3,3,"Estadio Monumental ""U"""
+2115101,2024,Clausura,11,2024-09-19,Unión Comercio,Alianza Atlético,1,2,3,-1,
+2115105,2024,Clausura,11,2024-09-19,Carlos A. Mannucci,Melgar,1,1,2,0,Estadio Mansiche
+2115106,2024,Clausura,11,2024-09-19,Los Chankas,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Los Chankas
+2115108,2024,Clausura,12,2024-09-21,Deportivo Garcilaso,Cienciano,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2115116,2024,Clausura,12,2024-09-21,Sport Boys,Alianza Lima,0,3,3,-3,Estadio Miguel Grau del Callao
+2115112,2024,Clausura,12,2024-09-22,Universitario,Unión Comercio,1,0,1,1,"Estadio Monumental ""U"""
+2115113,2024,Clausura,12,2024-09-22,Cusco FC,Sporting Cristal,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2115114,2024,Clausura,12,2024-09-22,Universidad César Vallejo,Asociación Deportiva Tarma,0,0,0,0,
+2115109,2024,Clausura,12,2024-09-23,Melgar,Atlético Grau,0,0,0,0,
+2115110,2024,Clausura,12,2024-09-23,Universidad Técnica de Cajamarca,Carlos A. Mannucci,2,0,2,2,Estadio Héroes de San Ramón
+2115111,2024,Clausura,12,2024-09-23,Sport Huancayo,Los Chankas,3,1,4,2,Estadio Huancayo
+2115115,2024,Clausura,12,2024-09-23,Alianza Atlético,Comerciantes Unidos,1,0,1,1,Estadio Melanio Coloma
+2115125,2024,Clausura,13,2024-09-27,Unión Comercio,Sport Boys,0,2,2,-2,
+2115117,2024,Clausura,13,2024-09-28,Cienciano,Cusco FC,1,2,3,-1,Estadio Inca Garcilaso de la Vega
+2115118,2024,Clausura,13,2024-09-28,Asociación Deportiva Tarma,Alianza Atlético,0,1,1,-1,Estadio Unión Tarma
+2115121,2024,Clausura,13,2024-09-28,Alianza Lima,Melgar,1,1,2,0,Estadio Alejandro Villanueva
+2115119,2024,Clausura,13,2024-09-29,Comerciantes Unidos,Universitario,0,2,2,-2,Estadio Juan Maldonado Gamarra
+2115120,2024,Clausura,13,2024-09-29,Sporting Cristal,Universidad César Vallejo,4,1,5,3,Estadio Alberto Gallardo
+2115123,2024,Clausura,13,2024-09-29,Carlos A. Mannucci,Sport Huancayo,1,2,3,-1,Estadio Mansiche
+2115124,2024,Clausura,13,2024-09-29,Los Chankas,Deportivo Garcilaso,1,0,1,1,Estadio Los Chankas
+2115122,2024,Clausura,13,2024-09-30,Atlético Grau,Universidad Técnica de Cajamarca,4,0,4,4,
+2115126,2024,Clausura,14,2024-10-17,Unión Comercio,Comerciantes Unidos,3,2,5,1,
+2115129,2024,Clausura,14,2024-10-17,Sport Huancayo,Atlético Grau,1,3,4,-2,Estadio Huancayo
+2115131,2024,Clausura,14,2024-10-17,Cusco FC,Los Chankas,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2115127,2024,Clausura,14,2024-10-18,Deportivo Garcilaso,Carlos A. Mannucci,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2115128,2024,Clausura,14,2024-10-18,Universidad Técnica de Cajamarca,Alianza Lima,0,1,1,-1,Estadio Héroes de San Ramón
+2115132,2024,Clausura,14,2024-10-18,Universidad César Vallejo,Cienciano,2,2,4,0,
+2115134,2024,Clausura,14,2024-10-18,Sport Boys,Melgar,0,2,2,-2,Estadio Miguel Grau del Callao
+2115130,2024,Clausura,14,2024-10-19,Universitario,Asociación Deportiva Tarma,2,1,3,1,"Estadio Monumental ""U"""
+2115133,2024,Clausura,14,2024-10-19,Alianza Atlético,Sporting Cristal,1,0,1,1,Estadio Melanio Coloma
+2115136,2024,Clausura,15,2024-10-22,Melgar,Universidad Técnica de Cajamarca,1,0,1,1,
+2115139,2024,Clausura,15,2024-10-22,Alianza Lima,Sport Huancayo,2,1,3,1,Estadio Alejandro Villanueva
+2115140,2024,Clausura,15,2024-10-22,Atlético Grau,Deportivo Garcilaso,2,2,4,0,
+2115142,2024,Clausura,15,2024-10-22,Los Chankas,Universidad César Vallejo,2,1,3,1,Estadio Los Chankas
+2115135,2024,Clausura,15,2024-10-23,Cienciano,Alianza Atlético,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2115137,2024,Clausura,15,2024-10-23,Asociación Deportiva Tarma,Unión Comercio,2,0,2,2,Estadio Unión Tarma
+2115138,2024,Clausura,15,2024-10-23,Sporting Cristal,Universitario,2,1,3,1,Estadio Alberto Gallardo
+2115141,2024,Clausura,15,2024-10-23,Carlos A. Mannucci,Cusco FC,4,1,5,3,Estadio Mansiche
+2115143,2024,Clausura,15,2024-10-24,Comerciantes Unidos,Sport Boys,0,0,0,0,Estadio Juan Maldonado Gamarra
+2115144,2024,Clausura,16,2024-10-26,Deportivo Garcilaso,Alianza Lima,1,2,3,-1,Estadio Inca Garcilaso de la Vega
+2115150,2024,Clausura,16,2024-10-26,Universidad César Vallejo,Carlos A. Mannucci,0,2,2,-2,
+2115146,2024,Clausura,16,2024-10-27,Unión Comercio,Sporting Cristal,0,12,12,-12,
+2115147,2024,Clausura,16,2024-10-27,Sport Huancayo,Melgar,2,4,6,-2,Estadio Huancayo
+2115148,2024,Clausura,16,2024-10-27,Universitario,Cienciano,3,1,4,2,"Estadio Monumental ""U"""
+2115152,2024,Clausura,16,2024-10-27,Sport Boys,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Miguel Grau del Callao
+2115145,2024,Clausura,16,2024-10-28,Comerciantes Unidos,Asociación Deportiva Tarma,0,0,0,0,Estadio Juan Maldonado Gamarra
+2115149,2024,Clausura,16,2024-10-28,Cusco FC,Atlético Grau,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2115151,2024,Clausura,16,2024-10-28,Alianza Atlético,Los Chankas,1,0,1,1,Estadio Melanio Coloma
+2115153,2024,Clausura,17,2024-10-31,Cienciano,Unión Comercio,7,0,7,7,Estadio Inca Garcilaso de la Vega
+2115161,2024,Clausura,17,2024-11-01,Asociación Deportiva Tarma,Sport Boys,1,0,1,1,Estadio Unión Tarma
+2115155,2024,Clausura,17,2024-11-02,Universidad Técnica de Cajamarca,Sport Huancayo,1,1,2,0,Estadio Héroes de San Ramón
+2115158,2024,Clausura,17,2024-11-02,Atlético Grau,Universidad César Vallejo,3,1,4,2,
+2115159,2024,Clausura,17,2024-11-02,Carlos A. Mannucci,Alianza Atlético,2,2,4,0,Estadio Mansiche
+2115154,2024,Clausura,17,2024-11-03,Melgar,Deportivo Garcilaso,1,1,2,0,
+2115156,2024,Clausura,17,2024-11-03,Sporting Cristal,Comerciantes Unidos,3,0,3,3,Estadio Alberto Gallardo
+2115157,2024,Clausura,17,2024-11-03,Alianza Lima,Cusco FC,1,2,3,-1,Estadio Alejandro Villanueva
+2115160,2024,Clausura,17,2024-11-03,Los Chankas,Universitario,0,0,0,0,Estadio Los Chankas
+2204391,2025,Apertura,1,2025-02-07,Sport Huancayo,Alianza Atlético,2,1,3,1,Estadio Huancayo
+2204387,2025,Apertura,1,2025-02-08,Alianza Lima,Cusco FC,3,0,3,3,Estadio Alejandro Villanueva
+2204390,2025,Apertura,1,2025-02-08,Melgar,Universidad Técnica de Cajamarca,3,0,3,3,
+2204395,2025,Apertura,1,2025-02-08,Atlético Grau,Ayacucho,1,0,1,1,
+2204388,2025,Apertura,1,2025-02-09,Comerciantes Unidos,Universitario,1,1,2,0,Estadio Juan Maldonado Gamarra
+2204389,2025,Apertura,1,2025-02-09,Alianza Universidad,Sporting Cristal,2,2,4,0,
+2204392,2025,Apertura,1,2025-02-09,Sport Boys,Juan Pablo II College,1,0,1,1,Estadio Miguel Grau del Callao
+2204393,2025,Apertura,1,2025-02-09,Cienciano,Asociación Deportiva Tarma,2,2,4,0,Estadio Inca Garcilaso de la Vega
+2204394,2025,Apertura,1,2025-02-10,Los Chankas,Deportivo Garcilaso,2,2,4,0,Estadio Los Chankas
+2204400,2025,Apertura,2,2025-02-14,Cusco FC,Melgar,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2204401,2025,Apertura,2,2025-02-14,Universidad Técnica de Cajamarca,Deportivo Binacional,0,4,4,-4,Estadio Héroes de San Ramón
+2204396,2025,Apertura,2,2025-02-15,Universitario,Cienciano,3,2,5,1,"Estadio Monumental ""U"""
+2204399,2025,Apertura,2,2025-02-15,Alianza Atlético,Alianza Lima,3,1,4,2,
+2204404,2025,Apertura,2,2025-02-15,Asociación Deportiva Tarma,Atlético Grau,4,3,7,1,
+2204397,2025,Apertura,2,2025-02-16,Deportivo Garcilaso,Comerciantes Unidos,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2204402,2025,Apertura,2,2025-02-16,Sporting Cristal,Sport Boys,2,1,3,1,Estadio Alberto Gallardo
+2204403,2025,Apertura,2,2025-02-16,Juan Pablo II College,Sport Huancayo,0,1,1,-1,
+2204398,2025,Apertura,2,2025-02-17,Ayacucho,Alianza Universidad,3,2,5,1,Estadio Ciudad de Cumaná
+2210294,2025,Apertura,3,2025-02-21,Alianza Lima,Juan Pablo II College,1,0,1,1,Estadio Alejandro Villanueva
+2210295,2025,Apertura,3,2025-02-22,Comerciantes Unidos,Los Chankas,1,1,2,0,Estadio Juan Maldonado Gamarra
+2210296,2025,Apertura,3,2025-02-22,Sport Boys,Ayacucho,2,1,3,1,Estadio Miguel Grau del Callao
+2210297,2025,Apertura,3,2025-02-22,Sport Huancayo,Sporting Cristal,0,1,1,-1,Estadio Huancayo
+2210298,2025,Apertura,3,2025-02-22,Cienciano,Deportivo Garcilaso,2,3,5,-1,Estadio Inca Garcilaso de la Vega
+2210299,2025,Apertura,3,2025-02-23,Alianza Universidad,Asociación Deportiva Tarma,2,3,5,-1,
+2210301,2025,Apertura,3,2025-02-23,Melgar,Alianza Atlético,2,1,3,1,
+2210302,2025,Apertura,3,2025-02-24,Deportivo Binacional,Cusco FC,1,2,3,-1,Estadio Guillermo Briceño Rosamedina
+2210311,2025,Apertura,4,2025-02-27,Asociación Deportiva Tarma,Sport Boys,2,2,4,0,
+2210308,2025,Apertura,4,2025-02-28,Deportivo Garcilaso,Atlético Grau,2,0,2,2,Estadio Inca Garcilaso de la Vega
+2210304,2025,Apertura,4,2025-03-01,Cusco FC,Universidad Técnica de Cajamarca,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2210309,2025,Apertura,4,2025-03-01,Alianza Atlético,Deportivo Binacional,4,1,5,3,
+2210310,2025,Apertura,4,2025-03-01,Sporting Cristal,Alianza Lima,1,2,3,-1,Estadio Alberto Gallardo
+2210305,2025,Apertura,4,2025-03-02,Ayacucho,Sport Huancayo,1,1,2,0,Estadio Ciudad de Cumaná
+2210307,2025,Apertura,4,2025-03-02,Universitario,Alianza Universidad,4,0,4,4,"Estadio Monumental ""U"""
+2210317,2025,Apertura,5,2025-03-07,Alianza Lima,Ayacucho,2,0,2,2,Estadio Alejandro Villanueva
+2210319,2025,Apertura,5,2025-03-07,Alianza Universidad,Deportivo Garcilaso,0,0,0,0,
+2210316,2025,Apertura,5,2025-03-08,Universidad Técnica de Cajamarca,Alianza Atlético,0,0,0,0,Estadio Héroes de San Ramón
+2210318,2025,Apertura,5,2025-03-08,Sport Huancayo,Asociación Deportiva Tarma,2,1,3,1,Estadio Huancayo
+2210320,2025,Apertura,5,2025-03-08,Melgar,Sporting Cristal,1,0,1,1,
+2210312,2025,Apertura,5,2025-03-09,Cienciano,Comerciantes Unidos,3,2,5,1,Estadio Inca Garcilaso de la Vega
+2210315,2025,Apertura,5,2025-03-09,Sport Boys,Universitario,0,2,2,-2,Estadio Miguel Grau del Callao
+2210313,2025,Apertura,5,2025-03-10,Deportivo Binacional,Juan Pablo II College,2,0,2,2,Estadio Guillermo Briceño Rosamedina
+2210314,2025,Apertura,5,2025-03-10,Atlético Grau,Los Chankas,2,1,3,1,
+2210303,2025,Apertura,4,2025-03-23,Los Chankas,Cienciano,0,0,0,0,Estadio Los Chankas
+2210321,2025,Apertura,6,2025-03-27,Comerciantes Unidos,Atlético Grau,2,2,4,0,Estadio Juan Maldonado Gamarra
+2210327,2025,Apertura,6,2025-03-27,Ayacucho,Melgar,2,3,5,-1,Estadio Ciudad de Cumaná
+2210324,2025,Apertura,6,2025-03-28,Alianza Atlético,Cusco FC,2,4,6,-2,
+2210326,2025,Apertura,6,2025-03-28,Universitario,Sport Huancayo,3,1,4,2,"Estadio Monumental ""U"""
+2210322,2025,Apertura,6,2025-03-29,Deportivo Garcilaso,Sport Boys,4,0,4,4,Estadio Inca Garcilaso de la Vega
+2210328,2025,Apertura,6,2025-03-29,Asociación Deportiva Tarma,Alianza Lima,3,0,3,3,
+2210329,2025,Apertura,6,2025-03-29,Sporting Cristal,Deportivo Binacional,5,0,5,5,Estadio Alberto Gallardo
+2210323,2025,Apertura,6,2025-03-30,Juan Pablo II College,Universidad Técnica de Cajamarca,4,2,6,2,
+2210325,2025,Apertura,6,2025-03-30,Los Chankas,Alianza Universidad,3,1,4,2,Estadio Los Chankas
+2210330,2025,Apertura,7,2025-04-04,Deportivo Binacional,Ayacucho,1,1,2,0,Estadio Guillermo Briceño Rosamedina
+2210331,2025,Apertura,7,2025-04-04,Sport Huancayo,Deportivo Garcilaso,0,3,3,-3,Estadio Huancayo
+2210332,2025,Apertura,7,2025-04-05,Atlético Grau,Cienciano,1,1,2,0,
+2210333,2025,Apertura,7,2025-04-05,Melgar,Asociación Deportiva Tarma,4,0,4,4,
+2210335,2025,Apertura,7,2025-04-05,Alianza Lima,Universitario,1,1,2,0,Estadio Alejandro Villanueva
+2210334,2025,Apertura,7,2025-04-06,Cusco FC,Juan Pablo II College,4,2,6,2,Estadio Inca Garcilaso de la Vega
+2210336,2025,Apertura,7,2025-04-06,Alianza Universidad,Comerciantes Unidos,0,2,2,-2,
+2210337,2025,Apertura,7,2025-04-06,Universidad Técnica de Cajamarca,Sporting Cristal,4,1,5,3,Estadio Héroes de San Ramón
+2210338,2025,Apertura,7,2025-04-06,Sport Boys,Los Chankas,1,1,2,0,Estadio Miguel Grau del Callao
+2210341,2025,Apertura,8,2025-04-11,Los Chankas,Sport Huancayo,1,3,4,-2,Estadio Los Chankas
+2210347,2025,Apertura,8,2025-04-11,Ayacucho,Universidad Técnica de Cajamarca,0,1,1,-1,Estadio Ciudad de Cumaná
+2210339,2025,Apertura,8,2025-04-12,Cienciano,Alianza Universidad,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2210340,2025,Apertura,8,2025-04-12,Juan Pablo II College,Alianza Atlético,1,0,1,1,
+2210342,2025,Apertura,8,2025-04-13,Sporting Cristal,Cusco FC,1,0,1,1,Estadio Alberto Gallardo
+2210343,2025,Apertura,8,2025-04-13,Universitario,Melgar,4,1,5,3,"Estadio Monumental ""U"""
+2210344,2025,Apertura,8,2025-04-13,Comerciantes Unidos,Sport Boys,0,4,4,-4,Estadio Juan Maldonado Gamarra
+2210346,2025,Apertura,8,2025-04-13,Asociación Deportiva Tarma,Deportivo Binacional,1,1,2,0,
+2210345,2025,Apertura,8,2025-04-14,Deportivo Garcilaso,Alianza Lima,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2210356,2025,Apertura,9,2025-04-17,Alianza Universidad,Atlético Grau,0,0,0,0,
+2210351,2025,Apertura,9,2025-04-18,Melgar,Deportivo Garcilaso,1,2,3,-1,
+2210352,2025,Apertura,9,2025-04-18,Alianza Lima,Los Chankas,1,0,1,1,Estadio Alejandro Villanueva
+2210353,2025,Apertura,9,2025-04-18,Deportivo Binacional,Universitario,1,3,4,-2,Estadio Guillermo Briceño Rosamedina
+2210349,2025,Apertura,9,2025-04-19,Sport Boys,Cienciano,2,2,4,0,Estadio Miguel Grau del Callao
+2210350,2025,Apertura,9,2025-04-19,Cusco FC,Ayacucho,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2210354,2025,Apertura,9,2025-04-19,Alianza Atlético,Sporting Cristal,1,0,1,1,
+2210348,2025,Apertura,9,2025-04-20,Universidad Técnica de Cajamarca,Asociación Deportiva Tarma,0,1,1,-1,Estadio Héroes de San Ramón
+2210355,2025,Apertura,9,2025-04-20,Sport Huancayo,Comerciantes Unidos,4,2,6,2,Estadio Huancayo
+2210362,2025,Apertura,10,2025-04-26,Ayacucho,Alianza Atlético,0,2,2,-2,Estadio Ciudad de Cumaná
+2210365,2025,Apertura,10,2025-04-26,Deportivo Garcilaso,Deportivo Binacional,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2210361,2025,Apertura,10,2025-04-27,Atlético Grau,Sport Boys,3,3,6,0,
+2210363,2025,Apertura,10,2025-04-27,Universitario,Universidad Técnica de Cajamarca,6,0,6,6,"Estadio Monumental ""U"""
+2210364,2025,Apertura,10,2025-04-27,Los Chankas,Melgar,1,1,2,0,Estadio Los Chankas
+2210357,2025,Apertura,10,2025-04-28,Asociación Deportiva Tarma,Cusco FC,2,1,3,1,
+2210359,2025,Apertura,10,2025-04-28,Cienciano,Sport Huancayo,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2210360,2025,Apertura,10,2025-04-28,Sporting Cristal,Juan Pablo II College,3,2,5,1,Estadio Alberto Gallardo
+2210374,2025,Apertura,11,2025-05-01,Melgar,Comerciantes Unidos,1,1,2,0,
+2210369,2025,Apertura,11,2025-05-02,Sport Huancayo,Atlético Grau,3,0,3,3,Estadio Huancayo
+2210373,2025,Apertura,11,2025-05-02,Alianza Lima,Cienciano,0,1,1,-1,Estadio Alejandro Villanueva
+2210370,2025,Apertura,11,2025-05-03,Cusco FC,Universitario,2,0,2,2,Estadio Inca Garcilaso de la Vega
+2210371,2025,Apertura,11,2025-05-03,Universidad Técnica de Cajamarca,Deportivo Garcilaso,2,1,3,1,Estadio Héroes de San Ramón
+2210372,2025,Apertura,11,2025-05-03,Juan Pablo II College,Ayacucho,0,0,0,0,
+2210366,2025,Apertura,11,2025-05-04,Alianza Atlético,Asociación Deportiva Tarma,2,0,2,2,
+2210367,2025,Apertura,11,2025-05-04,Sport Boys,Alianza Universidad,4,2,6,2,Estadio Miguel Grau del Callao
+2210368,2025,Apertura,11,2025-05-04,Deportivo Binacional,Los Chankas,1,2,3,-1,Estadio Guillermo Briceño Rosamedina
+2210378,2025,Apertura,12,2025-05-09,Comerciantes Unidos,Deportivo Binacional,1,1,2,0,Estadio Juan Maldonado Gamarra
+2210375,2025,Apertura,12,2025-05-10,Ayacucho,Sporting Cristal,1,4,5,-3,Estadio Ciudad de Cumaná
+2210379,2025,Apertura,12,2025-05-10,Atlético Grau,Alianza Lima,1,1,2,0,
+2210381,2025,Apertura,12,2025-05-10,Cienciano,Melgar,1,2,3,-1,Estadio Inca Garcilaso de la Vega
+2210376,2025,Apertura,12,2025-05-11,Deportivo Garcilaso,Cusco FC,1,3,4,-2,Estadio Inca Garcilaso de la Vega
+2210377,2025,Apertura,12,2025-05-11,Universitario,Alianza Atlético,0,1,1,-1,"Estadio Monumental ""U"""
+2210382,2025,Apertura,12,2025-05-11,Asociación Deportiva Tarma,Juan Pablo II College,2,2,4,0,
+2210383,2025,Apertura,12,2025-05-11,Los Chankas,Universidad Técnica de Cajamarca,2,1,3,1,Estadio Los Chankas
+2210380,2025,Apertura,12,2025-05-12,Alianza Universidad,Sport Huancayo,0,1,1,-1,
+2210392,2025,Apertura,13,2025-05-16,Alianza Atlético,Deportivo Garcilaso,1,0,1,1,
+2210384,2025,Apertura,13,2025-05-17,Universidad Técnica de Cajamarca,Comerciantes Unidos,2,0,2,2,Estadio Héroes de San Ramón
+2210385,2025,Apertura,13,2025-05-17,Sporting Cristal,Asociación Deportiva Tarma,2,1,3,1,Estadio Alberto Gallardo
+2210386,2025,Apertura,13,2025-05-17,Cusco FC,Los Chankas,3,3,6,0,Estadio Inca Garcilaso de la Vega
+2210387,2025,Apertura,13,2025-05-18,Melgar,Atlético Grau,1,1,2,0,
+2210390,2025,Apertura,13,2025-05-18,Juan Pablo II College,Universitario,2,0,2,2,
+2210391,2025,Apertura,13,2025-05-18,Sport Huancayo,Sport Boys,1,0,1,1,Estadio Huancayo
+2210388,2025,Apertura,13,2025-05-19,Alianza Lima,Alianza Universidad,2,0,2,2,Estadio Alejandro Villanueva
+2210389,2025,Apertura,13,2025-05-19,Deportivo Binacional,Cienciano,1,1,2,0,Estadio Guillermo Briceño Rosamedina
+2210399,2025,Apertura,14,2025-05-22,Universitario,Sporting Cristal,2,0,2,2,"Estadio Monumental ""U"""
+2210396,2025,Apertura,14,2025-05-23,Sport Boys,Alianza Lima,0,1,1,-1,Estadio Miguel Grau del Callao
+2210401,2025,Apertura,14,2025-05-23,Alianza Universidad,Melgar,1,1,2,0,
+2210394,2025,Apertura,14,2025-05-24,Atlético Grau,Deportivo Binacional,3,0,3,3,
+2210398,2025,Apertura,14,2025-05-24,Comerciantes Unidos,Cusco FC,1,2,3,-1,Estadio Juan Maldonado Gamarra
+2210400,2025,Apertura,14,2025-05-24,Cienciano,Universidad Técnica de Cajamarca,6,1,7,5,Estadio Inca Garcilaso de la Vega
+2210393,2025,Apertura,14,2025-05-25,Asociación Deportiva Tarma,Ayacucho,0,1,1,-1,
+2210395,2025,Apertura,14,2025-05-25,Deportivo Garcilaso,Juan Pablo II College,4,0,4,4,Estadio Inca Garcilaso de la Vega
+2210397,2025,Apertura,14,2025-06-01,Los Chankas,Alianza Atlético,1,2,3,-1,Estadio Los Chankas
+2210407,2025,Apertura,15,2025-06-12,Alianza Atlético,Comerciantes Unidos,3,0,3,3,
+2210404,2025,Apertura,15,2025-06-13,Cusco FC,Cienciano,0,0,0,0,Estadio Inca Garcilaso de la Vega
+2210405,2025,Apertura,15,2025-06-13,Universidad Técnica de Cajamarca,Atlético Grau,0,2,2,-2,Estadio Héroes de San Ramón
+2210402,2025,Apertura,15,2025-06-14,Juan Pablo II College,Los Chankas,3,0,3,3,
+2210403,2025,Apertura,15,2025-06-14,Melgar,Sport Boys,2,1,3,1,
+2210406,2025,Apertura,15,2025-06-14,Alianza Lima,Sport Huancayo,0,0,0,0,Estadio Alejandro Villanueva
+2210408,2025,Apertura,15,2025-06-15,Deportivo Binacional,Alianza Universidad,1,1,2,0,Estadio Guillermo Briceño Rosamedina
+2210409,2025,Apertura,15,2025-06-15,Sporting Cristal,Deportivo Garcilaso,3,2,5,1,Estadio Alberto Gallardo
+2210410,2025,Apertura,15,2025-06-15,Ayacucho,Universitario,0,1,1,-1,Estadio Ciudad de Cumaná
+2210358,2025,Apertura,10,2025-06-18,Comerciantes Unidos,Alianza Lima,0,1,1,-1,Estadio Juan Maldonado Gamarra
+2210418,2025,Apertura,16,2025-06-19,Atlético Grau,Cusco FC,0,0,0,0,
+2210413,2025,Apertura,16,2025-06-20,Universitario,Asociación Deportiva Tarma,5,0,5,5,"Estadio Monumental ""U"""
+2210416,2025,Apertura,16,2025-06-20,Alianza Universidad,Universidad Técnica de Cajamarca,1,2,3,-1,
+2210411,2025,Apertura,16,2025-06-21,Deportivo Garcilaso,Ayacucho,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2210417,2025,Apertura,16,2025-06-21,Los Chankas,Sporting Cristal,3,1,4,2,Estadio Los Chankas
+2210419,2025,Apertura,16,2025-06-21,Sport Huancayo,Melgar,2,2,4,0,Estadio Huancayo
+2210412,2025,Apertura,16,2025-06-22,Comerciantes Unidos,Juan Pablo II College,3,0,3,3,Estadio Juan Maldonado Gamarra
+2210414,2025,Apertura,16,2025-06-22,Cienciano,Alianza Atlético,3,2,5,1,Estadio Inca Garcilaso de la Vega
+2210415,2025,Apertura,16,2025-06-22,Sport Boys,Deportivo Binacional,3,1,4,2,Estadio Miguel Grau del Callao
+2210300,2025,Apertura,3,2025-06-25,Atlético Grau,Universitario,0,2,2,-2,
+2210423,2025,Apertura,17,2025-06-27,Juan Pablo II College,Cienciano,2,2,4,0,
+2210425,2025,Apertura,17,2025-06-27,Ayacucho,Los Chankas,1,2,3,-1,Estadio Ciudad de Cumaná
+2210428,2025,Apertura,17,2025-06-27,Deportivo Binacional,Sport Huancayo,1,0,1,1,Estadio Guillermo Briceño Rosamedina
+2210420,2025,Apertura,17,2025-06-28,Universidad Técnica de Cajamarca,Sport Boys,1,1,2,0,Estadio Héroes de San Ramón
+2210426,2025,Apertura,17,2025-06-28,Asociación Deportiva Tarma,Deportivo Garcilaso,0,0,0,0,
+2210427,2025,Apertura,17,2025-06-28,Melgar,Alianza Lima,0,1,1,-1,
+2210421,2025,Apertura,17,2025-06-29,Sporting Cristal,Comerciantes Unidos,2,0,2,2,Estadio Alberto Gallardo
+2210422,2025,Apertura,17,2025-06-29,Cusco FC,Alianza Universidad,4,1,5,3,Estadio Inca Garcilaso de la Vega
+2210424,2025,Apertura,17,2025-06-29,Alianza Atlético,Atlético Grau,2,1,3,1,
+2210306,2025,Apertura,4,2025-07-02,Juan Pablo II College,Melgar,1,1,2,0,
+2210436,2025,Apertura,18,2025-07-04,Los Chankas,Asociación Deportiva Tarma,1,1,2,0,Estadio Los Chankas
+2210437,2025,Apertura,18,2025-07-04,Sport Huancayo,Universidad Técnica de Cajamarca,1,0,1,1,Estadio Huancayo
+2210429,2025,Apertura,18,2025-07-05,Alianza Lima,Deportivo Binacional,5,1,6,4,Estadio Alejandro Villanueva
+2210432,2025,Apertura,18,2025-07-05,Alianza Universidad,Alianza Atlético,2,0,2,2,
+2210433,2025,Apertura,18,2025-07-05,Comerciantes Unidos,Ayacucho,0,1,1,-1,Estadio Juan Maldonado Gamarra
+2210435,2025,Apertura,18,2025-07-05,Cienciano,Sporting Cristal,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2210430,2025,Apertura,18,2025-07-06,Deportivo Garcilaso,Universitario,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2210431,2025,Apertura,18,2025-07-06,Sport Boys,Cusco FC,1,2,3,-1,Estadio Miguel Grau del Callao
+2210434,2025,Apertura,18,2025-07-06,Atlético Grau,Juan Pablo II College,2,0,2,2,
+2210441,2025,Apertura,19,2025-07-11,Asociación Deportiva Tarma,Comerciantes Unidos,1,0,1,1,
+2210438,2025,Apertura,19,2025-07-12,Alianza Atlético,Sport Boys,1,0,1,1,
+2210443,2025,Apertura,19,2025-07-12,Universitario,Los Chankas,0,0,0,0,"Estadio Monumental ""U"""
+2210445,2025,Apertura,19,2025-07-12,Deportivo Binacional,Melgar,1,1,2,0,Estadio Guillermo Briceño Rosamedina
+2210446,2025,Apertura,19,2025-07-12,Universidad Técnica de Cajamarca,Alianza Lima,0,0,0,0,Estadio Héroes de San Ramón
+2210439,2025,Apertura,19,2025-07-13,Sporting Cristal,Atlético Grau,2,1,3,1,Estadio Alberto Gallardo
+2210440,2025,Apertura,19,2025-07-13,Juan Pablo II College,Alianza Universidad,1,0,1,1,
+2210442,2025,Apertura,19,2025-07-13,Cusco FC,Sport Huancayo,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2210444,2025,Apertura,19,2025-07-13,Ayacucho,Cienciano,1,0,1,1,Estadio Ciudad de Cumaná
+2280082,2025,Clausura,1,2025-07-18,Alianza Atlético,Sport Huancayo,0,0,0,0,
+2280083,2025,Clausura,1,2025-07-18,Universitario,Comerciantes Unidos,3,1,4,2,"Estadio Monumental ""U"""
+2291198,2025,Clausura,1,2025-07-18,Deportivo Garcilaso,Los Chankas,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2280084,2025,Clausura,1,2025-07-19,Universidad Técnica de Cajamarca,Melgar,1,2,3,-1,Estadio Héroes de San Ramón
+2280085,2025,Clausura,1,2025-07-19,Asociación Deportiva Tarma,Cienciano,1,0,1,1,
+2280086,2025,Clausura,1,2025-07-19,Cusco FC,Alianza Lima,2,0,2,2,Estadio Inca Garcilaso de la Vega
+2280087,2025,Clausura,1,2025-07-20,Sporting Cristal,Alianza Universidad,3,0,3,3,Estadio Alberto Gallardo
+2280088,2025,Clausura,1,2025-07-20,Ayacucho,Atlético Grau,1,2,3,-1,Estadio Ciudad de Cumaná
+2280089,2025,Clausura,1,2025-07-20,Juan Pablo II College,Sport Boys,3,0,3,3,
+2280090,2025,Clausura,2,2025-07-25,Sport Huancayo,Juan Pablo II College,5,1,6,4,Estadio Huancayo
+2295180,2025,Clausura,2,2025-07-25,Deportivo Binacional,Universidad Técnica de Cajamarca,0,0,0,0,Estadio Guillermo Briceño Rosamedina
+2280092,2025,Clausura,2,2025-07-26,Sport Boys,Sporting Cristal,0,2,2,-2,Estadio Miguel Grau del Callao
+2280093,2025,Clausura,2,2025-07-26,Cienciano,Universitario,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2295230,2025,Clausura,2,2025-07-26,Alianza Universidad,Ayacucho,1,2,3,-1,
+2280094,2025,Clausura,2,2025-07-27,Melgar,Cusco FC,0,2,2,-2,
+2280095,2025,Clausura,2,2025-07-27,Comerciantes Unidos,Deportivo Garcilaso,0,0,0,0,Estadio Juan Maldonado Gamarra
+2280096,2025,Clausura,2,2025-07-27,Alianza Lima,Alianza Atlético,1,1,2,0,Estadio Alejandro Villanueva
+2284162,2025,Clausura,3,2025-07-30,Ayacucho,Sport Boys,0,0,0,0,Estadio Ciudad de Cumaná
+2284163,2025,Clausura,3,2025-07-30,Sporting Cristal,Sport Huancayo,5,0,5,5,Estadio Alberto Gallardo
+2284164,2025,Clausura,3,2025-07-31,Asociación Deportiva Tarma,Alianza Universidad,0,3,3,-3,
+2284165,2025,Clausura,3,2025-07-31,Cusco FC,Deportivo Binacional,2,0,2,2,Estadio Inca Garcilaso de la Vega
+2284166,2025,Clausura,3,2025-07-31,Juan Pablo II College,Alianza Lima,1,2,3,-1,
+2284167,2025,Clausura,3,2025-07-31,Universitario,Atlético Grau,3,1,4,2,"Estadio Monumental ""U"""
+2284168,2025,Clausura,3,2025-08-01,Los Chankas,Comerciantes Unidos,3,2,5,1,Estadio Los Chankas
+2284169,2025,Clausura,3,2025-08-01,Alianza Atlético,Melgar,0,0,0,0,
+2284170,2025,Clausura,3,2025-08-01,Deportivo Garcilaso,Cienciano,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2289690,2025,Clausura,4,2025-08-03,Sport Huancayo,Ayacucho,3,1,4,2,Estadio Huancayo
+2289691,2025,Clausura,4,2025-08-04,Universidad Técnica de Cajamarca,Cusco FC,1,2,3,-1,Estadio Héroes de San Ramón
+2289692,2025,Clausura,4,2025-08-04,Sport Boys,Asociación Deportiva Tarma,1,0,1,1,Estadio Miguel Grau del Callao
+2289693,2025,Clausura,4,2025-08-04,Cienciano,Los Chankas,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2289694,2025,Clausura,4,2025-08-05,Alianza Universidad,Universitario,0,2,2,-2,
+2289695,2025,Clausura,4,2025-08-05,Melgar,Juan Pablo II College,1,1,2,0,
+2289696,2025,Clausura,4,2025-08-05,Alianza Lima,Sporting Cristal,0,0,0,0,Estadio Alejandro Villanueva
+2289697,2025,Clausura,4,2025-08-06,Atlético Grau,Deportivo Garcilaso,1,1,2,0,
+2289698,2025,Clausura,4,2025-08-06,Deportivo Binacional,Alianza Atlético,2,0,2,2,Estadio Guillermo Briceño Rosamedina
+2291905,2025,Clausura,5,2025-08-08,Comerciantes Unidos,Cienciano,1,1,2,0,Estadio Juan Maldonado Gamarra
+2291906,2025,Clausura,5,2025-08-09,Ayacucho,Alianza Lima,0,1,1,-1,Estadio Ciudad de Cumaná
+2291907,2025,Clausura,5,2025-08-09,Universitario,Sport Boys,1,0,1,1,"Estadio Monumental ""U"""
+2307308,2025,Clausura,5,2025-08-09,Asociación Deportiva Tarma,Sport Huancayo,1,0,1,1,
+2291908,2025,Clausura,5,2025-08-10,Sporting Cristal,Melgar,1,0,1,1,Estadio Alberto Gallardo
+2293374,2025,Clausura,5,2025-08-10,Los Chankas,Atlético Grau,3,2,5,1,Estadio Los Chankas
+2293375,2025,Clausura,5,2025-08-10,Juan Pablo II College,Deportivo Binacional,0,0,0,0,
+2291909,2025,Clausura,5,2025-08-11,Alianza Atlético,Universidad Técnica de Cajamarca,2,0,2,2,
+2291910,2025,Clausura,5,2025-08-11,Deportivo Garcilaso,Alianza Universidad,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2295996,2025,Clausura,6,2025-08-15,Atlético Grau,Comerciantes Unidos,1,2,3,-1,
+2295997,2025,Clausura,6,2025-08-15,Sport Boys,Deportivo Garcilaso,0,1,1,-1,Estadio Miguel Grau del Callao
+2295999,2025,Clausura,6,2025-08-16,Universidad Técnica de Cajamarca,Juan Pablo II College,0,0,0,0,Estadio Héroes de San Ramón
+2296000,2025,Clausura,6,2025-08-16,Deportivo Binacional,Sporting Cristal,1,3,4,-2,Estadio Guillermo Briceño Rosamedina
+2296001,2025,Clausura,6,2025-08-16,Alianza Lima,Asociación Deportiva Tarma,3,1,4,2,Estadio Alejandro Villanueva
+2296002,2025,Clausura,6,2025-08-17,Sport Huancayo,Universitario,1,1,2,0,Estadio Huancayo
+2296003,2025,Clausura,6,2025-08-17,Melgar,Ayacucho,2,1,3,1,
+2296004,2025,Clausura,6,2025-08-17,Cusco FC,Alianza Atlético,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2296006,2025,Clausura,7,2025-08-22,Juan Pablo II College,Cusco FC,0,0,0,0,
+2296007,2025,Clausura,7,2025-08-23,Sporting Cristal,Universidad Técnica de Cajamarca,2,2,4,0,Estadio Alberto Gallardo
+2296008,2025,Clausura,7,2025-08-23,Los Chankas,Sport Boys,2,1,3,1,Estadio Los Chankas
+2296009,2025,Clausura,7,2025-08-23,Comerciantes Unidos,Alianza Universidad,1,2,3,-1,Estadio Juan Maldonado Gamarra
+2296010,2025,Clausura,7,2025-08-23,Deportivo Garcilaso,Sport Huancayo,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2296011,2025,Clausura,7,2025-08-24,Asociación Deportiva Tarma,Melgar,2,2,4,0,
+2296012,2025,Clausura,7,2025-08-24,Universitario,Alianza Lima,0,0,0,0,"Estadio Monumental ""U"""
+2296111,2025,Clausura,7,2025-08-24,Cienciano,Atlético Grau,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2295998,2025,Clausura,6,2025-08-30,Alianza Universidad,Los Chankas,2,1,3,1,
+2280091,2025,Clausura,2,2025-08-31,Atlético Grau,Asociación Deportiva Tarma,2,0,2,2,
+2314307,2025,Clausura,8,2025-09-12,Universidad Técnica de Cajamarca,Ayacucho,0,1,1,-1,Estadio Héroes de San Ramón
+2314308,2025,Clausura,8,2025-09-12,Sport Huancayo,Los Chankas,1,2,3,-1,Estadio Huancayo
+2314305,2025,Clausura,8,2025-09-13,Alianza Lima,Deportivo Garcilaso,3,4,7,-1,Estadio Alejandro Villanueva
+2314309,2025,Clausura,8,2025-09-13,Sport Boys,Comerciantes Unidos,0,1,1,-1,Estadio Miguel Grau del Callao
+2314310,2025,Clausura,8,2025-09-13,Alianza Atlético,Juan Pablo II College,0,1,1,-1,
+2314304,2025,Clausura,8,2025-09-14,Melgar,Universitario,1,2,3,-1,
+2314306,2025,Clausura,8,2025-09-14,Alianza Universidad,Cienciano,0,3,3,-3,
+2314312,2025,Clausura,8,2025-09-14,Cusco FC,Sporting Cristal,3,2,5,1,Estadio Inca Garcilaso de la Vega
+2328776,2025,Clausura,9,2025-09-16,Asociación Deportiva Tarma,Universidad Técnica de Cajamarca,3,1,4,2,
+2328778,2025,Clausura,9,2025-09-16,Comerciantes Unidos,Sport Huancayo,2,0,2,2,Estadio Juan Maldonado Gamarra
+2328779,2025,Clausura,9,2025-09-17,Sporting Cristal,Alianza Atlético,0,0,0,0,Estadio Alberto Gallardo
+2328780,2025,Clausura,9,2025-09-17,Cienciano,Sport Boys,2,2,4,0,Estadio Inca Garcilaso de la Vega
+2328781,2025,Clausura,9,2025-09-18,Ayacucho,Cusco FC,0,1,1,-1,Estadio Ciudad de Cumaná
+2328782,2025,Clausura,9,2025-09-18,Atlético Grau,Alianza Universidad,2,0,2,2,
+2328783,2025,Clausura,9,2025-09-18,Deportivo Garcilaso,Melgar,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2328785,2025,Clausura,10,2025-09-20,Universidad Técnica de Cajamarca,Universitario,1,2,3,-1,Estadio Héroes de San Ramón
+2328786,2025,Clausura,10,2025-09-21,Melgar,Los Chankas,6,1,7,5,
+2328787,2025,Clausura,10,2025-09-21,Juan Pablo II College,Sporting Cristal,0,0,0,0,
+2328788,2025,Clausura,10,2025-09-21,Sport Huancayo,Cienciano,5,2,7,3,Estadio Huancayo
+2328789,2025,Clausura,10,2025-09-21,Alianza Lima,Comerciantes Unidos,4,0,4,4,Estadio Alejandro Villanueva
+2328790,2025,Clausura,10,2025-09-22,Alianza Atlético,Ayacucho,3,0,3,3,
+2328791,2025,Clausura,10,2025-09-22,Cusco FC,Asociación Deportiva Tarma,0,2,2,-2,Estadio Inca Garcilaso de la Vega
+2328792,2025,Clausura,10,2025-09-22,Sport Boys,Atlético Grau,1,1,2,0,Estadio Miguel Grau del Callao
+2341956,2025,Clausura,11,2025-09-25,Ayacucho,Juan Pablo II College,2,1,3,1,Estadio Ciudad de Cumaná
+2341957,2025,Clausura,11,2025-09-25,Deportivo Garcilaso,Universidad Técnica de Cajamarca,0,0,0,0,Estadio Inca Garcilaso de la Vega
+2341959,2025,Clausura,11,2025-09-26,Alianza Universidad,Sport Boys,2,3,5,-1,
+2341960,2025,Clausura,11,2025-09-26,Asociación Deportiva Tarma,Alianza Atlético,1,0,1,1,
+2341961,2025,Clausura,11,2025-09-26,Atlético Grau,Sport Huancayo,3,1,4,2,
+2341962,2025,Clausura,11,2025-09-27,Comerciantes Unidos,Melgar,1,1,2,0,Estadio Juan Maldonado Gamarra
+2341963,2025,Clausura,11,2025-09-27,Universitario,Cusco FC,3,2,5,1,"Estadio Monumental ""U"""
+2341964,2025,Clausura,11,2025-09-28,Cienciano,Alianza Lima,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2341966,2025,Clausura,12,2025-09-29,Universidad Técnica de Cajamarca,Los Chankas,2,0,2,2,Estadio Héroes de San Ramón
+2341967,2025,Clausura,12,2025-09-29,Sporting Cristal,Ayacucho,3,0,3,3,Estadio Alberto Gallardo
+2341968,2025,Clausura,12,2025-09-30,Sport Huancayo,Alianza Universidad,5,1,6,4,Estadio Huancayo
+2341969,2025,Clausura,12,2025-09-30,Juan Pablo II College,Asociación Deportiva Tarma,1,1,2,0,
+2341970,2025,Clausura,12,2025-09-30,Cusco FC,Deportivo Garcilaso,4,0,4,4,Estadio Inca Garcilaso de la Vega
+2341971,2025,Clausura,12,2025-10-01,Alianza Atlético,Universitario,0,2,2,-2,
+2341972,2025,Clausura,12,2025-10-01,Alianza Lima,Atlético Grau,2,1,3,1,Estadio Alejandro Villanueva
+2341973,2025,Clausura,12,2025-10-02,Melgar,Cienciano,2,0,2,2,
+2341974,2025,Clausura,13,2025-10-03,Comerciantes Unidos,Universidad Técnica de Cajamarca,2,1,3,1,Estadio Juan Maldonado Gamarra
+2341975,2025,Clausura,13,2025-10-04,Los Chankas,Cusco FC,2,1,3,1,Estadio Los Chankas
+2341976,2025,Clausura,13,2025-10-04,Asociación Deportiva Tarma,Sporting Cristal,3,2,5,1,
+2341977,2025,Clausura,13,2025-10-04,Sport Boys,Sport Huancayo,2,1,3,1,Estadio Miguel Grau del Callao
+2328775,2025,Clausura,9,2025-10-05,Universitario,Juan Pablo II College,3,0,3,3,"Estadio Monumental ""U"""
+2341979,2025,Clausura,13,2025-10-05,Alianza Universidad,Alianza Lima,2,1,3,1,
+2341980,2025,Clausura,13,2025-10-05,Atlético Grau,Melgar,0,0,0,0,
+2341981,2025,Clausura,13,2025-10-05,Deportivo Garcilaso,Alianza Atlético,2,4,6,-2,Estadio Inca Garcilaso de la Vega
+2365169,2025,Clausura,14,2025-10-12,Ayacucho,Asociación Deportiva Tarma,2,2,4,0,Estadio Ciudad de Cumaná
+2365170,2025,Clausura,14,2025-10-12,Alianza Atlético,Los Chankas,1,0,1,1,
+2365171,2025,Clausura,14,2025-10-12,Cusco FC,Comerciantes Unidos,1,1,2,0,Estadio Inca Garcilaso de la Vega
+2365172,2025,Clausura,14,2025-10-13,Universidad Técnica de Cajamarca,Cienciano,0,2,2,-2,Estadio Héroes de San Ramón
+2365173,2025,Clausura,14,2025-10-13,Juan Pablo II College,Deportivo Garcilaso,0,1,1,-1,
+2365174,2025,Clausura,14,2025-10-14,Melgar,Alianza Universidad,2,1,3,1,
+2365177,2025,Clausura,14,2025-10-16,Alianza Lima,Sport Boys,3,1,4,2,Estadio Alejandro Villanueva
+2365178,2025,Clausura,15,2025-10-18,Los Chankas,Juan Pablo II College,1,0,1,1,Estadio Los Chankas
+2365179,2025,Clausura,15,2025-10-18,Comerciantes Unidos,Alianza Atlético,1,0,1,1,Estadio Juan Maldonado Gamarra
+2365180,2025,Clausura,15,2025-10-18,Cienciano,Cusco FC,1,2,3,-1,Estadio Inca Garcilaso de la Vega
+2365181,2025,Clausura,15,2025-10-19,Atlético Grau,Universidad Técnica de Cajamarca,0,2,2,-2,
+2365182,2025,Clausura,15,2025-10-19,Deportivo Garcilaso,Sporting Cristal,0,1,1,-1,Estadio Inca Garcilaso de la Vega
+2365183,2025,Clausura,15,2025-10-20,Universitario,Ayacucho,2,1,3,1,"Estadio Monumental ""U"""
+2365184,2025,Clausura,15,2025-10-20,Sport Huancayo,Alianza Lima,1,2,3,-1,Estadio Huancayo
+2365186,2025,Clausura,15,2025-10-20,Sport Boys,Melgar,1,0,1,1,Estadio Miguel Grau del Callao
+2365175,2025,Clausura,14,2025-10-24,Sporting Cristal,Universitario,0,1,1,-1,Estadio Alberto Gallardo
+2369465,2025,Clausura,16,2025-10-24,Juan Pablo II College,Comerciantes Unidos,0,1,1,-1,
+2369466,2025,Clausura,16,2025-10-25,Ayacucho,Deportivo Garcilaso,4,2,6,2,Estadio Ciudad de Cumaná
+2369467,2025,Clausura,16,2025-10-25,Alianza Atlético,Cienciano,0,1,1,-1,
+2369468,2025,Clausura,16,2025-10-25,Cusco FC,Atlético Grau,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2369469,2025,Clausura,16,2025-10-26,Sporting Cristal,Los Chankas,0,1,1,-1,Estadio Alberto Gallardo
+2369470,2025,Clausura,16,2025-10-26,Universidad Técnica de Cajamarca,Alianza Universidad,3,2,5,1,Estadio Héroes de San Ramón
+2369471,2025,Clausura,16,2025-10-26,Asociación Deportiva Tarma,Universitario,1,2,3,-1,
+2369472,2025,Clausura,16,2025-10-26,Melgar,Sport Huancayo,2,0,2,2,
+2369473,2025,Clausura,17,2025-10-31,Alianza Lima,Melgar,2,2,4,0,Estadio Alejandro Villanueva
+2369474,2025,Clausura,17,2025-11-01,Los Chankas,Ayacucho,1,0,1,1,Estadio Los Chankas
+2369475,2025,Clausura,17,2025-11-01,Comerciantes Unidos,Sporting Cristal,1,4,5,-3,Estadio Juan Maldonado Gamarra
+2369476,2025,Clausura,17,2025-11-01,Deportivo Garcilaso,Asociación Deportiva Tarma,1,0,1,1,Estadio Inca Garcilaso de la Vega
+2369477,2025,Clausura,17,2025-11-02,Alianza Universidad,Cusco FC,2,2,4,0,
+2369478,2025,Clausura,17,2025-11-02,Atlético Grau,Alianza Atlético,1,1,2,0,
+2369479,2025,Clausura,17,2025-11-02,Cienciano,Juan Pablo II College,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2369480,2025,Clausura,17,2025-11-02,Sport Boys,Universidad Técnica de Cajamarca,2,2,4,0,Estadio Miguel Grau del Callao
+2370178,2025,Clausura,9,2025-11-05,Los Chankas,Alianza Lima,1,2,3,-1,Estadio Los Chankas
+2373746,2025,Clausura,18,2025-11-07,Cusco FC,Sport Boys,3,0,3,3,Estadio Inca Garcilaso de la Vega
+2373747,2025,Clausura,18,2025-11-07,Sporting Cristal,Cienciano,2,1,3,1,Estadio Alberto Gallardo
+2373748,2025,Clausura,18,2025-11-07,Universitario,Deportivo Garcilaso,0,0,0,0,"Estadio Monumental ""U"""
+2373750,2025,Clausura,18,2025-11-08,Juan Pablo II College,Atlético Grau,3,1,4,2,
+2373751,2025,Clausura,18,2025-11-09,Universidad Técnica de Cajamarca,Sport Huancayo,0,3,3,-3,Estadio Héroes de San Ramón
+2373752,2025,Clausura,18,2025-11-09,Alianza Atlético,Alianza Universidad,2,1,3,1,
+2379023,2025,Clausura,18,2025-11-10,Asociación Deportiva Tarma,Los Chankas,1,0,1,1,
+2379773,2025,Clausura,19,2025-11-16,Sport Boys,Alianza Atlético,0,1,1,-1,Estadio Miguel Grau del Callao
+2379775,2025,Clausura,19,2025-11-19,Atlético Grau,Sporting Cristal,1,2,3,-1,
+2379776,2025,Clausura,19,2025-11-22,Los Chankas,Universitario,3,1,4,2,Estadio Los Chankas
+2379777,2025,Clausura,19,2025-11-23,Alianza Universidad,Juan Pablo II College,3,0,3,3,
+2379778,2025,Clausura,19,2025-11-23,Alianza Lima,Universidad Técnica de Cajamarca,3,0,3,3,Estadio Alejandro Villanueva
+2379779,2025,Clausura,19,2025-11-23,Cienciano,Ayacucho,2,1,3,1,Estadio Inca Garcilaso de la Vega
+2379780,2025,Clausura,19,2025-11-23,Comerciantes Unidos,Asociación Deportiva Tarma,0,0,0,0,Estadio Juan Maldonado Gamarra
+2379781,2025,Clausura,19,2025-11-23,Sport Huancayo,Cusco FC,1,2,3,-1,Estadio Huancayo

@@ -52,6 +52,9 @@
 % apa7 ya carga hyperref; solo se ajusta su configuración
 \hypersetup{hidelinks}
 
+% apa7 deja la etiqueta de notas en inglés
+\AtBeginDocument{\def\notelabel{Nota}}
+
 % --- Números generados por el código (tables/numeros.tex) ------------
 % Cada \macro de este archivo la escribe liga1.export.guardar_numero().
 \IfFileExists{../tables/numeros.tex}{\input{../tables/numeros.tex}}{}
