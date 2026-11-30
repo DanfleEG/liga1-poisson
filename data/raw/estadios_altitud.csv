@@ -1,0 +1,23 @@
+equipo,estadio,ciudad,altitud_m,fuente_altitud,fuente_sede,nota
+Alianza Atlético,Estadio Campeones del 36,Sullana,65,https://es.wikipedia.org/wiki/Sullana,ESPN (sedes_espn.csv),
+Alianza Lima,Estadio Alejandro Villanueva,Lima,200,https://es.wikipedia.org/wiki/Lima,TheSportsDB y ESPN,
+Alianza Universidad,Estadio Heraclio Tapia,Huánuco,1900,https://es.wikipedia.org/wiki/Hu%C3%A1nuco,ESPN (sedes_espn.csv),
+Asociación Deportiva Tarma,Estadio Unión Tarma,Tarma,3050,https://es.wikipedia.org/wiki/Tarma,ESPN (sedes_espn.csv),
+Atlético Grau,Estadio Campeones del 36,Sullana,65,https://es.wikipedia.org/wiki/Sullana,ESPN (sedes_espn.csv),Algunos partidos en Humay y Lima (también bajo 2500 m)
+Ayacucho,Estadio Ciudad de Cumaná,Ayacucho,2761,https://es.wikipedia.org/wiki/Ayacucho,TheSportsDB,ESPN registra el Estadio Municipal de Huanta (2627 m según https://es.wikipedia.org/wiki/Huanta); ambas sedes superan 2500 m
+Carlos A. Mannucci,Estadio Mansiche,Trujillo,34,https://es.wikipedia.org/wiki/Trujillo_(Per%C3%BA),ESPN (sedes_espn.csv),
+Cienciano,Estadio Inca Garcilaso de la Vega,Cusco,3400,https://es.wikipedia.org/wiki/Cusco,TheSportsDB y ESPN,
+Comerciantes Unidos,Estadio Juan Maldonado Gamarra,Cutervo,2649,https://es.wikipedia.org/wiki/Cutervo,TheSportsDB y ESPN,ESPN registra además partidos en Cajabamba (2654 m según https://es.wikipedia.org/wiki/Cajabamba_(Per%C3%BA)); ambas sedes superan 2500 m
+Cusco FC,Estadio Inca Garcilaso de la Vega,Cusco,3400,https://es.wikipedia.org/wiki/Cusco,TheSportsDB y ESPN,
+Deportivo Binacional,Estadio Guillermo Briceño Rosamedina,Juliaca,3825,https://es.wikipedia.org/wiki/Juliaca,TheSportsDB y ESPN,
+Deportivo Garcilaso,Estadio Inca Garcilaso de la Vega,Cusco,3400,https://es.wikipedia.org/wiki/Cusco,TheSportsDB y ESPN,
+Juan Pablo II College,Estadio de Chongoyape,Chongoyape,248,https://es.wikipedia.org/wiki/Chongoyape,ESPN (sedes_espn.csv),
+Los Chankas,Estadio Los Chankas,Andahuaylas,2926,https://es.wikipedia.org/wiki/Andahuaylas,TheSportsDB y ESPN,
+Melgar,Estadio Monumental de la UNSA,Arequipa,2335,https://es.wikipedia.org/wiki/Arequipa,ESPN (sedes_espn.csv),Bajo el umbral de 2500 m; pasa al grupo de altura con un umbral de 2000 m
+Sport Boys,Estadio Miguel Grau,Callao,5,https://es.wikipedia.org/wiki/Callao,TheSportsDB y ESPN,
+Sport Huancayo,Estadio Huancayo,Huancayo,3249,https://es.wikipedia.org/wiki/Huancayo,TheSportsDB y ESPN,
+Sporting Cristal,Estadio Alberto Gallardo,Lima,200,https://es.wikipedia.org/wiki/Lima,TheSportsDB y ESPN,
+Universidad César Vallejo,Estadio Mansiche,Trujillo,34,https://es.wikipedia.org/wiki/Trujillo_(Per%C3%BA),ESPN (sedes_espn.csv),
+Universidad Técnica de Cajamarca,Estadio Héroes de San Ramón,Cajamarca,2750,https://es.wikipedia.org/wiki/Cajamarca,TheSportsDB,ESPN registra el Estadio Germán Contreras de Cajabamba (2654 m); ambas sedes superan 2500 m
+Universitario,Estadio Monumental,Lima,200,https://es.wikipedia.org/wiki/Lima,TheSportsDB y ESPN,
+Unión Comercio,Estadio Carlos Vidaurre García,Tarapoto,350,https://es.wikipedia.org/wiki/Tarapoto,ESPN (sedes_espn.csv),

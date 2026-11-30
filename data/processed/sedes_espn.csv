@@ -1,0 +1,653 @@
+id_espn,dia,local,visitante,goles_local,goles_visitante,estado,estadio,ciudad
+694670,2024-01-26,UTC,Deportivo Garcilaso,1,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+694669,2024-01-27,Sporting Cristal,ADT,6,2,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+694671,2024-01-27,Melgar,Cusco FC,2,3,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+694672,2024-01-27,Sport Huancayo,Sport Boys,1,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+694667,2024-01-28,Atlético Grau,Alianza Atlético,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+694668,2024-01-28,Carlos A. Mannucci,Universitario,0,4,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+694673,2024-01-28,Cienciano del Cusco,Comerciantes Unidos,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+694665,2024-01-29,Los Chankas,Unión Comercio,2,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+694666,2024-01-29,Alianza Lima,César Vallejo,2,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+696988,2024-02-02,Cusco FC,UTC,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+696989,2024-02-03,César Vallejo,Melgar,3,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+696990,2024-02-03,ADT,Cienciano del Cusco,1,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+696991,2024-02-03,Unión Comercio,Carlos A. Mannucci,2,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+696992,2024-02-04,Universitario,Atlético Grau,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+696993,2024-02-04,Alianza Atlético,Alianza Lima,0,2,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+696994,2024-02-04,Sport Boys,Sporting Cristal,1,3,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+696995,2024-02-05,Deportivo Garcilaso,Sport Huancayo,0,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+696996,2024-02-05,Comerciantes Unidos,Los Chankas,3,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+697778,2024-02-09,UTC,César Vallejo,4,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+697779,2024-02-10,Cienciano del Cusco,Sporting Cristal,2,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+697780,2024-02-10,Melgar,Alianza Atlético,1,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+697781,2024-02-10,Carlos A. Mannucci,Comerciantes Unidos,1,3,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+697782,2024-02-11,Alianza Lima,Universitario,0,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+697783,2024-02-11,Los Chankas,ADT,2,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+697784,2024-02-11,Sport Boys,Deportivo Garcilaso,2,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+697785,2024-02-11,Sport Huancayo,Cusco FC,2,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+697786,2024-02-12,Atlético Grau,Unión Comercio,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+698254,2024-02-16,Sporting Cristal,Los Chankas,4,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+698255,2024-02-16,Alianza Atlético,UTC,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+698256,2024-02-17,ADT,Carlos A. Mannucci,4,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+698257,2024-02-17,Cusco FC,Deportivo Garcilaso,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+698258,2024-02-18,Universitario,Melgar,2,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+698259,2024-02-18,Unión Comercio,Alianza Lima,1,3,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+698260,2024-02-18,Cienciano del Cusco,Sport Boys,3,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+698261,2024-02-19,César Vallejo,Sport Huancayo,1,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+698262,2024-02-19,Comerciantes Unidos,Atlético Grau,2,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699032,2024-02-23,Sport Huancayo,Alianza Atlético,4,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699033,2024-02-24,Sport Boys,Cusco FC,3,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699034,2024-02-24,UTC,Universitario,0,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699035,2024-02-24,Melgar,Unión Comercio,2,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699036,2024-02-24,Carlos A. Mannucci,Sporting Cristal,0,4,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699037,2024-02-25,Atlético Grau,ADT,2,2,STATUS_FULL_TIME,Estadio Municipal de Bernal,Humay
+699038,2024-02-25,Alianza Lima,Comerciantes Unidos,5,1,STATUS_FULL_TIME,Estadio Hugo Sotil Yerén,Lima
+699039,2024-02-26,Deportivo Garcilaso,César Vallejo,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699040,2024-02-26,Los Chankas,Cienciano del Cusco,1,2,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699081,2024-02-29,Alianza Atlético,Deportivo Garcilaso,3,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699082,2024-03-01,ADT,Alianza Lima,2,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+699083,2024-03-02,Universitario,Sport Huancayo,2,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+699084,2024-03-02,Sporting Cristal,Atlético Grau,1,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+699085,2024-03-02,Comerciantes Unidos,Melgar,0,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+699086,2024-03-03,César Vallejo,Cusco FC,2,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699087,2024-03-03,Los Chankas,Sport Boys,2,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699088,2024-03-04,Cienciano del Cusco,Carlos A. Mannucci,2,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699089,2024-03-04,Unión Comercio,UTC,2,0,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+699173,2024-03-07,Cusco FC,Alianza Atlético,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699174,2024-03-08,UTC,Comerciantes Unidos,2,3,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699175,2024-03-09,Deportivo Garcilaso,Universitario,2,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699176,2024-03-09,Atlético Grau,Cienciano del Cusco,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699177,2024-03-09,Melgar,ADT,3,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699178,2024-03-09,Carlos A. Mannucci,Los Chankas,2,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699179,2024-03-10,Alianza Lima,Sporting Cristal,1,2,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+699180,2024-03-10,Sport Boys,César Vallejo,2,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699181,2024-03-10,Sport Huancayo,Unión Comercio,2,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699187,2024-03-13,Universitario,Cusco FC,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+699190,2024-03-13,Cienciano del Cusco,Alianza Lima,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699186,2024-03-14,Sporting Cristal,Melgar,1,2,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+699189,2024-03-14,Comerciantes Unidos,Sport Huancayo,3,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699192,2024-03-14,Alianza Atlético,César Vallejo,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699188,2024-03-15,Los Chankas,Atlético Grau,0,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699191,2024-03-15,Carlos A. Mannucci,Sport Boys,1,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699194,2024-03-15,Unión Comercio,Deportivo Garcilaso,0,4,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+699193,2024-03-16,ADT,UTC,2,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+699199,2024-03-28,Deportivo Garcilaso,Comerciantes Unidos,1,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699195,2024-03-29,Alianza Lima,Los Chankas,3,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+699196,2024-03-30,Atlético Grau,Carlos A. Mannucci,3,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699197,2024-03-30,Cusco FC,Unión Comercio,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699200,2024-03-30,Melgar,Cienciano del Cusco,2,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699198,2024-03-31,César Vallejo,Universitario,0,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699201,2024-03-31,Sport Boys,Alianza Atlético,0,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699202,2024-03-31,Sport Huancayo,ADT,0,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699203,2024-03-31,UTC,Sporting Cristal,1,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699210,2024-04-05,Atlético Grau,Sport Boys,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699204,2024-04-06,Universitario,Alianza Atlético,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+699206,2024-04-06,Los Chankas,Melgar,2,2,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699208,2024-04-06,Unión Comercio,César Vallejo,2,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+699209,2024-04-06,Carlos A. Mannucci,Alianza Lima,0,4,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699205,2024-04-07,Sporting Cristal,Sport Huancayo,4,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+699211,2024-04-07,ADT,Deportivo Garcilaso,2,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+699212,2024-04-07,Cienciano del Cusco,UTC,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699207,2024-04-08,Comerciantes Unidos,Cusco FC,0,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699213,2024-04-12,Sport Huancayo,Cienciano del Cusco,1,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699215,2024-04-13,Melgar,Carlos A. Mannucci,2,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699220,2024-04-13,Alianza Atlético,Unión Comercio,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699214,2024-04-14,Sport Boys,Universitario,1,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699217,2024-04-14,César Vallejo,Comerciantes Unidos,3,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699218,2024-04-14,Cusco FC,ADT,3,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699219,2024-04-15,Alianza Lima,Atlético Grau,2,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+699221,2024-04-15,UTC,Los Chankas,2,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699216,2024-04-16,Deportivo Garcilaso,Sporting Cristal,2,3,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699223,2024-04-19,Alianza Lima,Sport Boys,3,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+699224,2024-04-19,Unión Comercio,Universitario,1,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+699222,2024-04-20,ADT,César Vallejo,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+699226,2024-04-20,Los Chankas,Sport Huancayo,6,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699228,2024-04-20,Cienciano del Cusco,Deportivo Garcilaso,0,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699229,2024-04-20,Carlos A. Mannucci,UTC,2,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699225,2024-04-21,Sporting Cristal,Cusco FC,2,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+699230,2024-04-21,Atlético Grau,Melgar,1,2,STATUS_FULL_TIME,Estadio Municipal de Bernal,Humay
+699227,2024-04-23,Comerciantes Unidos,Alianza Atlético,0,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+699233,2024-04-26,Sport Huancayo,Carlos A. Mannucci,1,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699232,2024-04-27,UTC,Atlético Grau,3,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699234,2024-04-27,Sport Boys,Unión Comercio,0,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699238,2024-04-27,Cusco FC,Cienciano del Cusco,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699231,2024-04-28,Alianza Atlético,ADT,1,2,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699239,2024-04-28,Melgar,Alianza Lima,1,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699235,2024-04-29,Universitario,Comerciantes Unidos,6,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+699236,2024-04-29,Deportivo Garcilaso,Los Chankas,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699237,2024-04-30,César Vallejo,Sporting Cristal,2,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699243,2024-05-03,Cienciano del Cusco,César Vallejo,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699247,2024-05-03,ADT,Universitario,2,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+699241,2024-05-04,Los Chankas,Cusco FC,2,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699242,2024-05-04,Comerciantes Unidos,Unión Comercio,3,1,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+699246,2024-05-04,Alianza Lima,UTC,1,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+699248,2024-05-04,Carlos A. Mannucci,Deportivo Garcilaso,1,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699240,2024-05-05,Melgar,Sport Boys,2,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699244,2024-05-05,Sporting Cristal,Alianza Atlético,2,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+699245,2024-05-06,Atlético Grau,Sport Huancayo,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699257,2024-05-10,Unión Comercio,ADT,2,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+699251,2024-05-11,Sport Huancayo,Alianza Lima,0,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699252,2024-05-11,Sport Boys,Comerciantes Unidos,1,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699255,2024-05-11,Cusco FC,Carlos A. Mannucci,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699249,2024-05-12,Universitario,Sporting Cristal,4,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+699250,2024-05-12,UTC,Melgar,2,6,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699253,2024-05-12,Deportivo Garcilaso,Atlético Grau,0,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699254,2024-05-12,César Vallejo,Los Chankas,1,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699256,2024-05-13,Alianza Atlético,Cienciano del Cusco,0,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699266,2024-05-17,Atlético Grau,Cusco FC,4,0,STATUS_FULL_TIME,Estadio Municipal de Bernal,Humay
+699261,2024-05-18,Sporting Cristal,Unión Comercio,5,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+699262,2024-05-18,Melgar,Sport Huancayo,4,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+699258,2024-05-19,ADT,Comerciantes Unidos,2,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+699263,2024-05-19,Los Chankas,Alianza Atlético,2,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+699265,2024-05-19,Carlos A. Mannucci,César Vallejo,0,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699259,2024-05-20,Alianza Lima,Deportivo Garcilaso,3,2,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+699260,2024-05-20,UTC,Sport Boys,2,4,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+699264,2024-05-21,Cienciano del Cusco,Universitario,0,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699273,2024-05-24,Cusco FC,Alianza Lima,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699268,2024-05-25,Universitario,Los Chankas,4,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+699269,2024-05-25,Sport Huancayo,UTC,1,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+699272,2024-05-25,César Vallejo,Atlético Grau,2,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+699274,2024-05-25,Comerciantes Unidos,Sporting Cristal,0,1,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+699275,2024-05-25,Deportivo Garcilaso,Melgar,1,3,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+699267,2024-05-26,Alianza Atlético,Carlos A. Mannucci,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+699270,2024-05-26,Sport Boys,ADT,1,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+699271,2024-05-27,Unión Comercio,Cienciano del Cusco,1,1,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+710655,2024-07-12,Unión Comercio,Los Chankas,1,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+710656,2024-07-12,ADT,Sporting Cristal,3,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+710657,2024-07-13,Deportivo Garcilaso,UTC,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+710658,2024-07-13,Comerciantes Unidos,Cienciano del Cusco,1,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+710659,2024-07-13,César Vallejo,Alianza Lima,2,3,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+710660,2024-07-13,Universitario,Carlos A. Mannucci,6,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+710661,2024-07-14,Alianza Atlético,Atlético Grau,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+710662,2024-07-14,Sport Boys,Sport Huancayo,2,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+710663,2024-07-14,Cusco FC,Melgar,0,3,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+711419,2024-07-19,UTC,Cusco FC,2,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+711420,2024-07-19,Sport Huancayo,Deportivo Garcilaso,1,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+711421,2024-07-20,Los Chankas,Comerciantes Unidos,2,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+711422,2024-07-20,Melgar,César Vallejo,5,2,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+711423,2024-07-21,Alianza Lima,Alianza Atlético,2,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+711424,2024-07-21,Atlético Grau,Universitario,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+711425,2024-07-21,Carlos A. Mannucci,Unión Comercio,0,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+711426,2024-07-21,Sporting Cristal,Sport Boys,4,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+711427,2024-07-21,Cienciano del Cusco,ADT,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+712535,2024-07-25,Alianza Atlético,Melgar,3,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+712536,2024-07-25,Cusco FC,Sport Huancayo,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+712537,2024-07-26,César Vallejo,UTC,2,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+712539,2024-07-26,Comerciantes Unidos,Carlos A. Mannucci,2,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+712540,2024-07-26,Deportivo Garcilaso,Sport Boys,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+712541,2024-07-27,Universitario,Alianza Lima,2,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+712542,2024-07-27,Sporting Cristal,Cienciano del Cusco,5,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+712543,2024-07-27,ADT,Los Chankas,2,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+712544,2024-07-29,Deportivo Garcilaso,Cusco FC,0,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+712545,2024-07-30,Sport Boys,Cienciano del Cusco,2,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+712546,2024-07-30,Sport Huancayo,César Vallejo,1,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+712547,2024-07-31,Alianza Lima,Unión Comercio,1,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+712548,2024-07-31,Atlético Grau,Comerciantes Unidos,3,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+712549,2024-07-31,Los Chankas,Sporting Cristal,3,3,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+712550,2024-08-01,Carlos A. Mannucci,ADT,3,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+712551,2024-08-01,Melgar,Universitario,1,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+712552,2024-08-01,UTC,Alianza Atlético,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+712553,2024-08-03,Comerciantes Unidos,Alianza Lima,1,3,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+712554,2024-08-03,Cienciano del Cusco,Los Chankas,0,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+712555,2024-08-04,César Vallejo,Deportivo Garcilaso,0,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+712556,2024-08-04,Sporting Cristal,Carlos A. Mannucci,4,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+712557,2024-08-04,Unión Comercio,Melgar,2,1,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+712558,2024-08-04,ADT,Atlético Grau,1,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+712559,2024-08-05,Universitario,UTC,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+712560,2024-08-05,Alianza Atlético,Sport Huancayo,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+712561,2024-08-05,Cusco FC,Sport Boys,3,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715047,2024-08-09,UTC,Unión Comercio,3,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715048,2024-08-10,Deportivo Garcilaso,Alianza Atlético,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715049,2024-08-10,Sport Boys,Los Chankas,2,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+715051,2024-08-11,Alianza Lima,ADT,0,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+715052,2024-08-11,Atlético Grau,Sporting Cristal,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715053,2024-08-11,Carlos A. Mannucci,Cienciano del Cusco,1,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715054,2024-08-11,Sport Huancayo,Universitario,1,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+715055,2024-08-11,Cusco FC,César Vallejo,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715291,2024-08-15,Alianza Atlético,Cusco FC,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715293,2024-08-15,Comerciantes Unidos,UTC,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715290,2024-08-16,ADT,Melgar,1,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+715294,2024-08-16,César Vallejo,Sport Boys,2,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715288,2024-08-17,Universitario,Deportivo Garcilaso,3,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+715289,2024-08-17,Unión Comercio,Sport Huancayo,0,1,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715292,2024-08-17,Cienciano del Cusco,Atlético Grau,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715287,2024-08-18,Sporting Cristal,Alianza Lima,0,0,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+715295,2024-08-18,Los Chankas,Carlos A. Mannucci,1,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+715304,2024-08-19,César Vallejo,Alianza Atlético,0,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715296,2024-08-20,Sport Huancayo,Comerciantes Unidos,2,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+715300,2024-08-20,UTC,ADT,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715301,2024-08-20,Cusco FC,Universitario,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715297,2024-08-21,Sport Boys,Carlos A. Mannucci,2,6,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+715299,2024-08-21,Deportivo Garcilaso,Unión Comercio,3,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715302,2024-08-21,Atlético Grau,Los Chankas,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715303,2024-08-21,Alianza Lima,Cienciano del Cusco,3,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+715298,2024-08-22,Melgar,Sporting Cristal,2,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+715306,2024-08-24,Los Chankas,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+715320,2024-08-24,Alianza Atlético,Sport Boys,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715310,2024-08-25,Sporting Cristal,UTC,4,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+715312,2024-08-25,Universitario,César Vallejo,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+715315,2024-08-25,Comerciantes Unidos,Deportivo Garcilaso,2,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715321,2024-08-25,ADT,Sport Huancayo,2,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+715316,2024-08-26,Cienciano del Cusco,Melgar,3,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715317,2024-08-26,Unión Comercio,Cusco FC,3,3,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715322,2024-08-27,Carlos A. Mannucci,Atlético Grau,1,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+712538,2024-09-01,Unión Comercio,Atlético Grau,1,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715050,2024-09-07,Melgar,Comerciantes Unidos,3,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+715305,2024-09-13,Deportivo Garcilaso,ADT,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715311,2024-09-13,UTC,Cienciano del Cusco,1,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715313,2024-09-13,César Vallejo,Unión Comercio,1,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715308,2024-09-14,Sport Boys,Atlético Grau,0,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+715309,2024-09-14,Sport Huancayo,Sporting Cristal,1,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+715314,2024-09-14,Cusco FC,Comerciantes Unidos,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715307,2024-09-15,Melgar,Los Chankas,2,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+715318,2024-09-15,Alianza Lima,Carlos A. Mannucci,1,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+715319,2024-09-15,Alianza Atlético,Universitario,0,3,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715323,2024-09-17,ADT,Cusco FC,1,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+715327,2024-09-17,Sporting Cristal,Deportivo Garcilaso,1,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+715324,2024-09-18,Atlético Grau,Alianza Lima,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715329,2024-09-18,Comerciantes Unidos,César Vallejo,2,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+715330,2024-09-18,Cienciano del Cusco,Sport Huancayo,3,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715325,2024-09-19,Unión Comercio,Alianza Atlético,1,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715326,2024-09-19,Universitario,Sport Boys,3,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+715328,2024-09-19,Los Chankas,UTC,1,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+715331,2024-09-20,Carlos A. Mannucci,Melgar,1,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715337,2024-09-21,Deportivo Garcilaso,Cienciano del Cusco,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715335,2024-09-22,Sport Boys,Alianza Lima,0,3,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+715336,2024-09-22,Universitario,Unión Comercio,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+715339,2024-09-22,Cusco FC,Sporting Cristal,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715332,2024-09-23,Alianza Atlético,Comerciantes Unidos,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715334,2024-09-23,Sport Huancayo,Los Chankas,3,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+715338,2024-09-23,César Vallejo,ADT,0,0,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715333,2024-09-24,UTC,Carlos A. Mannucci,2,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715340,2024-09-24,Melgar,Atlético Grau,0,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+715343,2024-09-27,Unión Comercio,Sport Boys,0,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715347,2024-09-28,Cienciano del Cusco,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715348,2024-09-28,ADT,Alianza Atlético,0,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+715341,2024-09-29,Carlos A. Mannucci,Sport Huancayo,1,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715344,2024-09-29,Sporting Cristal,César Vallejo,4,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+715345,2024-09-29,Los Chankas,Deportivo Garcilaso,1,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+715346,2024-09-29,Comerciantes Unidos,Universitario,0,2,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+715349,2024-09-29,Alianza Lima,Melgar,1,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+715342,2024-09-30,Atlético Grau,UTC,4,0,STATUS_FULL_TIME,Estadio Municipal de Bernal,Humay
+715353,2024-10-17,Sport Huancayo,Atlético Grau,1,3,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+715354,2024-10-17,Unión Comercio,Comerciantes Unidos,3,2,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715357,2024-10-17,Cusco FC,Los Chankas,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715352,2024-10-18,UTC,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715356,2024-10-18,César Vallejo,Cienciano del Cusco,2,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715358,2024-10-18,Sport Boys,Melgar,0,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+715350,2024-10-19,Alianza Atlético,Sporting Cristal,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715355,2024-10-19,Deportivo Garcilaso,Carlos A. Mannucci,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715351,2024-10-20,Universitario,ADT,2,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+715360,2024-10-22,Atlético Grau,Deportivo Garcilaso,2,2,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715365,2024-10-22,Melgar,UTC,1,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+715366,2024-10-22,Los Chankas,César Vallejo,2,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+715361,2024-10-23,Alianza Lima,Sport Huancayo,2,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+715362,2024-10-23,ADT,Unión Comercio,2,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+715363,2024-10-23,Cienciano del Cusco,Alianza Atlético,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715359,2024-10-24,Carlos A. Mannucci,Cusco FC,4,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715364,2024-10-24,Sporting Cristal,Universitario,2,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+715367,2024-10-24,Comerciantes Unidos,Sport Boys,0,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715374,2024-10-26,Deportivo Garcilaso,Alianza Lima,1,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715370,2024-10-27,Unión Comercio,Sporting Cristal,0,12,STATUS_FULL_TIME,Estadio Municipal Carlos Vidaurre García,Tarapoto
+715371,2024-10-27,Universitario,Cienciano del Cusco,3,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+715372,2024-10-27,Sport Huancayo,Melgar,2,4,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+715373,2024-10-27,Sport Boys,UTC,1,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+715375,2024-10-27,César Vallejo,Carlos A. Mannucci,0,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715368,2024-10-28,Alianza Atlético,Los Chankas,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715369,2024-10-28,Comerciantes Unidos,ADT,0,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715376,2024-10-28,Cusco FC,Atlético Grau,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715378,2024-10-31,Cienciano del Cusco,Unión Comercio,7,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+715377,2024-11-01,ADT,Sport Boys,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+715381,2024-11-02,UTC,Sport Huancayo,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+715382,2024-11-02,Carlos A. Mannucci,Alianza Atlético,2,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+715383,2024-11-02,Atlético Grau,César Vallejo,3,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+715379,2024-11-03,Los Chankas,Universitario,0,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+715380,2024-11-03,Melgar,Deportivo Garcilaso,1,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+715384,2024-11-03,Alianza Lima,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+715385,2024-11-03,Sporting Cristal,Comerciantes Unidos,3,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+730094,2025-02-07,Sport Huancayo,Alianza Atlético,2,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+730089,2025-02-08,Atlético Grau,Ayacucho FC,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+730093,2025-02-08,Melgar,UTC,3,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+730086,2025-02-09,Alianza Lima,Cusco FC,3,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+730087,2025-02-09,Alianza Universidad,Sporting Cristal,2,2,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+730088,2025-02-09,Sport Boys,Juan Pablo II,1,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+730090,2025-02-09,Cienciano del Cusco,ADT,2,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+730091,2025-02-09,Comerciantes Unidos,Universitario,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+730092,2025-02-10,Los Chankas,Deportivo Garcilaso,2,2,STATUS_FULL_TIME,Estadio Municipal de Talavera,Tarma
+730100,2025-02-14,Cusco FC,Melgar,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+730095,2025-02-15,UTC,Deportivo Binacional,0,4,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+730096,2025-02-15,ADT,Atlético Grau,4,3,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+730098,2025-02-15,Alianza Atlético,Alianza Lima,3,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+730097,2025-02-16,Deportivo Garcilaso,Comerciantes Unidos,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+730099,2025-02-16,Juan Pablo II,Sport Huancayo,0,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+730101,2025-02-16,Universitario,Cienciano del Cusco,3,2,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+730102,2025-02-16,Sporting Cristal,Sport Boys,2,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+730103,2025-02-17,Ayacucho FC,Alianza Universidad,3,2,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+731701,2025-02-22,Alianza Lima,Juan Pablo II,1,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+731702,2025-02-22,Comerciantes Unidos,Los Chankas,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+731703,2025-02-22,Sport Boys,Ayacucho FC,2,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+731704,2025-02-22,Sport Huancayo,Sporting Cristal,0,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+731705,2025-02-23,Cienciano del Cusco,Deportivo Garcilaso,2,3,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731706,2025-02-23,Alianza Universidad,ADT,2,3,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+731708,2025-02-24,Melgar,Alianza Atlético,2,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+731709,2025-02-24,Deportivo Binacional,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+731957,2025-02-27,ADT,Sport Boys,2,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+731953,2025-02-28,Deportivo Garcilaso,Atlético Grau,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731956,2025-03-01,Alianza Atlético,Deportivo Binacional,4,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+731958,2025-03-01,Cusco FC,UTC,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731950,2025-03-02,Sporting Cristal,Alianza Lima,1,2,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+731954,2025-03-02,Universitario,Alianza Universidad,4,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+731955,2025-03-02,Ayacucho FC,Sport Huancayo,1,1,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+731965,2025-03-07,Alianza Universidad,Deportivo Garcilaso,0,0,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+731959,2025-03-08,Sport Huancayo,ADT,2,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+731961,2025-03-08,Melgar,Sporting Cristal,1,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+731966,2025-03-08,Alianza Lima,Ayacucho FC,2,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+731967,2025-03-08,UTC,Alianza Atlético,0,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+731960,2025-03-09,Sport Boys,Universitario,0,2,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+731962,2025-03-10,Deportivo Binacional,Juan Pablo II,2,0,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+731963,2025-03-10,Cienciano del Cusco,Comerciantes Unidos,3,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731964,2025-03-10,Atlético Grau,Los Chankas,2,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+731951,2025-03-23,Los Chankas,Cienciano del Cusco,0,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+731975,2025-03-27,Comerciantes Unidos,Atlético Grau,2,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+731976,2025-03-27,Ayacucho FC,Melgar,2,3,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+731969,2025-03-28,Alianza Atlético,Cusco FC,2,4,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+731968,2025-03-29,ADT,Alianza Lima,3,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+731970,2025-03-29,Universitario,Sport Huancayo,3,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+731971,2025-03-29,Sporting Cristal,Deportivo Binacional,5,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+731974,2025-03-29,Deportivo Garcilaso,Sport Boys,4,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731972,2025-03-30,Los Chankas,Alianza Universidad,3,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+731973,2025-03-30,Juan Pablo II,UTC,4,2,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+731985,2025-04-04,Deportivo Binacional,Ayacucho FC,1,1,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+731978,2025-04-05,Sport Huancayo,Deportivo Garcilaso,0,3,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+731980,2025-04-05,Melgar,ADT,4,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+731983,2025-04-05,Atlético Grau,Cienciano del Cusco,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+731977,2025-04-06,Alianza Lima,Universitario,1,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+731979,2025-04-06,Sport Boys,Los Chankas,1,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+731981,2025-04-06,UTC,Sporting Cristal,4,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+731982,2025-04-06,Cusco FC,Juan Pablo II,4,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731984,2025-04-06,Alianza Universidad,Comerciantes Unidos,0,2,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+731987,2025-04-11,Ayacucho FC,UTC,0,1,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+731990,2025-04-11,Los Chankas,Sport Huancayo,1,3,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+731991,2025-04-12,Juan Pablo II,Alianza Atlético,1,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+731986,2025-04-13,ADT,Deportivo Binacional,1,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+731989,2025-04-13,Sporting Cristal,Cusco FC,1,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+731993,2025-04-13,Comerciantes Unidos,Sport Boys,0,4,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+731994,2025-04-13,Cienciano del Cusco,Alianza Universidad,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731988,2025-04-14,Universitario,Melgar,4,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+731992,2025-04-15,Deportivo Garcilaso,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731998,2025-04-18,Melgar,Deportivo Garcilaso,1,2,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+732001,2025-04-18,Alianza Universidad,Atlético Grau,0,0,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+732003,2025-04-18,Deportivo Binacional,Universitario,1,3,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+731995,2025-04-19,Alianza Atlético,Sporting Cristal,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+731997,2025-04-19,Sport Boys,Cienciano del Cusco,2,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+732002,2025-04-19,Alianza Lima,Los Chankas,1,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+731996,2025-04-20,Sport Huancayo,Comerciantes Unidos,4,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+731999,2025-04-20,UTC,ADT,0,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732000,2025-04-20,Cusco FC,Ayacucho FC,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732006,2025-04-26,Ayacucho FC,Alianza Atlético,0,2,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+732009,2025-04-26,Deportivo Garcilaso,Deportivo Binacional,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732005,2025-04-27,Atlético Grau,Sport Boys,3,3,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732010,2025-04-27,Los Chankas,Melgar,1,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+732012,2025-04-27,Universitario,UTC,6,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+732004,2025-04-28,ADT,Cusco FC,2,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+732011,2025-04-28,Sporting Cristal,Juan Pablo II,3,2,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+732007,2025-04-29,Cienciano del Cusco,Sport Huancayo,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732018,2025-05-02,Melgar,Comerciantes Unidos,1,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+732020,2025-05-02,Sport Huancayo,Atlético Grau,3,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+732014,2025-05-03,Alianza Lima,Cienciano del Cusco,0,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+732015,2025-05-03,Cusco FC,Universitario,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732017,2025-05-03,UTC,Deportivo Garcilaso,2,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732021,2025-05-03,Juan Pablo II,Ayacucho FC,0,0,STATUS_FULL_TIME,Municipal de la Juventud,Chongoyape
+732013,2025-05-04,Alianza Atlético,ADT,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732016,2025-05-04,Deportivo Binacional,Los Chankas,1,2,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+732019,2025-05-04,Sport Boys,Alianza Universidad,4,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+732027,2025-05-09,Comerciantes Unidos,Deportivo Binacional,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732022,2025-05-10,Ayacucho FC,Sporting Cristal,1,4,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+732023,2025-05-10,Atlético Grau,Alianza Lima,1,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+732024,2025-05-11,Universitario,Alianza Atlético,0,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+732025,2025-05-11,Los Chankas,UTC,2,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+732026,2025-05-11,Deportivo Garcilaso,Cusco FC,1,3,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732028,2025-05-11,Cienciano del Cusco,Melgar,1,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732029,2025-05-11,ADT,Juan Pablo II,2,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+732030,2025-05-12,Alianza Universidad,Sport Huancayo,0,1,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+732031,2025-05-16,Alianza Atlético,Deportivo Garcilaso,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732032,2025-05-17,Sporting Cristal,ADT,2,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+732035,2025-05-17,UTC,Comerciantes Unidos,2,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732037,2025-05-17,Cusco FC,Los Chankas,3,3,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732033,2025-05-18,Sport Huancayo,Sport Boys,1,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+732034,2025-05-18,Melgar,Atlético Grau,1,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+732039,2025-05-18,Juan Pablo II,Universitario,2,0,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+732036,2025-05-19,Deportivo Binacional,Cienciano del Cusco,1,1,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+732038,2025-05-20,Alianza Lima,Alianza Universidad,2,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+732042,2025-05-23,Alianza Universidad,Melgar,1,1,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+732045,2025-05-23,Universitario,Sporting Cristal,2,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+732040,2025-05-24,Cienciano del Cusco,UTC,6,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732041,2025-05-24,Atlético Grau,Deportivo Binacional,3,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732044,2025-05-24,Comerciantes Unidos,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732046,2025-05-24,Sport Boys,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+732043,2025-05-25,ADT,Ayacucho FC,0,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+732048,2025-05-25,Deportivo Garcilaso,Juan Pablo II,4,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732047,2025-06-01,Los Chankas,Alianza Atlético,1,2,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+732049,2025-06-12,Alianza Atlético,Comerciantes Unidos,3,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732051,2025-06-13,UTC,Atlético Grau,0,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732053,2025-06-14,Melgar,Sport Boys,2,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+732054,2025-06-14,Juan Pablo II,Los Chankas,3,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+732056,2025-06-14,Cusco FC,Cienciano del Cusco,0,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732050,2025-06-15,Alianza Lima,Sport Huancayo,0,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+732052,2025-06-15,Sporting Cristal,Deportivo Garcilaso,3,2,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+732055,2025-06-15,Deportivo Binacional,Alianza Universidad,1,1,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+732057,2025-06-15,Ayacucho FC,Universitario,0,1,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+732008,2025-06-19,Comerciantes Unidos,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+732065,2025-06-19,Atlético Grau,Cusco FC,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732058,2025-06-20,Alianza Universidad,UTC,1,2,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+732060,2025-06-21,Los Chankas,Sporting Cristal,3,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+732062,2025-06-21,Universitario,ADT,5,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+732066,2025-06-21,Sport Huancayo,Melgar,2,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+732059,2025-06-22,Deportivo Garcilaso,Ayacucho FC,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732061,2025-06-22,Sport Boys,Deportivo Binacional,3,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+732063,2025-06-22,Comerciantes Unidos,Juan Pablo II,3,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732064,2025-06-22,Cienciano del Cusco,Alianza Atlético,3,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+731707,2025-06-26,Atlético Grau,Universitario,0,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+732068,2025-06-27,Ayacucho FC,Los Chankas,1,2,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+732072,2025-06-27,Juan Pablo II,Cienciano del Cusco,2,2,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+732075,2025-06-27,Deportivo Binacional,Sport Huancayo,1,0,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+732070,2025-06-28,ADT,Deportivo Garcilaso,0,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+732071,2025-06-28,UTC,Sport Boys,1,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732073,2025-06-28,Melgar,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+732067,2025-06-29,Cusco FC,Alianza Universidad,4,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732069,2025-06-29,Alianza Atlético,Atlético Grau,2,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732074,2025-06-29,Sporting Cristal,Comerciantes Unidos,2,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+731952,2025-07-02,Juan Pablo II,Melgar,1,1,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+732081,2025-07-04,Sport Huancayo,UTC,1,0,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+732083,2025-07-04,Los Chankas,ADT,1,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+732076,2025-07-05,Cienciano del Cusco,Sporting Cristal,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732078,2025-07-05,Alianza Universidad,Alianza Atlético,2,0,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+732080,2025-07-05,Comerciantes Unidos,Ayacucho FC,0,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732077,2025-07-06,Atlético Grau,Juan Pablo II,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732079,2025-07-06,Alianza Lima,Deportivo Binacional,5,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+732082,2025-07-06,Sport Boys,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+732084,2025-07-06,Deportivo Garcilaso,Universitario,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732085,2025-07-11,ADT,Comerciantes Unidos,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+732086,2025-07-12,Alianza Atlético,Sport Boys,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+732089,2025-07-12,Universitario,Los Chankas,0,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+732092,2025-07-12,Deportivo Binacional,Melgar,1,1,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+732093,2025-07-12,UTC,Alianza Lima,0,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+732087,2025-07-13,Ayacucho FC,Cienciano del Cusco,1,0,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+732088,2025-07-13,Cusco FC,Sport Huancayo,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+732090,2025-07-13,Sporting Cristal,Atlético Grau,2,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+732091,2025-07-13,Juan Pablo II,Alianza Universidad,1,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+749782,2025-07-18,Alianza Atlético,Sport Huancayo,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+749783,2025-07-19,Deportivo Garcilaso,Los Chankas,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+749784,2025-07-19,Universitario,Comerciantes Unidos,3,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+749785,2025-07-19,UTC,Melgar,1,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+749786,2025-07-19,ADT,Cienciano del Cusco,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+749787,2025-07-19,Cusco FC,Alianza Lima,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+749788,2025-07-20,Sporting Cristal,Alianza Universidad,3,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+749789,2025-07-20,Ayacucho FC,Atlético Grau,1,2,STATUS_FULL_TIME,Estadio Municipal de Huanta,Huánuco
+749790,2025-07-20,Juan Pablo II,Sport Boys,3,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+749791,2025-07-25,Sport Huancayo,Juan Pablo II,5,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+749792,2025-07-25,Deportivo Binacional,UTC,0,0,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+749793,2025-07-26,Alianza Universidad,Ayacucho FC,1,2,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+749795,2025-07-26,Sport Boys,Sporting Cristal,0,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+749796,2025-07-26,Cienciano del Cusco,Universitario,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+749797,2025-07-27,Melgar,Cusco FC,0,2,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+749798,2025-07-27,Comerciantes Unidos,Deportivo Garcilaso,0,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+749799,2025-07-27,Alianza Lima,Alianza Atlético,1,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+751366,2025-07-30,Ayacucho FC,Sport Boys,0,0,STATUS_FULL_TIME,Estadio Las Américas,Huánuco
+751367,2025-07-30,Sporting Cristal,Sport Huancayo,5,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+751368,2025-07-31,ADT,Alianza Universidad,0,3,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+751369,2025-07-31,Cusco FC,Deportivo Binacional,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+751370,2025-08-01,Juan Pablo II,Alianza Lima,1,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+751371,2025-08-01,Universitario,Atlético Grau,3,1,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+751372,2025-08-01,Los Chankas,Comerciantes Unidos,3,2,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+751373,2025-08-01,Alianza Atlético,Melgar,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+751374,2025-08-02,Deportivo Garcilaso,Cienciano del Cusco,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+752930,2025-08-03,Sport Huancayo,Ayacucho FC,3,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+752931,2025-08-04,UTC,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+752932,2025-08-04,Sport Boys,ADT,1,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+752933,2025-08-05,Cienciano del Cusco,Los Chankas,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+752934,2025-08-05,Alianza Universidad,Universitario,0,2,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+752935,2025-08-05,Melgar,Juan Pablo II,1,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+752936,2025-08-06,Alianza Lima,Sporting Cristal,0,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+752937,2025-08-06,Atlético Grau,Deportivo Garcilaso,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+752938,2025-08-06,Deportivo Binacional,Alianza Atlético,2,0,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+753682,2025-08-08,Comerciantes Unidos,Cienciano del Cusco,1,1,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+753683,2025-08-09,Ayacucho FC,Alianza Lima,0,1,STATUS_FULL_TIME,Estadio Las Américas,Huánuco
+753684,2025-08-09,ADT,Sport Huancayo,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+753685,2025-08-09,Universitario,Sport Boys,1,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+753686,2025-08-10,Sporting Cristal,Melgar,1,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+753687,2025-08-10,Los Chankas,Atlético Grau,3,2,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+753688,2025-08-10,Juan Pablo II,Deportivo Binacional,0,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+753689,2025-08-11,Alianza Atlético,UTC,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+753690,2025-08-12,Deportivo Garcilaso,Alianza Universidad,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+754534,2025-08-15,Atlético Grau,Comerciantes Unidos,1,2,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+754535,2025-08-16,Sport Boys,Deportivo Garcilaso,0,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+754537,2025-08-16,UTC,Juan Pablo II,0,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+754538,2025-08-16,Deportivo Binacional,Sporting Cristal,1,3,STATUS_FULL_TIME,Estadio Guillermo Briceño,Juliaca
+754539,2025-08-17,Alianza Lima,ADT,3,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+754540,2025-08-17,Sport Huancayo,Universitario,1,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+754541,2025-08-17,Melgar,Ayacucho FC,2,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+754542,2025-08-17,Cusco FC,Alianza Atlético,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+754543,2025-08-22,Ayacucho FC,Deportivo Binacional,0,0,STATUS_POSTPONED,Estadio Las Américas,Huánuco
+754544,2025-08-22,Juan Pablo II,Cusco FC,0,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+754545,2025-08-23,Sporting Cristal,UTC,2,2,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+754546,2025-08-23,Los Chankas,Sport Boys,2,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+754547,2025-08-23,Comerciantes Unidos,Alianza Universidad,1,2,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+754548,2025-08-23,Deportivo Garcilaso,Sport Huancayo,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+754549,2025-08-24,ADT,Melgar,2,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+754550,2025-08-24,Cienciano del Cusco,Atlético Grau,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+754551,2025-08-24,Universitario,Alianza Lima,0,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+754536,2025-08-30,Alianza Universidad,Los Chankas,2,1,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+749794,2025-08-31,Atlético Grau,ADT,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+756351,2025-09-12,UTC,Ayacucho FC,0,1,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+756352,2025-09-12,Sport Huancayo,Los Chankas,1,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+756353,2025-09-13,Sport Boys,Comerciantes Unidos,0,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+756354,2025-09-13,Alianza Atlético,Juan Pablo II,0,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+756348,2025-09-14,Alianza Lima,Deportivo Garcilaso,3,4,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+756349,2025-09-14,Alianza Universidad,Cienciano del Cusco,0,3,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+756350,2025-09-14,Melgar,Universitario,1,2,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+756355,2025-09-14,Deportivo Binacional,ADT,0,0,STATUS_POSTPONED,Estadio Guillermo Briceño,Juliaca
+756356,2025-09-14,Cusco FC,Sporting Cristal,3,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758104,2025-09-16,ADT,UTC,3,1,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+758107,2025-09-16,Universitario,Juan Pablo II,0,0,STATUS_POSTPONED,Estadio Monumental de Lima,Lima
+758105,2025-09-17,Comerciantes Unidos,Sport Huancayo,2,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+758108,2025-09-17,Sporting Cristal,Alianza Atlético,0,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+758109,2025-09-18,Cienciano del Cusco,Sport Boys,2,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758110,2025-09-18,Ayacucho FC,Cusco FC,0,1,STATUS_FULL_TIME,Estadio Las Américas,Huánuco
+758111,2025-09-18,Atlético Grau,Alianza Universidad,2,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+758112,2025-09-19,Deportivo Garcilaso,Melgar,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758113,2025-09-20,Alianza Universidad,Deportivo Garcilaso,0,0,STATUS_POSTPONED,Estadio Heraclio Tapia,Huánuco
+758114,2025-09-21,UTC,Universitario,1,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+758115,2025-09-21,Melgar,Los Chankas,6,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+758116,2025-09-21,Juan Pablo II,Sporting Cristal,0,0,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+758117,2025-09-21,Sport Huancayo,Cienciano del Cusco,5,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+758118,2025-09-22,Alianza Lima,Comerciantes Unidos,4,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+758119,2025-09-22,Alianza Atlético,Ayacucho FC,3,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+758120,2025-09-23,Cusco FC,ADT,0,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758121,2025-09-23,Sport Boys,Atlético Grau,1,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+758382,2025-09-25,Ayacucho FC,Juan Pablo II,2,1,STATUS_FULL_TIME,Estadio Las Américas,Huánuco
+758383,2025-09-26,Los Chankas,Sporting Cristal,0,0,STATUS_POSTPONED,Estadio Los Chankas,Apurímac
+758384,2025-09-26,Deportivo Garcilaso,UTC,0,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758385,2025-09-26,Alianza Universidad,Sport Boys,2,3,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+758386,2025-09-26,ADT,Alianza Atlético,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+758387,2025-09-26,Atlético Grau,Sport Huancayo,3,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+758388,2025-09-27,Comerciantes Unidos,Melgar,1,1,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+758389,2025-09-27,Universitario,Cusco FC,3,2,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+758390,2025-09-28,Cienciano del Cusco,Alianza Lima,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758391,2025-09-29,Sport Boys,Comerciantes Unidos,0,0,STATUS_POSTPONED,Estadio Miguel Grau del Callao,Callao
+758392,2025-09-29,UTC,Los Chankas,2,0,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+758393,2025-09-29,Sporting Cristal,Ayacucho FC,3,0,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+758394,2025-09-30,Sport Huancayo,Alianza Universidad,5,1,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+758395,2025-09-30,Juan Pablo II,ADT,1,1,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+758396,2025-10-01,Cusco FC,Deportivo Garcilaso,4,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758397,2025-10-01,Alianza Atlético,Universitario,0,2,STATUS_FULL_TIME,Estadio Mansiche,Trujillo
+758398,2025-10-02,Alianza Lima,Atlético Grau,2,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+758399,2025-10-03,Melgar,Cienciano del Cusco,2,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+758401,2025-10-03,Comerciantes Unidos,UTC,2,1,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+758402,2025-10-04,Los Chankas,Cusco FC,2,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+758403,2025-10-04,ADT,Sporting Cristal,3,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+758404,2025-10-05,Cienciano del Cusco,Ayacucho FC,0,0,STATUS_POSTPONED,Estadio Inca Garcilaso de la Vega,Cusco
+758405,2025-10-05,Sport Boys,Sport Huancayo,2,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+758406,2025-10-05,Alianza Universidad,Alianza Lima,2,1,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+758407,2025-10-05,Atlético Grau,Melgar,0,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+758408,2025-10-05,Deportivo Garcilaso,Alianza Atlético,2,4,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+758409,2025-10-05,Universitario,Juan Pablo II,3,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+759262,2025-10-12,Sport Huancayo,Atlético Grau,0,0,STATUS_POSTPONED,Estadio Huancayo,Huancayo
+759263,2025-10-12,Ayacucho FC,ADT,2,2,STATUS_FULL_TIME,Estadio Las Américas,Huánuco
+759264,2025-10-12,Alianza Atlético,Los Chankas,1,0,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+759265,2025-10-12,Cusco FC,Comerciantes Unidos,1,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+759266,2025-10-13,UTC,Cienciano del Cusco,0,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+759267,2025-10-13,Juan Pablo II,Deportivo Garcilaso,0,1,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+759268,2025-10-14,Melgar,Alianza Universidad,2,1,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+759270,2025-10-17,Alianza Lima,Sport Boys,3,1,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+759271,2025-10-18,Alianza Universidad,ADT,0,0,STATUS_POSTPONED,Estadio Heraclio Tapia,Huánuco
+759272,2025-10-18,Los Chankas,Juan Pablo II,1,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+759273,2025-10-18,Comerciantes Unidos,Alianza Atlético,1,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+759274,2025-10-18,Cienciano del Cusco,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+759275,2025-10-19,Atlético Grau,UTC,0,2,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+759276,2025-10-19,Deportivo Garcilaso,Sporting Cristal,0,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+759278,2025-10-20,Sport Huancayo,Alianza Lima,1,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+759279,2025-10-20,Sport Boys,Melgar,1,0,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+759277,2025-10-21,Universitario,Ayacucho FC,2,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+759269,2025-10-24,Sporting Cristal,Universitario,0,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+759803,2025-10-24,Sport Boys,Alianza Lima,0,0,STATUS_POSTPONED,Estadio Miguel Grau del Callao,Callao
+759804,2025-10-24,Juan Pablo II,Comerciantes Unidos,0,1,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+759805,2025-10-25,Ayacucho FC,Deportivo Garcilaso,4,2,STATUS_FULL_TIME,Estadio Las Américas,Huánuco
+759806,2025-10-25,Alianza Atlético,Cienciano del Cusco,0,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+759807,2025-10-25,Cusco FC,Atlético Grau,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+759808,2025-10-26,Sporting Cristal,Los Chankas,0,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+759809,2025-10-26,ADT,Universitario,1,2,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+759827,2025-10-26,UTC,Alianza Universidad,3,2,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+759828,2025-10-26,Melgar,Sport Huancayo,2,0,STATUS_FULL_TIME,Estadio Monumental de la UNSA,Arequipa
+759810,2025-10-31,Sport Huancayo,Universitario,0,0,STATUS_POSTPONED,Estadio Huancayo,Huancayo
+759811,2025-11-01,Alianza Lima,Melgar,2,2,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+759812,2025-11-01,Los Chankas,Ayacucho FC,1,0,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+759813,2025-11-01,Comerciantes Unidos,Sporting Cristal,1,4,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+759814,2025-11-01,Deportivo Garcilaso,ADT,1,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+759815,2025-11-02,Alianza Universidad,Cusco FC,2,2,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+759816,2025-11-02,Atlético Grau,Alianza Atlético,1,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+759817,2025-11-02,Cienciano del Cusco,Juan Pablo II,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+759818,2025-11-02,Sport Boys,UTC,2,2,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+758106,2025-11-05,Los Chankas,Alianza Lima,1,2,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+760176,2025-11-07,Melgar,Alianza Lima,0,0,STATUS_POSTPONED,Estadio Monumental de la UNSA,Arequipa
+760177,2025-11-07,Cusco FC,Sport Boys,3,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+760178,2025-11-07,Sporting Cristal,Cienciano del Cusco,2,1,STATUS_FULL_TIME,Estadio Alberto Gallardo,San Martin de Porres
+760179,2025-11-08,Universitario,Deportivo Garcilaso,0,0,STATUS_FULL_TIME,Estadio Monumental de Lima,Lima
+760180,2025-11-08,Ayacucho FC,Comerciantes Unidos,1,0,STATUS_ABANDONED,Estadio Las Américas,Huánuco
+760181,2025-11-08,Juan Pablo II,Atlético Grau,3,1,STATUS_FULL_TIME,Complejo Deportivo Juan Pablo II,Chongoyape
+760182,2025-11-09,UTC,Sport Huancayo,0,3,STATUS_FULL_TIME,Estadio Germán Contreras,Cajabamba
+760183,2025-11-09,Alianza Atlético,Alianza Universidad,2,1,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+760184,2025-11-10,ADT,Los Chankas,1,0,STATUS_FULL_TIME,Union Tarma Stadium,Tarma
+760990,2025-11-16,Melgar,Deportivo Garcilaso,0,0,STATUS_POSTPONED,Estadio Monumental de la UNSA,Arequipa
+760992,2025-11-16,Sport Boys,Alianza Atlético,0,1,STATUS_FULL_TIME,Estadio Miguel Grau del Callao,Callao
+760991,2025-11-19,Atlético Grau,Sporting Cristal,1,2,STATUS_FULL_TIME,Estadio Campeones del '36,Sullana
+760997,2025-11-22,Los Chankas,Universitario,3,1,STATUS_FULL_TIME,Estadio Los Chankas,Apurímac
+760993,2025-11-23,Alianza Lima,UTC,3,0,STATUS_FULL_TIME,Estadio Alejandro Villanueva,Lima
+760994,2025-11-23,Alianza Universidad,Juan Pablo II,3,0,STATUS_FULL_TIME,Estadio Heraclio Tapia,Huánuco
+760995,2025-11-23,Cienciano del Cusco,Ayacucho FC,2,1,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco
+760996,2025-11-23,Comerciantes Unidos,ADT,0,0,STATUS_FULL_TIME,Juan Maldonado Gamarra,"Cutervo, Cajamarca"
+760998,2025-11-23,Sport Huancayo,Cusco FC,1,2,STATUS_FULL_TIME,Estadio Huancayo,Huancayo
+761984,2025-12-03,Sporting Cristal,Alianza Lima,1,1,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+761985,2025-12-07,Alianza Lima,Sporting Cristal,3,3,STATUS_FINAL_PEN,Estadio Alejandro Villanueva,Lima
+762048,2025-12-11,Sporting Cristal,Cusco FC,1,0,STATUS_FULL_TIME,Estadio Nacional de Lima,Lima
+762049,2025-12-14,Cusco FC,Sporting Cristal,2,0,STATUS_FULL_TIME,Estadio Inca Garcilaso de la Vega,Cusco

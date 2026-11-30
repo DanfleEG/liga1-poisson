@@ -234,3 +234,26 @@ def potencia_simulada(lam_l: float, lam_v: float, n: int, B: int, gen: np.random
     tl = gen.poisson(lam_l, size=(B, n)).sum(axis=1)
     tv = gen.poisson(lam_v, size=(B, n)).sum(axis=1)
     return float(np.mean(tl >= valor_critico_binomial(tl + tv, alpha)))
+
+
+# ---------------------------------------------------------------------------
+# Comparación de la ventaja de local entre dos grupos (extensión de altura)
+# ---------------------------------------------------------------------------
+def comparar_ventaja(tl_a: int, tv_a: int, tl_b: int, tv_b: int, conf: float = 0.95) -> dict:
+    """H0: lamL_a/lamV_a = lamL_b/lamV_b frente a H1: la razón es mayor en el grupo a.
+
+    Con goles Poisson independientes, la razón de razones
+    rho = (lamL_a/lamV_a) / (lamL_b/lamV_b) es el odds ratio de la tabla
+    [[T_L,a, T_V,a], [T_L,b, T_V,b]] (el número de partidos se cancela). Condicionando
+    en los márgenes se usa la prueba exacta de Fisher (unilateral). El intervalo es
+    el de Wald en escala logarítmica, con EE = sqrt(1/T_L,a + 1/T_V,a + 1/T_L,b + 1/T_V,b).
+    Se agrega la razón de verosimilitud G para la tabla 2x2.
+    """
+    tabla = np.array([[tl_a, tv_a], [tl_b, tv_b]])
+    fisher = stats.fisher_exact(tabla, alternative="greater")
+    rho = (tl_a / tv_a) / (tl_b / tv_b)
+    ee = np.sqrt((1 / tabla).sum())
+    z = stats.norm.ppf(1 - (1 - conf) / 2)
+    g = stats.chi2_contingency(tabla, correction=False, lambda_="log-likelihood")
+    return {"rho": rho, "ic_rho": (rho * np.exp(-z * ee), rho * np.exp(z * ee)),
+            "p_fisher": fisher.pvalue, "G": g.statistic, "p_G_bilateral": g.pvalue}

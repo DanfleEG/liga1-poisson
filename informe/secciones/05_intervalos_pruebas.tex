@@ -65,5 +65,37 @@ Se repitieron las pruebas excluyendo los \nPartidosBinacional{} partidos de Depo
 \end{table}
 
 \subsection{Extensión: el efecto de la altura}
+\label{sec:altura}
 
-\pendiente{estimaciones y comparación de la razón $\lamL/\lamV$ entre locales en altura y en llano; notebook 06}
+Cada partido se clasificó según la altitud de la ciudad donde el local juega habitualmente, tomada de las fichas de cada ciudad y cruzada con los estadios registrados por TheSportsDB y ESPN. Con un umbral de \umbralAltura{} m s.\,n.\,m., \nLocalesAltura{} equipos son locales en altura, lo que da \nAltura{} partidos en altura y \nLlano{} en llano. Si $\rho$ denota el cociente entre la razón $\lamL/\lamV$ en altura y la misma razón en llano, se planteó $H_0: \rho = 1$ frente a $H_1: \rho > 1$. Bajo el modelo Poisson, $\rho$ es el cociente de chances de la tabla $2 \times 2$ de goles del local y del visitante por grupo, porque el número de partidos de cada grupo se cancela; por eso se usó la prueba exacta de Fisher, con un intervalo de Wald para $\log\rho$.
+
+La ventaja de local existe en ambos grupos (Tabla~\ref{tab:altura}), pero es menor en altura: la razón es \razonAltura{} en altura y \razonLlano{} en llano, y $\hat\rho = \rhoAltura$ con intervalo al 95\% $[\rhoLI,\ \rhoLS]$. La prueba unilateral no rechaza $H_0$ (\pFisherAltura). Aunque la prueba bilateral de razón de verosimilitud sí detecta una diferencia en sentido opuesto ($G = \GAltura$, \pGAltura), ese resultado no responde a la hipótesis planteada y debe leerse como exploratorio. La diferencia proviene sobre todo del visitante, que anota \razonTasaVisitaAltLlano{} veces más goles en altura que en llano (\pTasaVisitaAltLlano), mientras que la tasa del local apenas cambia (\pTasaLocalAltLlano; Figura~\ref{fig:altura}).
+
+\begin{table}[htbp]
+  \caption{Ventaja de local según la altitud de la sede}
+  \label{tab:altura}
+  \centering
+  \small
+  \input{../tables/tab_altura.tex}
+  \tablenote{Altura: sede del local a \umbralAltura{} m s.\,n.\,m. o más. El intervalo de la razón proviene del intervalo exacto de Clopper y Pearson y el de la diferencia, de la prueba pareada.}
+\end{table}
+
+\begin{figure}[htbp]
+  \caption{Goles por partido del local y del visitante según la altitud de la sede}
+  \label{fig:altura}
+  \centering
+  \includegraphics[width=0.85\linewidth]{altura.pdf}
+  \figurenote{Puntos: estimaciones de máxima verosimilitud. Barras: intervalos exactos al 95\%.}
+\end{figure}
+
+Este patrón tiene una explicación plausible que no involucra la altitud. Los tres clubes con mayor rendimiento de la liga (Alianza Lima, Universitario y Sporting Cristal) juegan en Lima, de modo que el grupo de llano concentra las victorias amplias de equipos fuertes ante rivales más débiles, mientras que esos mismos equipos anotan con frecuencia cuando visitan la sierra. Al excluir sus partidos, $\hat\rho$ sube a \rhoSinGrandes{} con intervalo \rhoSinGrandesIC, que contiene al 1 (Tabla~\ref{tab:alturasens}). Con un umbral de 2000 m tampoco hay diferencia significativa ($\hat\rho = \rhoUmbralDosMil$, intervalo \rhoUmbralDosMilIC). En conclusión, no hay evidencia de que jugar en altura aumente la ventaja de local en la Liga~1; la diferencia aparente se explica mejor por la distinta calidad de los equipos de cada grupo.
+
+\begin{table}[htbp]
+  \caption{Sensibilidad de la comparación entre altura y llano}
+  \label{tab:alturasens}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \input{../tables/tab_altura_sensibilidad.tex}
+  \tablenote{Razón: $T_L/T_V$ en cada grupo. \enquote{Sin los tres grandes} excluye los partidos de Alianza Lima, Universitario y Sporting Cristal. $\hat\rho$: razón en altura dividida entre la razón en llano. Valor $p$ unilateral de la prueba exacta de Fisher para $H_1: \rho > 1$.}
+\end{table}
