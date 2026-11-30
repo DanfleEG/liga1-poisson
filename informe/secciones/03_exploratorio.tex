@@ -14,7 +14,7 @@ En los \nPartidos{} partidos el local anotó en promedio \mediaLocal{} goles y e
   \tablenote{Varianza muestral con denominador $n-1$. El cociente entre varianza y media vale 1 bajo el modelo Poisson y no se aplica a la diferencia, que puede ser negativa.}
 \end{table}
 
-La Figura~\ref{fig:frecuencias} compara las frecuencias observadas con las esperadas bajo una Poisson con $\lambda$ igual a la media muestral. En el local el ajuste es muy cercano en todas las categorías. En el visitante hay algo más de partidos con cero y dos goles, y menos con uno y tres, de lo que predice el modelo.
+La Figura~\ref{fig:frecuencias} compara las frecuencias observadas con las esperadas bajo una Poisson con $\lambda$ igual a la media muestral. En el local, observado y esperado casi coinciden. En el visitante hay algo más de partidos con cero y dos goles, y menos con uno y tres, de lo que predice el modelo.
 
 \begin{figure}[!htbp]
   \caption{Goles anotados por el local y el visitante: frecuencias observadas y esperadas bajo el modelo Poisson}
@@ -40,7 +40,7 @@ con una prueba bilateral. Además se aplicó la prueba ji cuadrado de bondad de 
   \tablenote{Las tres primeras columnas numéricas corresponden al índice de dispersión $D$ y las tres últimas a la prueba ji cuadrado de bondad de ajuste.}
 \end{table}
 
-Para los goles del local no hay evidencia contra el modelo: el cociente entre varianza y media es \cocienteVarMediaLocal{}, el índice de dispersión no es significativo ($p = \dispLocalP$) y la bondad de ajuste tampoco ($p = \gofLocalP$). Para el visitante la bondad de ajuste no se rechaza ($p = \gofVisitanteP$), pero el índice de dispersión sí ($D = \dispVisitante$, $p = \dispVisitanteP$). Este rechazo se debe casi por completo al 12 a 0: sin ese partido la varianza baja a \varVisitanteSinAtipico{}, muy cerca de la media (\mediaVisitanteSinAtipico{}), y el índice deja de ser significativo ($p = \dispVisitanteSinAtipicoP$). Se concluye que el modelo Poisson describe bien ambas variables, con una observación atípica en el visitante cuya influencia se examina en la Sección~\ref{sec:sensibilidad}.
+Para los goles del local no hay evidencia contra el modelo: el cociente entre varianza y media es \cocienteVarMediaLocal{}, el índice de dispersión no es significativo ($p = \dispLocalP$) y la bondad de ajuste tampoco ($p = \gofLocalP$). Para el visitante la bondad de ajuste no se rechaza ($p = \gofVisitanteP$), pero el índice de dispersión sí ($D = \dispVisitante$, $p = \dispVisitanteP$). El responsable es casi solo el 12 a 0. Sin ese partido la varianza baja a \varVisitanteSinAtipico{}, frente a una media de \mediaVisitanteSinAtipico{}, y el índice deja de ser significativo ($p = \dispVisitanteSinAtipicoP$). Qué pasa con las pruebas si se retira ese partido se revisa en la Sección~\ref{sec:sensibilidad}.
 
 \subsection{\texorpdfstring{Independencia entre $X_i$ e $Y_i$ dentro del partido}{Independencia dentro del partido}}
 

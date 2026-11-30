@@ -48,7 +48,7 @@ Por independencia, $T_L \sim \Pois(n\lamL)$, $T_V \sim \Pois(n\lamV)$ y $N \sim 
 
 Así, la hipótesis \eqref{eq:hipotesis} equivale a $H_0: p = 1/2$ frente a $H_1: p > 1/2$, y se contrasta con la prueba binomial exacta, que no depende de aproximaciones asintóticas. Además, la distribución condicional no depende del parámetro de estorbo $\lamL + \lamV$. Como $\lamL/\lamV = p/(1-p)$ es una función creciente de $p$, el intervalo exacto de Clopper y Pearson para $p$ se transforma directamente en un intervalo para la razón.
 
-De los $N = \NGoles$ goles de la muestra, $T_L = \golesLocal$ fueron del local ($\hat p = \pHat$). Bajo $H_0$ la región crítica al 5\% es $T_L \ge \valorCriticoBinom$, por lo que se rechaza $H_0$ con amplio margen (\pBinom; el valor exacto es del orden de $\pBinomExp$). El intervalo de confianza al 95\% para $p$ es $[\icPLI,\ \icPLS]$ y para la razón $\lamL/\lamV$ es $[\icRazonLI,\ \icRazonLS]$: la tasa de goles del local es entre un \icRazonLI{} y un \icRazonLS{} de veces la del visitante.
+De los $N = \NGoles$ goles de la muestra, $T_L = \golesLocal$ fueron del local ($\hat p = \pHat$). Bajo $H_0$ la región crítica al 5\% es $T_L \ge \valorCriticoBinom$ y se observó $T_L = \golesLocal$, de modo que se rechaza $H_0$ (\pBinom; el valor exacto es del orden de $\pBinomExp$). El intervalo de confianza al 95\% para $p$ es $[\icPLI,\ \icPLS]$ y para la razón $\lamL/\lamV$ es $[\icRazonLI,\ \icRazonLS]$: la tasa de goles del local es entre un \icRazonLI{} y un \icRazonLS{} de veces la del visitante.
 
 \subsection{\texorpdfstring{Prueba de razón de verosimilitud generalizada $\Lambda$}{Prueba de razón de verosimilitud}}
 \label{sec:rv}
@@ -57,12 +57,12 @@ La razón de verosimilitud generalizada compara el máximo de la verosimilitud b
 \begin{equation}
   -2 \log \Lambda = 2\left[ T_L \log\frac{\hat\lamL}{\hat\lambda_0} + T_V \log\frac{\hat\lamV}{\hat\lambda_0} \right] \ \overset{a}{\sim}\ \chi^2_1 \quad \text{bajo } H_0 .
 \end{equation}
-Para la alternativa unilateral se usa la raíz con signo $r = \operatorname{sign}(\hat\lamL - \hat\lamV)\sqrt{-2\log\Lambda}$, aproximadamente normal estándar. Se obtuvo $-2\log\Lambda = \rvEstadistico$ y $r = \rvR$ (\pRV), en total acuerdo con la prueba anterior.
+Para la alternativa unilateral se usa la raíz con signo $r = \operatorname{sign}(\hat\lamL - \hat\lamV)\sqrt{-2\log\Lambda}$, aproximadamente normal estándar. Se obtuvo $-2\log\Lambda = \rvEstadistico$ y $r = \rvR$ (\pRV). La conclusión es la misma que con la prueba binomial.
 
 \subsection{\texorpdfstring{Prueba pareada para $\mu_D = \lambda_L - \lambda_V$}{Prueba pareada}}
 \label{sec:pareada}
 
-Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo partido son independientes. La prueba pareada no lo requiere: con $D_i = X_i - Y_i$, el teorema del límite central da $Z = \bar D/(S_D/\sqrt{n}) \overset{a}{\sim} N(0,1)$ bajo $H_0$, y el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{0.975}\, S_D/\sqrt{n}$. Se obtuvo $Z = \parZ$ (\pPareada) y el intervalo al 95\% $[\icDifLI,\ \icDifLS]$. El intervalo de Wald que supone independencia, $[\icDifIndLI,\ \icDifIndLS]$, es casi idéntico, lo que confirma que la dependencia dentro del partido es despreciable. La Tabla~\ref{tab:pruebas} resume las tres pruebas.
+Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo partido son independientes. La prueba pareada no lo requiere: con $D_i = X_i - Y_i$, el teorema del límite central da $Z = \bar D/(S_D/\sqrt{n}) \overset{a}{\sim} N(0,1)$ bajo $H_0$, y el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{0.975}\, S_D/\sqrt{n}$. Se obtuvo $Z = \parZ$ (\pPareada) y el intervalo al 95\% $[\icDifLI,\ \icDifLS]$. El intervalo de Wald que supone independencia, $[\icDifIndLI,\ \icDifIndLS]$, sale casi igual. Si existe alguna dependencia entre los goles de ambos equipos, no basta para mover el resultado. La Tabla~\ref{tab:pruebas} resume las tres pruebas.
 
 \begin{table}[!htbp]
   \caption{Pruebas de $H_0: \lamL = \lamV$ frente a $H_1: \lamL > \lamV$}
@@ -76,7 +76,7 @@ Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo pa
 \subsection{Sensibilidad a las decisiones de limpieza}
 \label{sec:sensibilidad}
 
-Se repitieron las pruebas excluyendo los \nPartidosBinacional{} partidos de Deportivo Binacional, el 12 a 0 de Sporting Cristal y ambos a la vez (Tabla~\ref{tab:sensibilidad}). La razón estimada se mueve entre \razonMinSens{} y \razonMaxSens{} y todos los valores $p$ siguen por debajo de 0.001, en la binomial y en la pareada. Las conclusiones no dependen de esas decisiones de limpieza.
+Se repitieron las pruebas excluyendo los \nPartidosBinacional{} partidos de Deportivo Binacional, el 12 a 0 de Sporting Cristal y ambos a la vez (Tabla~\ref{tab:sensibilidad}). La razón estimada se mueve entre \razonMinSens{} y \razonMaxSens{} y todos los valores $p$ siguen por debajo de 0.001, en la binomial y en la pareada. Ninguna de esas decisiones de limpieza cambia la conclusión.
 
 \subsection{\texorpdfstring{Extensión: razón de razones $\rho$ entre altura y llano}{Extensión: altura y llano}}
 \label{sec:altura}
@@ -110,5 +110,5 @@ La ventaja de local existe en ambos grupos (Tabla~\ref{tab:altura}), pero es men
   \figurenote{Puntos: estimaciones de máxima verosimilitud. Barras: intervalos exactos al 95\%.}
 \end{figure}
 
-Este patrón tiene una explicación plausible que no involucra la altitud. Los tres clubes con mayor rendimiento de la liga (Alianza Lima, Universitario y Sporting Cristal) juegan en Lima, de modo que el grupo de llano concentra las victorias amplias de equipos fuertes ante rivales más débiles, mientras que esos mismos equipos anotan con frecuencia cuando visitan la sierra. Al excluir sus partidos, $\hat\rho$ sube a \rhoSinGrandes{} con intervalo \rhoSinGrandesIC, que contiene al 1 (Tabla~\ref{tab:alturasens}). Con un umbral de 2000 m tampoco hay diferencia significativa ($\hat\rho = \rhoUmbralDosMil$, intervalo \rhoUmbralDosMilIC). En conclusión, no hay evidencia de que jugar en altura aumente la ventaja de local en la Liga~1; la diferencia aparente se explica mejor por la distinta calidad de los equipos de cada grupo.
+Hay que mirar quién juega en cada grupo. Los tres clubes con mayor rendimiento de la liga (Alianza Lima, Universitario y Sporting Cristal) son de Lima, así que el grupo de llano concentra las victorias amplias de equipos fuertes ante rivales más débiles, mientras que esos mismos equipos anotan con frecuencia cuando visitan la sierra. Al excluir sus partidos, $\hat\rho$ sube a \rhoSinGrandes{} con intervalo \rhoSinGrandesIC, que contiene al 1 (Tabla~\ref{tab:alturasens}). Con un umbral de 2000 m tampoco hay diferencia significativa ($\hat\rho = \rhoUmbralDosMil$, intervalo \rhoUmbralDosMilIC).
 
