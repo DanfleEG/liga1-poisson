@@ -78,6 +78,7 @@ def guardar_tabla(
         hrules=True,
         column_format=column_format or ("l" + "r" * (len(df.columns) - 1)),
     )
+    tex = tex.replace("%", r"\%")  # en LaTeX % inicia un comentario
     ruta = TABLES / f"{nombre}.tex"
     ruta.write_text(tex, encoding="utf-8")
     return ruta
@@ -112,3 +113,16 @@ def guardar_numero(nombre: str, valor: float | int | str, decimales: int = 3) ->
     lineas.append(f"\\newcommand{{\\{nombre}}}{{{texto}}}")
     NUMEROS_TEX.write_text("\n".join(sorted(lineas)) + "\n", encoding="utf-8")
     return texto
+
+
+def formato_p(p: float, decimales: int = 3) -> str:
+    """Valor p al estilo APA: '< 0.001' si es muy pequeño; si no, con 3 decimales."""
+    umbral = 10 ** (-decimales)
+    return f"< {umbral:.{decimales}f}" if p < umbral else f"{p:.{decimales}f}"
+
+
+def guardar_p(nombre: str, p: float) -> str:
+    """Macro con la expresión completa en modo matemático: '$p < 0.001$' o '$p = 0.034$'."""
+    txt = formato_p(p)
+    expr = f"$p {txt}$" if txt.startswith("<") else f"$p = {txt}$"
+    return guardar_numero(nombre, expr)

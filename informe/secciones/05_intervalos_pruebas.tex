@@ -4,33 +4,65 @@
 
 \subsection{Intervalos de confianza para cada tasa}
 
-Con $T = \sum X_i$, el intervalo exacto al $100(1-\alpha)\%$ basado en la distribución ji cuadrado es
+Con $T = \sum X_i$, la relación entre la distribución Poisson y la ji cuadrado permite construir un intervalo exacto al $100(1-\alpha)\%$ por el método del pivote:
 \begin{equation}
   \left[ \frac{\chi^2_{\alpha/2,\,2T}}{2n},\ \frac{\chi^2_{1-\alpha/2,\,2T+2}}{2n} \right],
 \end{equation}
-donde $\chi^2_{q,\,\nu}$ es el cuantil $q$ de una ji cuadrado con $\nu$ grados de libertad. El intervalo de Wald, basado en el teorema del límite central, es $\bar X \pm z_{1-\alpha/2} \sqrt{\bar X / n}$.
+donde $\chi^2_{q,\,\nu}$ es el cuantil $q$ de una ji cuadrado con $\nu$ grados de libertad. Se compara con el intervalo de Wald, $\bar X \pm z_{1-\alpha/2} \sqrt{\bar X / n}$, que se basa en el teorema del límite central, y con el intervalo de razón de verosimilitud, formado por los valores de $\lambda$ tales que $-2[\ell(\lambda) - \ell(\hat\lambda)] \le \chi^2_{1;\,0.95}$.
 
-\pendiente{tabla comparativa de intervalos exacto y de Wald; notebook 04}
+Con $n = \nPartidos$ los tres métodos coinciden hasta la segunda cifra decimal (Tabla~\ref{tab:ic}). Con una confianza del 95\%, el local anota entre \icExactoLocalLI{} y \icExactoLocalLS{} goles por partido y el visitante entre \icExactoVisitanteLI{} y \icExactoVisitanteLS{}. Los intervalos no se superponen.
+
+\begin{table}[htbp]
+  \caption{Intervalos de confianza al 95\% para las tasas de goles por partido}
+  \label{tab:ic}
+  \centering
+  \input{../tables/tab_ic.tex}
+  \tablenote{Exacto: basado en la distribución ji cuadrado. Wald: aproximación normal. Razón de verosimilitud: inversión de la prueba de razón de verosimilitud.}
+\end{table}
 
 \subsection{Prueba principal: binomial condicional}
 
-Si $X_i$ e $Y_i$ son Poisson independientes, con $T_L = \sum X_i$, $T_V = \sum Y_i$ y $N = T_L + T_V$, se cumple
+Si $X_i$ e $Y_i$ son Poisson independientes, entonces $T_L = \sum X_i \sim \Pois(n\lamL)$ y $T_V = \sum Y_i \sim \Pois(n\lamV)$. Al condicionar en el total de goles $N = T_L + T_V$ se obtiene
 \begin{equation}
   T_L \mid N \sim \Bin\!\left(N,\ p\right), \qquad p = \frac{\lamL}{\lamL + \lamV}.
 \end{equation}
-Así, $H_0: \lamL = \lamV$ equivale a $H_0: p = 1/2$, y se aplica la prueba binomial exacta. El intervalo para la razón $\lamL/\lamV = p/(1-p)$ se obtiene transformando el intervalo de $p$.
+Así, la hipótesis \eqref{eq:hipotesis} equivale a $H_0: p = 1/2$ frente a $H_1: p > 1/2$, y se contrasta con la prueba binomial exacta, que no depende de aproximaciones asintóticas. La razón $\lamL/\lamV = p/(1-p)$ es una función creciente de $p$, de modo que el intervalo exacto de Clopper y Pearson para $p$ se transforma directamente en un intervalo para la razón.
 
-\pendiente{resultado de la prueba binomial e intervalo para la razón}
+De los $N = \NGoles$ goles de la muestra, $T_L = \golesLocal$ fueron del local ($\hat p = \pHat$). Bajo $H_0$ la región crítica al 5\% es $T_L \ge \valorCriticoBinom$, por lo que se rechaza $H_0$ con amplio margen (\pBinom; el valor exacto es del orden de $\pBinomExp$). El intervalo de confianza al 95\% para $p$ es $[\icPLI,\ \icPLS]$ y para la razón $\lamL/\lamV$ es $[\icRazonLI,\ \icRazonLS]$: la tasa de goles del local es entre un \icRazonLI{} y un \icRazonLS{} de veces la del visitante.
 
 \subsection{Prueba de razón de verosimilitud}
 
-\pendiente{estadístico $-2 \log \Lambda$ y su comparación con $\chi^2_1$}
+La razón de verosimilitud generalizada compara el máximo de la verosimilitud bajo $H_0$, con $\hat\lambda_0 = (T_L + T_V)/2n$, con el máximo sin restricción:
+\begin{equation}
+  -2 \log \Lambda = 2\left[ T_L \log\frac{\hat\lamL}{\hat\lambda_0} + T_V \log\frac{\hat\lamV}{\hat\lambda_0} \right] \ \overset{a}{\sim}\ \chi^2_1 \quad \text{bajo } H_0 .
+\end{equation}
+Para la alternativa unilateral se usa la raíz con signo $r = \operatorname{sign}(\hat\lamL - \hat\lamV)\sqrt{-2\log\Lambda}$, aproximadamente normal estándar. Se obtuvo $-2\log\Lambda = \rvEstadistico$ y $r = \rvR$ (\pRV), en total acuerdo con la prueba anterior.
 
 \subsection{Prueba pareada como chequeo de robustez}
 
-Con $D_i = X_i - Y_i$, el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{1-\alpha/2}\, S_D / \sqrt{n}$, que no requiere independencia entre los goles de un mismo partido.
+Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo partido son independientes. La prueba pareada no lo requiere: con $D_i = X_i - Y_i$, el teorema del límite central da $Z = \bar D/(S_D/\sqrt{n}) \overset{a}{\sim} N(0,1)$ bajo $H_0$, y el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{0.975}\, S_D/\sqrt{n}$. Se obtuvo $Z = \parZ$ (\pPareada) y el intervalo al 95\% $[\icDifLI,\ \icDifLS]$. El intervalo de Wald que supone independencia, $[\icDifIndLI,\ \icDifIndLS]$, es casi idéntico, lo que confirma que la dependencia dentro del partido es despreciable. La Tabla~\ref{tab:pruebas} resume las tres pruebas.
 
-\pendiente{resultado de la prueba pareada}
+\begin{table}[htbp]
+  \caption{Pruebas de $H_0: \lamL = \lamV$ frente a $H_1: \lamL > \lamV$}
+  \label{tab:pruebas}
+  \centering
+  \small
+  \input{../tables/tab_pruebas.tex}
+  \tablenote{Valores $p$ unilaterales. En la prueba binomial, $T_L$ es el número de goles del local entre los $N = \NGoles$ goles de la muestra. El intervalo de la razón proviene del intervalo exacto de Clopper y Pearson para $p$; el de la diferencia, de la prueba pareada.}
+\end{table}
+
+\subsection{Análisis de sensibilidad}
+
+Se repitieron las pruebas excluyendo los \nPartidosBinacional{} partidos de Deportivo Binacional, el 12 a 0 de Sporting Cristal y ambos a la vez (Tabla~\ref{tab:sensibilidad}). La razón estimada se mueve entre \razonMinSens{} y \razonMaxSens{} y todos los valores $p$ siguen por debajo de 0.001, en la binomial y en la pareada. Las conclusiones no dependen de esas decisiones de limpieza.
+
+\begin{table}[htbp]
+  \caption{Sensibilidad de los resultados a la exclusión de observaciones particulares}
+  \label{tab:sensibilidad}
+  \centering
+  \small
+  \input{../tables/tab_sensibilidad.tex}
+  \tablenote{El intervalo de la diferencia es el de la prueba pareada. Los valores $p$ de la prueba pareada también son menores que 0.001 en los cuatro escenarios.}
+\end{table}
 
 \subsection{Extensión: el efecto de la altura}
 

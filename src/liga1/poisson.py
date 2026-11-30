@@ -89,3 +89,97 @@ def comparar_tasas(t1: int, n1: int, t2: int, n2: int) -> dict:
         "razon": (t1 / n1) / (t2 / n2),
         "p_valor": res.pvalue,
     }
+
+
+# ---------------------------------------------------------------------------
+# Intervalos de confianza para una tasa Poisson
+# ---------------------------------------------------------------------------
+def ic_exacto(t: int, n: int, conf: float = 0.95) -> tuple[float, float]:
+    """Intervalo exacto (Garwood) basado en la ji cuadrado, con T = suma de los conteos.
+
+    [chi2_{a/2, 2T} / 2n , chi2_{1-a/2, 2T+2} / 2n]
+    """
+    a = 1 - conf
+    li = stats.chi2.ppf(a / 2, 2 * t) / (2 * n) if t > 0 else 0.0
+    ls = stats.chi2.ppf(1 - a / 2, 2 * t + 2) / (2 * n)
+    return li, ls
+
+
+def ic_wald(t: int, n: int, conf: float = 0.95) -> tuple[float, float]:
+    """Intervalo de Wald (asintótico por el TLC): xbar +- z sqrt(xbar / n)."""
+    lam = t / n
+    z = stats.norm.ppf(1 - (1 - conf) / 2)
+    ee = np.sqrt(lam / n)
+    return lam - z * ee, lam + z * ee
+
+
+def ic_verosimilitud(t: int, n: int, conf: float = 0.95) -> tuple[float, float]:
+    """Intervalo de razón de verosimilitud: {lambda : -2 [l(lambda) - l(lambda_hat)] <= chi2_1(conf)}."""
+    from scipy.optimize import brentq
+
+    lam = t / n
+    corte = stats.chi2.ppf(conf, 1)
+
+    def dev(l):
+        return 2 * (t * np.log(lam / l) - n * (lam - l)) - corte
+
+    return brentq(dev, 1e-9, lam), brentq(dev, lam, lam * 10 + 10)
+
+
+# ---------------------------------------------------------------------------
+# Pruebas de H0: lambda_L = lambda_V
+# ---------------------------------------------------------------------------
+def prueba_condicional(tl: int, tv: int, conf: float = 0.95) -> dict:
+    """Prueba binomial condicional (mismo número de partidos para local y visitante).
+
+    T_L | N ~ Binomial(N, p), p = lambda_L / (lambda_L + lambda_V). H0: p = 1/2 frente a
+    H1: p > 1/2 (lambda_L > lambda_V). El intervalo de p es el exacto de
+    Clopper-Pearson y se transforma a la razón lambda_L / lambda_V = p / (1 - p).
+    """
+    n_tot = tl + tv
+    res = stats.binomtest(tl, n_tot, 0.5, alternative="greater")
+    bil = stats.binomtest(tl, n_tot, 0.5, alternative="two-sided")
+    ci = bil.proportion_ci(confidence_level=conf, method="exact")
+    cota = res.proportion_ci(confidence_level=conf, method="exact").low  # cota inferior unilateral
+    razon = lambda q: q / (1 - q)
+    return {
+        "N": n_tot, "T_L": tl, "p_hat": tl / n_tot,
+        "p_valor": res.pvalue,
+        "ic_p": (ci.low, ci.high), "cota_inf_p": cota,
+        "razon": razon(tl / n_tot), "ic_razon": (razon(ci.low), razon(ci.high)),
+        "cota_inf_razon": razon(cota),
+    }
+
+
+def prueba_rv(tl: int, tv: int, n: int) -> dict:
+    """Razón de verosimilitud para H0: lambda_L = lambda_V con n partidos en cada grupo.
+
+    -2 log Lambda = 2 [T_L log(lam_L / lam_0) + T_V log(lam_V / lam_0)] ~ chi2_1 bajo H0,
+    con lam_0 = (T_L + T_V) / 2n. Para la alternativa unilateral se usa la raíz con
+    signo r = sign(lam_L - lam_V) sqrt(-2 log Lambda) ~ N(0, 1).
+    """
+    lam_l, lam_v, lam_0 = tl / n, tv / n, (tl + tv) / (2 * n)
+    g2 = 2 * (tl * np.log(lam_l / lam_0) + tv * np.log(lam_v / lam_0))
+    r = np.sign(lam_l - lam_v) * np.sqrt(g2)
+    return {"estadistico": g2, "p_bilateral": stats.chi2.sf(g2, 1), "r": r, "p_valor": stats.norm.sf(r)}
+
+
+def prueba_pareada(x: np.ndarray, y: np.ndarray, conf: float = 0.95) -> dict:
+    """Prueba z pareada sobre D = X - Y (TLC). No requiere independencia dentro del partido.
+
+    H0: E(D) = 0 frente a H1: E(D) > 0. Intervalo bilateral para lambda_L - lambda_V.
+    """
+    d = np.asarray(x, float) - np.asarray(y, float)
+    n = d.size
+    ee = d.std(ddof=1) / np.sqrt(n)
+    z = d.mean() / ee
+    zc = stats.norm.ppf(1 - (1 - conf) / 2)
+    return {"d_bar": d.mean(), "s_d": d.std(ddof=1), "ee": ee, "z": z,
+            "p_valor": stats.norm.sf(z), "ic": (d.mean() - zc * ee, d.mean() + zc * ee)}
+
+
+def ic_diferencia_independientes(tl: int, tv: int, n: int, conf: float = 0.95) -> tuple[float, float]:
+    """Wald para lambda_L - lambda_V suponiendo independencia: (lam_L - lam_V) +- z sqrt((lam_L + lam_V) / n)."""
+    zc = stats.norm.ppf(1 - (1 - conf) / 2)
+    dif, ee = (tl - tv) / n, np.sqrt((tl + tv) / n / n)
+    return dif - zc * ee, dif + zc * ee
