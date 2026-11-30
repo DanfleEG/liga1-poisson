@@ -183,3 +183,54 @@ def ic_diferencia_independientes(tl: int, tv: int, n: int, conf: float = 0.95) -
     zc = stats.norm.ppf(1 - (1 - conf) / 2)
     dif, ee = (tl - tv) / n, np.sqrt((tl + tv) / n / n)
     return dif - zc * ee, dif + zc * ee
+
+
+# ---------------------------------------------------------------------------
+# Potencia de la prueba binomial condicional (H1: lambda_L > lambda_V)
+# ---------------------------------------------------------------------------
+def valor_critico_binomial(N: np.ndarray, alpha: float = 0.05) -> np.ndarray:
+    """Menor c tal que P(Bin(N, 1/2) >= c) <= alpha (región crítica T_L >= c)."""
+    N = np.asarray(N)
+    return stats.binom.isf(alpha, N, 0.5).astype(int) + 1
+
+
+def potencia_exacta(lam_l: float, lam_v: float, n: int, alpha: float = 0.05) -> float:
+    """Potencia incondicional exacta de la prueba binomial condicional.
+
+    Se promedia la potencia condicional P(T_L >= c(N) | N) sobre N ~ Poisson(n (lam_L + lam_V)).
+    """
+    mu = n * (lam_l + lam_v)
+    p1 = lam_l / (lam_l + lam_v)
+    N = np.arange(max(0, int(mu - 12 * np.sqrt(mu))), int(mu + 12 * np.sqrt(mu)) + 1)
+    pot_cond = stats.binom.sf(valor_critico_binomial(N, alpha) - 1, N, p1)
+    return float((stats.poisson.pmf(N, mu) * pot_cond).sum())
+
+
+def potencia_normal(lam_l: float, lam_v: float, n: int, alpha: float = 0.05) -> float:
+    """Aproximación normal con N fijo en su media n (lam_L + lam_V)."""
+    N = n * (lam_l + lam_v)
+    p1 = lam_l / (lam_l + lam_v)
+    z = stats.norm.ppf(1 - alpha)
+    return float(stats.norm.sf((0.5 + z * 0.5 / np.sqrt(N) - p1) / np.sqrt(p1 * (1 - p1) / N)))
+
+
+def tamano_muestral(lam_l: float, lam_v: float, potencia: float = 0.8, alpha: float = 0.05) -> int:
+    """Menor número de partidos n con potencia exacta >= potencia (búsqueda binaria)."""
+    lo, hi = 1, 2
+    while potencia_exacta(lam_l, lam_v, hi, alpha) < potencia:
+        hi *= 2
+    while hi - lo > 1:
+        mid = (lo + hi) // 2
+        if potencia_exacta(lam_l, lam_v, mid, alpha) >= potencia:
+            hi = mid
+        else:
+            lo = mid
+    return hi
+
+
+def potencia_simulada(lam_l: float, lam_v: float, n: int, B: int, gen: np.random.Generator,
+                      alpha: float = 0.05) -> float:
+    """Proporción de rechazos al simular B temporadas de n partidos con goles Poisson."""
+    tl = gen.poisson(lam_l, size=(B, n)).sum(axis=1)
+    tv = gen.poisson(lam_v, size=(B, n)).sum(axis=1)
+    return float(np.mean(tl >= valor_critico_binomial(tl + tv, alpha)))
