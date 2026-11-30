@@ -1,7 +1,7 @@
 % 4. Estimación puntual por máxima verosimilitud o momentos
 \section{Estimación puntual}
 
-\subsection{Estimador de máxima verosimilitud}
+\subsection{Estimador de máxima verosimilitud y de momentos}
 
 Para una muestra $X_1, \dots, X_n$ de una $\Pois(\lambda)$, la función de verosimilitud es
 \begin{equation}
@@ -13,12 +13,34 @@ y su logaritmo es $\ell(\lambda) = -n\lambda + \left(\sum x_i\right) \log \lambd
   \ell'(\lambda) = -n + \frac{\sum x_i}{\lambda} = 0
   \quad \Longrightarrow \quad \hat\lambda = \bar X,
 \end{equation}
-y como $\ell''(\lambda) = -\sum x_i / \lambda^2 < 0$, se trata de un máximo. El método de momentos da el mismo estimador, pues $E(X) = \lambda$.
+y como $\ell''(\lambda) = -\sum x_i / \lambda^2 < 0$, se trata de un máximo. El método de momentos conduce al mismo estimador, pues igualar $E(X) = \lambda$ con el primer momento muestral da $\tilde\lambda = \bar X$. Por la propiedad de invarianza del estimador de máxima verosimilitud (EMV), los EMV de la diferencia y de la razón son $\hat\lamL - \hat\lamV$ y $\hat\lamL / \hat\lamV$.
 
 \subsection{Propiedades del estimador}
 
-\pendiente{familia exponencial, suficiencia de $T = \sum X_i$, insesgadez, información de Fisher $I(\lambda) = 1/\lambda$, cota de Cramér-Rao $\lambda/n$, eficiencia y consistencia; notebook 03}
+La Poisson pertenece a la familia exponencial, pues $f(x;\lambda) = (x!)^{-1}\exp\{x \log\lambda - \lambda\}$, y por el criterio de factorización $T = \sum X_i$ es un estadístico suficiente para $\lambda$. El estimador $\bar X$ es insesgado, $E(\bar X) = \lambda$, con $Var(\bar X) = \lambda/n$. La información de Fisher por observación es
+\begin{equation}
+  I(\lambda) = -E\!\left[\frac{\partial^2}{\partial\lambda^2} \log f(X;\lambda)\right] = \frac{E(X)}{\lambda^2} = \frac{1}{\lambda},
+\end{equation}
+de modo que la cota de Cramér-Rao para estimadores insesgados es $1/\{n I(\lambda)\} = \lambda/n$, que coincide con $Var(\bar X)$: el estimador es eficiente. Por último, como es insesgado y su varianza tiende a cero cuando $n \to \infty$, converge en media cuadrática y, por tanto, es consistente \parencite{casella2002}. Su error estándar estimado es $\sqrt{\hat\lambda/n}$.
+
+Estas propiedades se comprobaron por simulación con \simB{} muestras de tamaño $n = \nPartidos$ generadas con $\lambda = \hat\lamL$ y semilla 2026. El promedio de los $\bar X$ simulados fue \simMedia{}, frente al valor verdadero \lambdaLocal{}, y su varianza fue $\simVar \times 10^{-3}$, frente a la cota teórica $\teoVar \times 10^{-3}$ (cociente \simRatioVar).
 
 \subsection{Estimaciones}
 
-\pendiente{tabla con $\hat\lamL$, $\hat\lamV$ y sus errores estándar}
+En la muestra el local anotó \golesLocal{} goles y el visitante \golesVisitante{}. Las estimaciones se presentan en la Tabla~\ref{tab:estimacion} y la Figura~\ref{fig:logver} muestra las funciones de log-verosimilitud. El local anota en promedio $\hat\lamL - \hat\lamV = \difLambda$ goles más por partido que el visitante, y su tasa equivale a $\hat\lamL/\hat\lamV = \razonLambda$ veces la del visitante; le corresponde una proporción $\hat p = \pHat$ de todos los goles.
+
+\begin{table}[htbp]
+  \caption{Estimaciones de máxima verosimilitud de las tasas de goles por partido}
+  \label{tab:estimacion}
+  \centering
+  \input{../tables/tab_estimacion.tex}
+  \tablenote{El estimador de momentos coincide con el de máxima verosimilitud. Error estándar estimado $\sqrt{\hat\lambda/n}$, con $n = \nPartidos$.}
+\end{table}
+
+\begin{figure}[htbp]
+  \caption{Log-verosimilitud relativa de las tasas de goles del local y del visitante}
+  \label{fig:logver}
+  \centering
+  \includegraphics[width=0.9\linewidth]{logverosimilitud.pdf}
+  \figurenote{Se grafica $\ell(\lambda) - \ell(\hat\lambda)$. La línea discontinua en $-\chi^2_{1;\,0.95}/2 \approx -1.92$ delimita el intervalo de verosimilitud al 95\%. Las dos curvas no se superponen en esa región.}
+\end{figure}
