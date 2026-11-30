@@ -1,13 +1,14 @@
 % 2. Definición de población, muestra y parámetro de interés
 \section{Población, muestra y parámetros}
+\label{sec:muestra}
 
-\subsection{Población y muestra}
+\subsection{Población y muestra de partidos}
 
 La población de interés es el conjunto de partidos de la Liga~1 disputados bajo las condiciones actuales del torneo, entendida como el proceso que genera los goles y no como una lista finita de encuentros. La muestra está formada por los partidos de fase regular (Apertura y Clausura) de las temporadas 2024 y 2025, sin incluir partidos de definición ni finales.
 
 Los datos se obtuvieron de la interfaz de programación gratuita de TheSportsDB \parencite{thesportsdb}, que registra cada partido con su fecha, equipos, marcador y estado. Se descargaron \nRegistrosApi{} registros, de los cuales se excluyeron \nExcluidos{} (Tabla~\ref{tab:exclusiones}): partidos aplazados sin marcador, cuya versión jugada figura aparte o que nunca se disputaron, un partido cancelado y un \textit{walkover}, cuyo marcador de 0 a 3 es administrativo y no refleja goles anotados en el campo. La muestra final tiene \nPartidos{} partidos (Tabla~\ref{tab:muestra}).
 
-Dos decisiones merecen mención. Primero, como la fuente numera las fechas de forma común para ambos torneos, cada partido se asignó al Apertura o al Clausura según fuera el primer o el segundo enfrentamiento del par de equipos en la temporada. Segundo, Deportivo Binacional fue descalificado durante el Clausura 2025; se conservaron sus \nPartidosBinacional{} partidos efectivamente jugados (\nPartidosBinacionalClausura{} de ellos en el Clausura), porque sus goles ocurrieron en condiciones normales de juego. En la sección \textit{\nameref{sec:pruebas}} se examina si excluirlos altera las conclusiones.
+Dos decisiones merecen mención. Primero, como la fuente numera las fechas de forma común para ambos torneos, cada partido se asignó al Apertura o al Clausura según fuera el primer o el segundo enfrentamiento del par de equipos en la temporada. Segundo, Deportivo Binacional fue descalificado durante el Clausura 2025; se conservaron sus \nPartidosBinacional{} partidos efectivamente jugados (\nPartidosBinacionalClausura{} de ellos en el Clausura), porque sus goles ocurrieron en condiciones normales de juego. En la Sección~\ref{sec:sensibilidad} se examina si excluirlos altera las conclusiones.
 
 \begin{table}[!htbp]
   \caption{Partidos de fase regular incluidos en la muestra}
@@ -17,6 +18,14 @@ Dos decisiones merecen mención. Primero, como la fuente numera las fechas de fo
   \tablenote{Elaboración propia con datos de TheSportsDB. En el Clausura 2025 Deportivo Binacional solo jugó \nPartidosBinacionalClausura{} partidos antes de su descalificación.}
 \end{table}
 
-\subsection{Variables, modelo y parámetros}
+\subsection{\texorpdfstring{Modelo Poisson y parámetros de interés $\lambda_L$, $\lambda_V$}{Modelo Poisson y parámetros de interés}}
 
-Para el partido $i = 1, \dots, n$ se definen $X_i$, los goles del equipo local, e $Y_i$, los goles del visitante, y se asume que $X_i \sim \Pois(\lamL)$ e $Y_i \sim \Pois(\lamV)$, con observaciones independientes entre partidos. Los parámetros de interés son $\lamL$, $\lamV$, la diferencia $\lamL - \lamV$ (goles adicionales por partido a favor del local) y la razón $\lamL/\lamV$.
+\begin{definition}[Modelo]\label{def:modelo}
+Para el partido $i = 1, \dots, n$ sean $X_i$ los goles del equipo local e $Y_i$ los goles del visitante. Se supone que
+\begin{equation}
+  X_1, \dots, X_n \iid \Pois(\lamL), \qquad Y_1, \dots, Y_n \iid \Pois(\lamV),
+\end{equation}
+con $f(x;\lambda) = e^{-\lambda}\lambda^x/x!$ para $x = 0, 1, 2, \dots$ y $X_i$ independiente de $Y_i$.
+\end{definition}
+
+Los parámetros de interés son $\lamL = \E(X_i)$ y $\lamV = \E(Y_i)$, las tasas medias de goles por partido, junto con la diferencia $\lamL - \lamV$ (goles adicionales por partido a favor del local) y la razón $\lamL/\lamV$.

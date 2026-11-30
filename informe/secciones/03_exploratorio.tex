@@ -2,7 +2,7 @@
 \section{Análisis exploratorio y verificación de supuestos}
 \label{sec:exploratorio}
 
-\subsection{Descripción de los goles}
+\subsection{\texorpdfstring{Distribución empírica de $X_i$ e $Y_i$}{Distribución empírica de los goles}}
 
 En los \nPartidos{} partidos el local anotó en promedio \mediaLocal{} goles y el visitante \mediaVisitante{} (Tabla~\ref{tab:descriptivos}). El local ganó el \pctGanaLocal\% de los partidos, el \pctEmpate\% terminó empatado y el visitante ganó el \pctGanaVisitante\%. El valor más extremo es la victoria de Sporting Cristal por 12 a 0 como visitante ante Unión Comercio en el Clausura 2024, resultado que se confirmó con una segunda fuente y que se conserva en la muestra.
 
@@ -24,9 +24,9 @@ La Figura~\ref{fig:frecuencias} compara las frecuencias observadas con las esper
   \figurenote{Las frecuencias esperadas son $n \cdot P(X = k)$ con $\hat\lambda = \bar X$. La última categoría acumula cinco o más goles. Elaboración propia con datos de TheSportsDB.}
 \end{figure}
 
-\subsection{Media frente a varianza y bondad de ajuste}
+\subsection{\texorpdfstring{Equidispersión $\E(X) = \Var(X)$ y bondad de ajuste a la Poisson}{Equidispersión y bondad de ajuste}}
 
-En la distribución Poisson la media y la varianza coinciden. Para detectar sobredispersión (varianza mayor que la media) se usa el índice de dispersión
+En la distribución Poisson se cumple $\E(X) = \Var(X) = \lambda$ (equidispersión). Para detectar sobredispersión (varianza mayor que la media) se usa el índice de dispersión
 \begin{equation}
   D = \frac{\sum_{i=1}^{n} (X_i - \bar X)^2}{\bar X} \ \overset{a}{\sim}\ \chi^2_{n-1},
 \end{equation}
@@ -40,13 +40,13 @@ con una prueba bilateral. Además se aplicó la prueba ji cuadrado de bondad de 
   \tablenote{Las tres primeras columnas numéricas corresponden al índice de dispersión $D$ y las tres últimas a la prueba ji cuadrado de bondad de ajuste.}
 \end{table}
 
-Para los goles del local no hay evidencia contra el modelo: el cociente entre varianza y media es \cocienteVarMediaLocal{}, el índice de dispersión no es significativo ($p = \dispLocalP$) y la bondad de ajuste tampoco ($p = \gofLocalP$). Para el visitante la bondad de ajuste no se rechaza ($p = \gofVisitanteP$), pero el índice de dispersión sí ($D = \dispVisitante$, $p = \dispVisitanteP$). Este rechazo se debe casi por completo al 12 a 0: sin ese partido la varianza baja a \varVisitanteSinAtipico{}, muy cerca de la media (\mediaVisitanteSinAtipico{}), y el índice deja de ser significativo ($p = \dispVisitanteSinAtipicoP$). Se concluye que el modelo Poisson describe bien ambas variables, con una observación atípica en el visitante cuya influencia se examina en la sección \textit{\nameref{sec:pruebas}}.
+Para los goles del local no hay evidencia contra el modelo: el cociente entre varianza y media es \cocienteVarMediaLocal{}, el índice de dispersión no es significativo ($p = \dispLocalP$) y la bondad de ajuste tampoco ($p = \gofLocalP$). Para el visitante la bondad de ajuste no se rechaza ($p = \gofVisitanteP$), pero el índice de dispersión sí ($D = \dispVisitante$, $p = \dispVisitanteP$). Este rechazo se debe casi por completo al 12 a 0: sin ese partido la varianza baja a \varVisitanteSinAtipico{}, muy cerca de la media (\mediaVisitanteSinAtipico{}), y el índice deja de ser significativo ($p = \dispVisitanteSinAtipicoP$). Se concluye que el modelo Poisson describe bien ambas variables, con una observación atípica en el visitante cuya influencia se examina en la Sección~\ref{sec:sensibilidad}.
 
-\subsection{Independencia entre los goles del local y del visitante}
+\subsection{\texorpdfstring{Independencia entre $X_i$ e $Y_i$ dentro del partido}{Independencia dentro del partido}}
 
-La prueba principal supone que, dentro de un mismo partido, los goles del local y del visitante son independientes. La correlación de Pearson es $r = \corrPearson$ ($p = \corrPearsonP$) y la de Spearman, $\rho_s = \corrSpearman$ ($p = \corrSpearmanP$). La prueba ji cuadrado de independencia sobre la tabla de contingencia, con los goles agrupados en 0, 1, 2 y 3 o más, da $\chi^2_{\chiIndepGl} = \chiIndep$ ($p = \chiIndepP$). No hay evidencia de dependencia; la leve correlación negativa es coherente con lo descrito por \textcite{dixon1997}, y por eso la sección \textit{\nameref{sec:pruebas}} incluye una prueba pareada que no requiere este supuesto.
+La prueba principal supone que, dentro de un mismo partido, los goles del local y del visitante son independientes. La correlación de Pearson es $r = \corrPearson$ ($p = \corrPearsonP$) y la de Spearman, $\rho_s = \corrSpearman$ ($p = \corrSpearmanP$). La prueba ji cuadrado de independencia sobre la tabla de contingencia, con los goles agrupados en 0, 1, 2 y 3 o más, da $\chi^2_{\chiIndepGl} = \chiIndep$ ($p = \chiIndepP$). No hay evidencia de dependencia; la leve correlación negativa es coherente con lo descrito por \textcite{dixon1997}, y por eso la Sección~\ref{sec:pareada} incluye una prueba pareada que no requiere este supuesto.
 
-\subsection{Estabilidad de las tasas}
+\subsection{\texorpdfstring{Homogeneidad de $\lambda$ entre temporadas y torneos}{Homogeneidad entre temporadas y torneos}}
 
 Para juntar las dos temporadas y los dos torneos, las tasas no deberían diferir entre ellos. Se compararon con la prueba condicional exacta para dos tasas Poisson: si $T_1 \sim \Pois(n_1\lambda_1)$ y $T_2 \sim \Pois(n_2\lambda_2)$ son independientes, bajo $H_0: \lambda_1 = \lambda_2$ se cumple $T_1 \mid T_1 + T_2 \sim \Bin\!\left(T_1 + T_2,\ n_1/(n_1+n_2)\right)$. Ninguna comparación resulta significativa (Tabla~\ref{tab:estabilidad}), por lo que se trabaja con la muestra combinada.
 

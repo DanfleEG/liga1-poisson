@@ -2,13 +2,20 @@
 \section{Intervalos de confianza y pruebas de hipótesis}
 \label{sec:pruebas}
 
-\subsection{Intervalos de confianza para cada tasa}
+\subsection{\texorpdfstring{Intervalos de confianza para $\lambda$: exacto, de Wald y de razón de verosimilitud}{Intervalos de confianza para las tasas}}
 
-Con $T = \sum X_i$, la relación entre la distribución Poisson y la ji cuadrado permite construir un intervalo exacto al $100(1-\alpha)\%$ por el método del pivote:
+\begin{proposition}[Intervalo exacto]\label{prop:icexacto}
+Sea $T = \sum_{i=1}^n X_i \sim \Pois(n\lambda)$ y sea $\chi^2_{q,\,\nu}$ el cuantil $q$ de una ji cuadrado con $\nu$ grados de libertad. Un intervalo de confianza para $\lambda$ con nivel al menos $1-\alpha$ es
 \begin{equation}
-  \left[ \frac{\chi^2_{\alpha/2,\,2T}}{2n},\ \frac{\chi^2_{1-\alpha/2,\,2T+2}}{2n} \right],
+  \left[ \frac{\chi^2_{\alpha/2,\,2T}}{2n},\ \frac{\chi^2_{1-\alpha/2,\,2T+2}}{2n} \right].
 \end{equation}
-donde $\chi^2_{q,\,\nu}$ es el cuantil $q$ de una ji cuadrado con $\nu$ grados de libertad. Se compara con el intervalo de Wald, $\bar X \pm z_{1-\alpha/2} \sqrt{\bar X / n}$, que se basa en el teorema del límite central, y con el intervalo de razón de verosimilitud, formado por los valores de $\lambda$ tales que $-2[\ell(\lambda) - \ell(\hat\lambda)] \le \chi^2_{1;\,0.95}$.
+\end{proposition}
+
+\begin{proof}
+Integrando por partes la densidad gamma se obtiene la identidad $P\{\Pois(\mu) \le t\} = P\{\chi^2_{2t+2} > 2\mu\}$. El límite superior $\lambda_U$ resuelve $P(T \le t \mid \lambda_U) = \alpha/2$, es decir, $2n\lambda_U = \chi^2_{1-\alpha/2,\,2t+2}$; análogamente, el límite inferior resuelve $P(T \ge t \mid \lambda_I) = \alpha/2$, que da $2n\lambda_I = \chi^2_{\alpha/2,\,2t}$. Es el método del pivote aplicado a la función de distribución de $T$ \parencite{casella2002}.
+\end{proof}
+
+Se compara con el intervalo de Wald, $\bar X \pm z_{1-\alpha/2} \sqrt{\bar X / n}$, que se basa en el teorema del límite central, y con el intervalo de razón de verosimilitud, formado por los valores de $\lambda$ tales que $-2[\ell(\lambda) - \ell(\hat\lambda)] \le \chi^2_{1;\,0.95}$.
 
 Con $n = \nPartidos$ los tres métodos coinciden hasta la segunda cifra decimal (Tabla~\ref{tab:ic}). Con una confianza del 95\%, el local anota entre \icExactoLocalLI{} y \icExactoLocalLS{} goles por partido y el visitante entre \icExactoVisitanteLI{} y \icExactoVisitanteLS{}. Los intervalos no se superponen.
 
@@ -20,17 +27,31 @@ Con $n = \nPartidos$ los tres métodos coinciden hasta la segunda cifra decimal 
   \tablenote{Exacto: basado en la distribución ji cuadrado. Wald: aproximación normal. Razón de verosimilitud: inversión de la prueba de razón de verosimilitud.}
 \end{table}
 
-\subsection{Prueba principal: binomial condicional}
+\subsection{\texorpdfstring{Prueba binomial condicional de $H_0: \lambda_L = \lambda_V$}{Prueba binomial condicional}}
+\label{sec:binomial}
 
-Si $X_i$ e $Y_i$ son Poisson independientes, entonces $T_L = \sum X_i \sim \Pois(n\lamL)$ y $T_V = \sum Y_i \sim \Pois(n\lamV)$. Al condicionar en el total de goles $N = T_L + T_V$ se obtiene
+\begin{proposition}\label{prop:condicional}
+Bajo la Definición~\ref{def:modelo}, sean $T_L = \sum X_i$, $T_V = \sum Y_i$ y $N = T_L + T_V$. Entonces
 \begin{equation}
-  T_L \mid N \sim \Bin\!\left(N,\ p\right), \qquad p = \frac{\lamL}{\lamL + \lamV}.
+  T_L \mid N = m \ \sim\ \Bin\!\left(m,\ p\right), \qquad p = \frac{\lamL}{\lamL + \lamV}.
 \end{equation}
-Así, la hipótesis \eqref{eq:hipotesis} equivale a $H_0: p = 1/2$ frente a $H_1: p > 1/2$, y se contrasta con la prueba binomial exacta, que no depende de aproximaciones asintóticas. La razón $\lamL/\lamV = p/(1-p)$ es una función creciente de $p$, de modo que el intervalo exacto de Clopper y Pearson para $p$ se transforma directamente en un intervalo para la razón.
+\end{proposition}
+
+\begin{proof}
+Por independencia, $T_L \sim \Pois(n\lamL)$, $T_V \sim \Pois(n\lamV)$ y $N \sim \Pois\{n(\lamL + \lamV)\}$. Para $t = 0, 1, \dots, m$,
+\begin{align}
+  P(T_L = t \mid N = m) &= \frac{P(T_L = t)\,P(T_V = m - t)}{P(N = m)} \nonumber\\
+  &= \frac{e^{-n\lamL}(n\lamL)^t}{t!}\cdot\frac{e^{-n\lamV}(n\lamV)^{m-t}}{(m-t)!}\cdot\frac{m!}{e^{-n(\lamL+\lamV)}\{n(\lamL+\lamV)\}^m} \nonumber\\
+  &= \binom{m}{t} \left(\frac{\lamL}{\lamL+\lamV}\right)^{t} \left(\frac{\lamV}{\lamL+\lamV}\right)^{m-t} = \binom{m}{t} p^t (1-p)^{m-t}. \qedhere
+\end{align}
+\end{proof}
+
+Así, la hipótesis \eqref{eq:hipotesis} equivale a $H_0: p = 1/2$ frente a $H_1: p > 1/2$, y se contrasta con la prueba binomial exacta, que no depende de aproximaciones asintóticas. Además, la distribución condicional no depende del parámetro de estorbo $\lamL + \lamV$. Como $\lamL/\lamV = p/(1-p)$ es una función creciente de $p$, el intervalo exacto de Clopper y Pearson para $p$ se transforma directamente en un intervalo para la razón.
 
 De los $N = \NGoles$ goles de la muestra, $T_L = \golesLocal$ fueron del local ($\hat p = \pHat$). Bajo $H_0$ la región crítica al 5\% es $T_L \ge \valorCriticoBinom$, por lo que se rechaza $H_0$ con amplio margen (\pBinom; el valor exacto es del orden de $\pBinomExp$). El intervalo de confianza al 95\% para $p$ es $[\icPLI,\ \icPLS]$ y para la razón $\lamL/\lamV$ es $[\icRazonLI,\ \icRazonLS]$: la tasa de goles del local es entre un \icRazonLI{} y un \icRazonLS{} de veces la del visitante.
 
-\subsection{Prueba de razón de verosimilitud}
+\subsection{\texorpdfstring{Prueba de razón de verosimilitud generalizada $\Lambda$}{Prueba de razón de verosimilitud}}
+\label{sec:rv}
 
 La razón de verosimilitud generalizada compara el máximo de la verosimilitud bajo $H_0$, con $\hat\lambda_0 = (T_L + T_V)/2n$, con el máximo sin restricción:
 \begin{equation}
@@ -38,7 +59,8 @@ La razón de verosimilitud generalizada compara el máximo de la verosimilitud b
 \end{equation}
 Para la alternativa unilateral se usa la raíz con signo $r = \operatorname{sign}(\hat\lamL - \hat\lamV)\sqrt{-2\log\Lambda}$, aproximadamente normal estándar. Se obtuvo $-2\log\Lambda = \rvEstadistico$ y $r = \rvR$ (\pRV), en total acuerdo con la prueba anterior.
 
-\subsection{Prueba pareada como chequeo de robustez}
+\subsection{\texorpdfstring{Prueba pareada para $\mu_D = \lambda_L - \lambda_V$}{Prueba pareada}}
+\label{sec:pareada}
 
 Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo partido son independientes. La prueba pareada no lo requiere: con $D_i = X_i - Y_i$, el teorema del límite central da $Z = \bar D/(S_D/\sqrt{n}) \overset{a}{\sim} N(0,1)$ bajo $H_0$, y el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{0.975}\, S_D/\sqrt{n}$. Se obtuvo $Z = \parZ$ (\pPareada) y el intervalo al 95\% $[\icDifLI,\ \icDifLS]$. El intervalo de Wald que supone independencia, $[\icDifIndLI,\ \icDifIndLS]$, es casi idéntico, lo que confirma que la dependencia dentro del partido es despreciable. La Tabla~\ref{tab:pruebas} resume las tres pruebas.
 
@@ -51,14 +73,23 @@ Las dos pruebas anteriores suponen que los goles de ambos equipos en un mismo pa
   \tablenote{Valores $p$ unilaterales. En la prueba binomial, $T_L$ es el número de goles del local entre los $N = \NGoles$ goles de la muestra. El intervalo de la razón proviene del intervalo exacto de Clopper y Pearson para $p$; el de la diferencia, de la prueba pareada.}
 \end{table}
 
-\subsection{Análisis de sensibilidad}
+\subsection{Sensibilidad a las decisiones de limpieza}
+\label{sec:sensibilidad}
 
 Se repitieron las pruebas excluyendo los \nPartidosBinacional{} partidos de Deportivo Binacional, el 12 a 0 de Sporting Cristal y ambos a la vez (Tabla~\ref{tab:sensibilidad}). La razón estimada se mueve entre \razonMinSens{} y \razonMaxSens{} y todos los valores $p$ siguen por debajo de 0.001, en la binomial y en la pareada. Las conclusiones no dependen de esas decisiones de limpieza.
 
-\subsection{Extensión: el efecto de la altura}
+\subsection{\texorpdfstring{Extensión: razón de razones $\rho$ entre altura y llano}{Extensión: altura y llano}}
 \label{sec:altura}
 
-Cada partido se clasificó según la altitud de la ciudad donde el local juega habitualmente, tomada de las fichas de cada ciudad y cruzada con los estadios registrados por TheSportsDB y ESPN. Con un umbral de \umbralAltura{} m s.\,n.\,m., \nLocalesAltura{} equipos son locales en altura, lo que da \nAltura{} partidos en altura y \nLlano{} en llano. Si $\rho$ denota el cociente entre la razón $\lamL/\lamV$ en altura y la misma razón en llano, se planteó $H_0: \rho = 1$ frente a $H_1: \rho > 1$. Bajo el modelo Poisson, $\rho$ es el cociente de chances de la tabla $2 \times 2$ de goles del local y del visitante por grupo, porque el número de partidos de cada grupo se cancela; por eso se usó la prueba exacta de Fisher, con un intervalo de Wald para $\log\rho$.
+Cada partido se clasificó según la altitud de la ciudad donde el local juega habitualmente, tomada de las fichas de cada ciudad y cruzada con los estadios registrados por TheSportsDB y ESPN. Con un umbral de \umbralAltura{} m s.\,n.\,m., \nLocalesAltura{} equipos son locales en altura, lo que da \nAltura{} partidos en altura y \nLlano{} en llano. Se define la razón de razones
+\begin{equation}
+  \rho = \frac{\lambda_{L,a}/\lambda_{V,a}}{\lambda_{L,b}/\lambda_{V,b}},
+\end{equation}
+donde los subíndices $a$ y $b$ indican altura y llano, y se planteó $H_0: \rho = 1$ frente a $H_1: \rho > 1$.
+
+\begin{remark}
+Si en el grupo $g$ hay $n_g$ partidos, $T_{L,g} \sim \Pois(n_g\lambda_{L,g})$ y $T_{V,g} \sim \Pois(n_g\lambda_{V,g})$, de modo que $\E(T_{L,g})/\E(T_{V,g}) = \lambda_{L,g}/\lambda_{V,g}$ y $n_g$ se cancela. Por la Proposición~\ref{prop:condicional} aplicada en cada grupo, $\rho$ es el cociente de chances de la tabla $2\times 2$ de goles $(T_{L,g}, T_{V,g})$, y condicionando en sus márgenes se obtiene la prueba exacta de Fisher. El intervalo para $\rho$ es el de Wald en escala logarítmica, con error estándar $\{\sum_g (1/T_{L,g} + 1/T_{V,g})\}^{1/2}$.
+\end{remark}
 
 La ventaja de local existe en ambos grupos (Tabla~\ref{tab:altura}), pero es menor en altura: la razón es \razonAltura{} en altura y \razonLlano{} en llano, y $\hat\rho = \rhoAltura$ con intervalo al 95\% $[\rhoLI,\ \rhoLS]$. La prueba unilateral no rechaza $H_0$ (\pFisherAltura). Aunque la prueba bilateral de razón de verosimilitud sí detecta una diferencia en sentido opuesto ($G = \GAltura$, \pGAltura), ese resultado no responde a la hipótesis planteada y debe leerse como exploratorio. La diferencia proviene sobre todo del visitante, que anota \razonTasaVisitaAltLlano{} veces más goles en altura que en llano (\pTasaVisitaAltLlano), mientras que la tasa del local apenas cambia (\pTasaLocalAltLlano; Figura~\ref{fig:altura}).
 

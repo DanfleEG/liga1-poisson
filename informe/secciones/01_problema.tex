@@ -1,11 +1,12 @@
 % 1. Planteamiento del problema y pregunta estadística
 \section{Planteamiento del problema}
+\label{sec:problema}
 
 La ventaja de local es uno de los fenómenos mejor documentados del fútbol: los equipos obtienen mejores resultados en su estadio que fuera de él \parencite{pollard1986}. En la Liga~1 peruana la pregunta tiene un ingrediente propio, porque varios clubes juegan de local en ciudades andinas a más de 2500 metros de altitud, como Cusco, Huancayo o Juliaca, mientras que otros lo hacen en la costa. En el medio futbolístico se suele dar por hecho que la altura castiga al visitante, pero esa idea rara vez se contrasta con datos.
 
 El número de goles que anota un equipo en un partido es un conteo de sucesos relativamente raros en un intervalo fijo, y por eso se modela de forma natural con la distribución Poisson. \textcite{maher1982} propuso este modelo para los marcadores de fútbol y \textcite{dixon1997} lo refinaron. Bajo este modelo la ventaja de local se traduce en una comparación entre dos parámetros: la tasa media de goles del local y la del visitante. Este trabajo aplica las herramientas del curso (estimación por máxima verosimilitud, intervalos de confianza, pruebas de hipótesis y análisis de potencia) a los partidos de las temporadas 2024 y 2025.
 
-\subsection{Pregunta estadística}
+\subsection{\texorpdfstring{Pregunta estadística e hipótesis sobre $\lambda_L$ y $\lambda_V$}{Pregunta estadística e hipótesis}}
 
 La pregunta principal es si el promedio de goles por partido del equipo local es mayor que el del equipo visitante. Como pregunta secundaria se examina si esa ventaja es mayor cuando el local juega en altura.
 

@@ -1,36 +1,50 @@
 % =====================================================================
-% Informe del trabajo final de Inferencia Estadística (EP-4041), UNALM
-% Estilo APA 7 (clase apa7, modo estudiante) en español
+% Informe del trabajo final de Inferencia Estadística, UNALM
+% Formato APA 7 adaptado (carátula institucional, encabezados numerados)
+% siguiendo el formato del trabajo de completitud del curso.
 % Compilar desde la raíz del repo con:  make informe
 % =====================================================================
-\documentclass[stu,a4paper,12pt,floatsintext,donotrepeattitle]{apa7}
+\documentclass[12pt,letterpaper]{article}
 
 % --- Idioma y codificación -------------------------------------------
 \usepackage[T1]{fontenc}
 \usepackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
 \usepackage{csquotes}
 
-% --- Tipografía y matemáticas -----------------------------------------
-\usepackage{newtxtext,newtxmath}
-\usepackage{amsmath}
-\usepackage{mathtools}
-\usepackage{siunitx}
-\sisetup{output-decimal-marker={.}, group-separator={\,}}
-
-% --- Interlineado: 1.5 para respetar el límite de 8 a 12 páginas del cuerpo
+% --- Página, tipografía e interlineado --------------------------------
+\usepackage[letterpaper,margin=2.54cm]{geometry}
 \usepackage{setspace}
-\AtBeginDocument{\setstretch{1.5}}
+\setstretch{1.5}
+\setlength{\emergencystretch}{3em} % evita líneas que se salen del margen
+
+% --- Matemáticas -------------------------------------------------------
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath} % después de amsthm
+
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposición}[section]
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Definición}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Observación}
+\renewcommand{\proofname}{Demostración}
 
 % --- Tablas, figuras y código -----------------------------------------
 \usepackage{booktabs}
-\usepackage{threeparttable}
+\usepackage{array}
 \usepackage{float}
 \usepackage{graphicx}
-\graphicspath{{../figures/}}
+\graphicspath{{../figures/}{./}}
+\usepackage{caption}
+% Leyendas APA: etiqueta en negrita y título en cursiva en la línea siguiente
+\captionsetup{labelfont=bf, textfont=it, labelsep=newline,
+              justification=raggedright, singlelinecheck=false}
+\newcommand{\tablenote}[1]{\par\vspace{3pt}{\small\raggedright\setstretch{1.15}\textit{Nota.} #1\par}}
+\newcommand{\figurenote}[1]{\par\vspace{3pt}{\small\raggedright\setstretch{1.15}\textit{Nota.} #1\par}}
 \usepackage{xcolor}
 \usepackage{listings}
 \lstset{
-  basicstyle=\ttfamily\footnotesize,
+  basicstyle=\ttfamily\footnotesize\setstretch{1},
   breaklines=true,
   columns=fullflexible,
   frame=single,
@@ -49,46 +63,106 @@
            {λ}{{$\lambda$}}1
 }
 
+% --- Encabezado APA: número de página arriba a la derecha -------------
+\usepackage{fancyhdr}
+\setlength{\headheight}{14.5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% --- Encabezados APA numerados ----------------------------------------
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\normalsize\bfseries\centering}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{12pt}{6pt}
+
+% Sangría APA
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+
 % --- Bibliografía APA -------------------------------------------------
 \usepackage[style=apa,backend=biber]{biblatex}
 \addbibresource{referencias.bib}
 
 % --- Enlaces ----------------------------------------------------------
-% apa7 ya carga hyperref; solo se ajusta su configuración
-\hypersetup{hidelinks}
-
-% apa7 deja la etiqueta de notas en inglés
-\AtBeginDocument{\def\notelabel{Nota}}
+\usepackage[hidelinks]{hyperref}
 
 % --- Números generados por el código (tables/numeros.tex) ------------
 % Cada \macro de este archivo la escribe liga1.export.guardar_numero().
 \IfFileExists{../tables/numeros.tex}{\input{../tables/numeros.tex}}{}
 
-% Marca visible para lo que aún falta completar
-\newcommand{\pendiente}[1]{\textcolor{red}{[Pendiente: #1]}}
-
 % Notación
 \newcommand{\lamL}{\lambda_L}
 \newcommand{\lamV}{\lambda_V}
 \newcommand{\Pois}{\operatorname{Poisson}}
-\newcommand{\Bin}{\operatorname{Binomial}}
-
-% --- Portada (modo estudiante APA 7) ----------------------------------
-\title{¿Anota más el local? La ventaja de local en la Liga~1 peruana bajo un modelo Poisson}
-\shorttitle{Ventaja de local en la Liga 1}
-
-\authorsnames{Danilo David Estrella Guerra (20220763), Jose Enmanuel Vargas Cespedes (20191317)}
-\authorsaffiliations{Universidad Nacional Agraria La Molina}
-\course{Inferencia Estadística (EP-4041)}
-\professor{Prof.\ Bullón}
-\duedate{1 de diciembre de 2026}
-
-\abstract{Se estudió la ventaja de local en la Liga~1 peruana modelando los goles por partido del local y del visitante como variables Poisson. Con \nPartidos{} partidos de fase regular de las temporadas 2024 y 2025, descargados de TheSportsDB, se verificaron los supuestos del modelo (índice de dispersión, bondad de ajuste, independencia y estabilidad entre temporadas) y se estimaron las tasas por máxima verosimilitud: \lambdaLocal{} goles por partido para el local y \lambdaVisitante{} para el visitante. La prueba binomial condicional exacta rechazó la igualdad de tasas a favor del local (\pBinom), resultado que confirmaron la prueba de razón de verosimilitud y una prueba pareada que no supone independencia dentro del partido. El local anota entre \icDifLI{} y \icDifLS{} goles más por partido (intervalo de confianza al 95\%), y su tasa equivale a entre \icRazonLI{} y \icRazonLS{} veces la del visitante. El análisis de potencia mostró que una ventaja de 0.3 goles es detectable con un solo torneo. Como extensión se comparó la ventaja en estadios por encima y por debajo de \umbralAltura{} m s.\,n.\,m.; no se encontró evidencia de que sea mayor en altura, y la diferencia aparente en sentido contrario desaparece al excluir a los tres clubes limeños de mayor rendimiento.}
-\keywords{distribución Poisson, máxima verosimilitud, prueba binomial condicional, ventaja de local, fútbol peruano}
+\newcommand{\Bin}{\operatorname{Bin}}
+\newcommand{\E}{\operatorname{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\iid}{\overset{\text{iid}}{\sim}}
 
 \begin{document}
-\maketitle
 
+% =====================================================================
+% CARÁTULA
+% =====================================================================
+\begin{titlepage}
+    \centering
+    \setstretch{1.15}
+    \vspace*{0.5cm}
+
+    \includegraphics[width=0.26\textwidth]{logo_unalm.png}\\[0.8cm]
+
+    {\Large \textbf{UNIVERSIDAD NACIONAL AGRARIA LA MOLINA}}\\[0.3cm]
+    {\large FACULTAD DE ECONOMÍA Y PLANIFICACIÓN}\\[0.15cm]
+    {\large DEPARTAMENTO ACADÉMICO DE ESTADÍSTICA E INFORMÁTICA}
+
+    \vfill
+
+    {\LARGE \textbf{VENTAJA DE LOCAL EN LA LIGA 1 PERUANA:}}\\[0.3cm]
+    {\Large \textbf{INFERENCIA SOBRE TASAS DE GOLES BAJO UN MODELO POISSON}}
+
+    \vfill
+
+    {\large \textbf{Autores:}}\\[0.3cm]
+    {\large Danilo Estrella (20220763)}\\[0.15cm]
+    {\large José Vargas (20191317)}
+
+    \vfill
+
+    {\large \textbf{Curso:} Inferencia Estadística}\\[0.2cm]
+    {\large \textbf{Profesora:} Luz Jeanet Bullon Camarena}
+
+    \vfill
+
+    {\large La Molina, Perú}\\[0.15cm]
+    {\large 2026}
+\end{titlepage}
+
+% =====================================================================
+% RESUMEN
+% =====================================================================
+\newpage
+\begin{center}
+    \textbf{Resumen}
+\end{center}
+
+\noindent \input{secciones/00_resumen}
+
+% =====================================================================
+% ÍNDICE
+% =====================================================================
+\newpage
+{\setstretch{1.0}\renewcommand{\contentsname}{Índice}\tableofcontents}
+\newpage
+
+% =====================================================================
+% CUERPO
+% =====================================================================
 \input{secciones/01_problema}
 \input{secciones/02_poblacion_muestra}
 \input{secciones/03_exploratorio}
@@ -98,9 +172,16 @@
 \input{secciones/07_codigo}
 \input{secciones/08_interpretacion}
 
-\printbibliography
+\newpage
+\printbibliography[heading=bibintoc, title={Referencias}]
 
+% =====================================================================
+% APÉNDICES
+% =====================================================================
+\newpage
 \appendix
+\renewcommand{\thetable}{\thesection\arabic{table}}
+\setcounter{table}{0}
 \input{secciones/anexo_tablas}
 \input{secciones/anexo_codigo}
 

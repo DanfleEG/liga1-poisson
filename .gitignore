@@ -28,3 +28,6 @@ informe/build/
 !informe/main.pdf
 !figures/*.pdf
 *.egg-info/
+
+# Material de referencia de otro trabajo (no se versiona)
+ejemplo-formato-tex-pdf/
