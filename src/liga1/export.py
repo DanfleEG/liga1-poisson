@@ -17,6 +17,12 @@ from liga1.config import FIGURES, TABLES
 
 NUMEROS_TEX = TABLES / "numeros.tex"
 
+# Paleta categórica (orden fijo) y tintas de texto
+AZUL = "#2a78d6"      # serie 1: observado / local
+NARANJA = "#eb6834"   # serie 2: esperado Poisson / visitante
+AQUA = "#1baf7a"      # serie 3
+GRIS = "#52514e"      # texto secundario, ejes
+
 
 def estilo_figuras() -> None:
     """Estilo común y sobrio para todas las figuras."""
@@ -30,7 +36,13 @@ def estilo_figuras() -> None:
             "axes.spines.top": False,
             "axes.spines.right": False,
             "axes.grid": True,
+            "axes.grid.axis": "y",
             "grid.alpha": 0.3,
+            "axes.edgecolor": GRIS,
+            "axes.labelcolor": "#0b0b0b",
+            "xtick.color": GRIS,
+            "ytick.color": GRIS,
+            "legend.frameon": False,
             "axes.formatter.use_locale": False,
         }
     )
@@ -59,7 +71,7 @@ def guardar_tabla(
     ponen en el .tex del informe para respetar el formato APA.
     """
     TABLES.mkdir(parents=True, exist_ok=True)
-    estilo = df.style.format(precision=decimales, decimal=".", thousands="")
+    estilo = df.style.format(precision=decimales, decimal=".", thousands="", na_rep="")
     if not index:
         estilo = estilo.hide(axis="index")
     tex = estilo.to_latex(

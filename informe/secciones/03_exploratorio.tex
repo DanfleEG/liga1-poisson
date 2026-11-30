@@ -1,35 +1,59 @@
 % 3. Análisis exploratorio y verificación de supuestos
 \section{Análisis exploratorio y verificación de supuestos}
+\label{sec:exploratorio}
 
-\subsection{Distribución de los goles}
+\subsection{Descripción de los goles}
 
-\pendiente{tabla de frecuencias y figura de goles observados frente a los esperados por la Poisson; notebook 02}
+En los \nPartidos{} partidos el local anotó en promedio \mediaLocal{} goles y el visitante \mediaVisitante{} (Tabla~\ref{tab:descriptivos}). El local ganó el \pctGanaLocal\% de los partidos, el \pctEmpate\% terminó empatado y el visitante ganó el \pctGanaVisitante\%. El valor más extremo es la victoria de Sporting Cristal por 12 a 0 como visitante ante Unión Comercio en el Clausura 2024, resultado que se confirmó con una segunda fuente y que se conserva en la muestra.
 
-% Ejemplo de inclusión (descomentar cuando exista la figura):
-% \begin{figure}[htbp]
-%   \caption{Goles por partido observados y esperados bajo el modelo Poisson}
-%   \label{fig:frecuencias}
-%   \includegraphics[width=\linewidth]{frecuencias_goles.pdf}
-%   \figurenote{Elaboración propia con datos de TheSportsDB.}
-% \end{figure}
+\begin{table}[htbp]
+  \caption{Estadísticos descriptivos de los goles por partido}
+  \label{tab:descriptivos}
+  \centering
+  \input{../tables/tab_descriptivos.tex}
+  \tablenote{Varianza muestral con denominador $n-1$. El cociente entre varianza y media vale 1 bajo el modelo Poisson y no se aplica a la diferencia, que puede ser negativa.}
+\end{table}
 
-\subsection{Media frente a varianza}
+La Figura~\ref{fig:frecuencias} compara las frecuencias observadas con las esperadas bajo una Poisson con $\lambda$ igual a la media muestral. En el local el ajuste es muy cercano en todas las categorías. En el visitante hay algo más de partidos con cero y dos goles, y menos con uno y tres, de lo que predice el modelo.
 
-En la distribución Poisson la media y la varianza coinciden. Para detectar sobredispersión se usa el índice de dispersión
+\begin{figure}[htbp]
+  \caption{Goles anotados por el local y el visitante: frecuencias observadas y esperadas bajo el modelo Poisson}
+  \label{fig:frecuencias}
+  \centering
+  \includegraphics[width=\linewidth]{frecuencias_goles.pdf}
+  \figurenote{Las frecuencias esperadas son $n \cdot P(X = k)$ con $\hat\lambda = \bar X$. La última categoría acumula cinco o más goles. Elaboración propia con datos de TheSportsDB.}
+\end{figure}
+
+\subsection{Media frente a varianza y bondad de ajuste}
+
+En la distribución Poisson la media y la varianza coinciden. Para detectar sobredispersión (varianza mayor que la media) se usa el índice de dispersión
 \begin{equation}
-  D = \frac{\sum_{i=1}^{n} (X_i - \bar X)^2}{\bar X} \ \overset{a}{\sim}\ \chi^2_{n-1}.
+  D = \frac{\sum_{i=1}^{n} (X_i - \bar X)^2}{\bar X} \ \overset{a}{\sim}\ \chi^2_{n-1},
 \end{equation}
+con una prueba bilateral. Además se aplicó la prueba ji cuadrado de bondad de ajuste, agrupando la cola superior hasta que todas las frecuencias esperadas fueran al menos 5; como $\lambda$ se estima con los datos, los grados de libertad son el número de categorías menos dos.
 
-\pendiente{resultados del índice de dispersión}
+\begin{table}[htbp]
+  \caption{Pruebas del supuesto Poisson: índice de dispersión y bondad de ajuste}
+  \label{tab:supuestos}
+  \centering
+  \input{../tables/tab_supuestos.tex}
+  \tablenote{Las tres primeras columnas numéricas corresponden al índice de dispersión $D$ y las tres últimas a la prueba ji cuadrado de bondad de ajuste.}
+\end{table}
 
-\subsection{Bondad de ajuste}
-
-\pendiente{prueba ji cuadrado de bondad de ajuste, con colas agrupadas para que las frecuencias esperadas sean al menos 5}
+Para los goles del local no hay evidencia contra el modelo: el cociente entre varianza y media es \cocienteVarMediaLocal{}, el índice de dispersión no es significativo ($p = \dispLocalP$) y la bondad de ajuste tampoco ($p = \gofLocalP$). Para el visitante la bondad de ajuste no se rechaza ($p = \gofVisitanteP$), pero el índice de dispersión sí ($D = \dispVisitante$, $p = \dispVisitanteP$). Este rechazo se debe casi por completo al 12 a 0: sin ese partido la varianza baja a \varVisitanteSinAtipico{}, muy cerca de la media (\mediaVisitanteSinAtipico{}), y el índice deja de ser significativo ($p = \dispVisitanteSinAtipicoP$). Se concluye que el modelo Poisson describe bien ambas variables, con una observación atípica en el visitante cuya influencia se examina en la sección \textit{\nameref{sec:pruebas}}.
 
 \subsection{Independencia entre los goles del local y del visitante}
 
-\pendiente{correlación y tabla de contingencia entre $X_i$ e $Y_i$}
+La prueba principal supone que, dentro de un mismo partido, los goles del local y del visitante son independientes. La correlación de Pearson es $r = \corrPearson$ ($p = \corrPearsonP$) y la de Spearman, $\rho_s = \corrSpearman$ ($p = \corrSpearmanP$). La prueba ji cuadrado de independencia sobre la tabla de contingencia, con los goles agrupados en 0, 1, 2 y 3 o más, da $\chi^2_{\chiIndepGl} = \chiIndep$ ($p = \chiIndepP$). No hay evidencia de dependencia; la leve correlación negativa es coherente con lo descrito por \textcite{dixon1997}, y por eso la sección \textit{\nameref{sec:pruebas}} incluye una prueba pareada que no requiere este supuesto.
 
-\subsection{Estabilidad de los parámetros}
+\subsection{Estabilidad de las tasas}
 
-\pendiente{comparación 2024 frente a 2025 y Apertura frente a Clausura}
+Para juntar las dos temporadas y los dos torneos, las tasas no deberían diferir entre ellos. Se compararon con la prueba condicional exacta para dos tasas Poisson: si $T_1 \sim \Pois(n_1\lambda_1)$ y $T_2 \sim \Pois(n_2\lambda_2)$ son independientes, bajo $H_0: \lambda_1 = \lambda_2$ se cumple $T_1 \mid T_1 + T_2 \sim \Bin\!\left(T_1 + T_2,\ n_1/(n_1+n_2)\right)$. Ninguna comparación resulta significativa (Tabla~\ref{tab:estabilidad}), por lo que se trabaja con la muestra combinada.
+
+\begin{table}[htbp]
+  \caption{Comparación de las tasas de goles entre temporadas y entre torneos}
+  \label{tab:estabilidad}
+  \centering
+  \input{../tables/tab_estabilidad.tex}
+  \tablenote{La tasa A corresponde al primer grupo de la comparación y la tasa B al segundo. Valor $p$ bilateral de la prueba binomial condicional exacta.}
+\end{table}
