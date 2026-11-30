@@ -1,0 +1,36 @@
+% 5. Intervalo de confianza y prueba de hipótesis pertinente
+\section{Intervalos de confianza y pruebas de hipótesis}
+
+\subsection{Intervalos de confianza para cada tasa}
+
+Con $T = \sum X_i$, el intervalo exacto al $100(1-\alpha)\%$ basado en la distribución ji cuadrado es
+\begin{equation}
+  \left[ \frac{\chi^2_{\alpha/2,\,2T}}{2n},\ \frac{\chi^2_{1-\alpha/2,\,2T+2}}{2n} \right],
+\end{equation}
+donde $\chi^2_{q,\,\nu}$ es el cuantil $q$ de una ji cuadrado con $\nu$ grados de libertad. El intervalo de Wald, basado en el teorema del límite central, es $\bar X \pm z_{1-\alpha/2} \sqrt{\bar X / n}$.
+
+\pendiente{tabla comparativa de intervalos exacto y de Wald; notebook 04}
+
+\subsection{Prueba principal: binomial condicional}
+
+Si $X_i$ e $Y_i$ son Poisson independientes, con $T_L = \sum X_i$, $T_V = \sum Y_i$ y $N = T_L + T_V$, se cumple
+\begin{equation}
+  T_L \mid N \sim \Bin\!\left(N,\ p\right), \qquad p = \frac{\lamL}{\lamL + \lamV}.
+\end{equation}
+Así, $H_0: \lamL = \lamV$ equivale a $H_0: p = 1/2$, y se aplica la prueba binomial exacta. El intervalo para la razón $\lamL/\lamV = p/(1-p)$ se obtiene transformando el intervalo de $p$.
+
+\pendiente{resultado de la prueba binomial e intervalo para la razón}
+
+\subsection{Prueba de razón de verosimilitud}
+
+\pendiente{estadístico $-2 \log \Lambda$ y su comparación con $\chi^2_1$}
+
+\subsection{Prueba pareada como chequeo de robustez}
+
+Con $D_i = X_i - Y_i$, el intervalo para $\lamL - \lamV$ es $\bar D \pm z_{1-\alpha/2}\, S_D / \sqrt{n}$, que no requiere independencia entre los goles de un mismo partido.
+
+\pendiente{resultado de la prueba pareada}
+
+\subsection{Extensión: el efecto de la altura}
+
+\pendiente{estimaciones y comparación de la razón $\lamL/\lamV$ entre locales en altura y en llano; notebook 06}

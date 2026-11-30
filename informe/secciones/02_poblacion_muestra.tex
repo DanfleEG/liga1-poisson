@@ -1,0 +1,20 @@
+% 2. Definición de población, muestra y parámetro de interés
+\section{Población, muestra y parámetros}
+
+\subsection{Población y muestra}
+
+La población de interés es el conjunto de partidos de la Liga~1 disputados bajo las condiciones actuales del torneo, entendida como el proceso que genera los goles y no como una lista finita de encuentros. La muestra está formada por los partidos de fase regular (Apertura y Clausura) de las temporadas 2024 y 2025, sin incluir partidos de definición ni finales.
+
+\pendiente{fuente (FootyStats), fecha de descarga, número de partidos por temporada y criterios de limpieza; todo desde el notebook 01}
+
+\subsection{Variables y modelo}
+
+Para el partido $i = 1, \dots, n$ se definen $X_i$, los goles del equipo local, y $Y_i$, los goles del visitante. Se asume que
+\begin{equation}
+  X_i \sim \Pois(\lamL), \qquad Y_i \sim \Pois(\lamV),
+\end{equation}
+con observaciones independientes entre partidos.
+
+\subsection{Parámetros de interés}
+
+Los parámetros de interés son $\lamL$, $\lamV$, la diferencia $\lamL - \lamV$ (goles adicionales por partido a favor del local) y la razón $\lamL/\lamV$.

@@ -1,0 +1,30 @@
+# Entorno
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# LaTeX: archivos intermedios (solo se versiona el PDF final informe/main.pdf)
+informe/build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.ttt
+*.fff
+*.pdf
+!informe/main.pdf
+!figures/*.pdf
+*.egg-info/

@@ -1,0 +1,35 @@
+% 3. Análisis exploratorio y verificación de supuestos
+\section{Análisis exploratorio y verificación de supuestos}
+
+\subsection{Distribución de los goles}
+
+\pendiente{tabla de frecuencias y figura de goles observados frente a los esperados por la Poisson; notebook 02}
+
+% Ejemplo de inclusión (descomentar cuando exista la figura):
+% \begin{figure}[htbp]
+%   \caption{Goles por partido observados y esperados bajo el modelo Poisson}
+%   \label{fig:frecuencias}
+%   \includegraphics[width=\linewidth]{frecuencias_goles.pdf}
+%   \figurenote{Elaboración propia con datos de FootyStats.}
+% \end{figure}
+
+\subsection{Media frente a varianza}
+
+En la distribución Poisson la media y la varianza coinciden. Para detectar sobredispersión se usa el índice de dispersión
+\begin{equation}
+  D = \frac{\sum_{i=1}^{n} (X_i - \bar X)^2}{\bar X} \ \overset{a}{\sim}\ \chi^2_{n-1}.
+\end{equation}
+
+\pendiente{resultados del índice de dispersión}
+
+\subsection{Bondad de ajuste}
+
+\pendiente{prueba ji cuadrado de bondad de ajuste, con colas agrupadas para que las frecuencias esperadas sean al menos 5}
+
+\subsection{Independencia entre los goles del local y del visitante}
+
+\pendiente{correlación y tabla de contingencia entre $X_i$ e $Y_i$}
+
+\subsection{Estabilidad de los parámetros}
+
+\pendiente{comparación 2024 frente a 2025 y Apertura frente a Clausura}

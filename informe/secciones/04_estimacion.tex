@@ -1,0 +1,24 @@
+% 4. Estimación puntual por máxima verosimilitud o momentos
+\section{Estimación puntual}
+
+\subsection{Estimador de máxima verosimilitud}
+
+Para una muestra $X_1, \dots, X_n$ de una $\Pois(\lambda)$, la función de verosimilitud es
+\begin{equation}
+  L(\lambda) = \prod_{i=1}^{n} \frac{e^{-\lambda} \lambda^{x_i}}{x_i!}
+  = \frac{e^{-n\lambda} \lambda^{\sum x_i}}{\prod x_i!},
+\end{equation}
+y su logaritmo es $\ell(\lambda) = -n\lambda + \left(\sum x_i\right) \log \lambda - \sum \log x_i!$. Al igualar a cero la derivada,
+\begin{equation}
+  \ell'(\lambda) = -n + \frac{\sum x_i}{\lambda} = 0
+  \quad \Longrightarrow \quad \hat\lambda = \bar X,
+\end{equation}
+y como $\ell''(\lambda) = -\sum x_i / \lambda^2 < 0$, se trata de un máximo. El método de momentos da el mismo estimador, pues $E(X) = \lambda$.
+
+\subsection{Propiedades del estimador}
+
+\pendiente{familia exponencial, suficiencia de $T = \sum X_i$, insesgadez, información de Fisher $I(\lambda) = 1/\lambda$, cota de Cramér-Rao $\lambda/n$, eficiencia y consistencia; notebook 03}
+
+\subsection{Estimaciones}
+
+\pendiente{tabla con $\hat\lamL$, $\hat\lamV$ y sus errores estándar}

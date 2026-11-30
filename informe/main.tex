@@ -1,0 +1,98 @@
+% =====================================================================
+% Informe del trabajo final de Inferencia Estadística (EP-4041), UNALM
+% Estilo APA 7 (clase apa7, modo estudiante) en español
+% Compilar desde la raíz del repo con:  make informe
+% =====================================================================
+\documentclass[stu,a4paper,12pt,floatsintext,donotrepeattitle]{apa7}
+
+% --- Idioma y codificación -------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla,es-nodecimaldot]{babel}
+\usepackage{csquotes}
+
+% --- Tipografía y matemáticas -----------------------------------------
+\usepackage{newtxtext,newtxmath}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={.}, group-separator={\,}}
+
+% --- Tablas, figuras y código -----------------------------------------
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{graphicx}
+\graphicspath{{../figures/}}
+\usepackage{xcolor}
+\usepackage{listings}
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  columns=fullflexible,
+  frame=single,
+  rulecolor=\color{black!30},
+  numbers=left,
+  numberstyle=\tiny\color{black!50},
+  keywordstyle=\color{blue!60!black},
+  commentstyle=\color{black!55}\itshape,
+  stringstyle=\color{green!40!black},
+  showstringspaces=false,
+  inputencoding=utf8,
+  extendedchars=true,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1
+           {ñ}{{\~n}}1 {Ñ}{{\~N}}1 {ü}{{\"u}}1 {¿}{{?`}}1 {¡}{{!`}}1
+           {λ}{{$\lambda$}}1
+}
+
+% --- Bibliografía APA -------------------------------------------------
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{referencias.bib}
+
+% --- Enlaces ----------------------------------------------------------
+% apa7 ya carga hyperref; solo se ajusta su configuración
+\hypersetup{hidelinks}
+
+% --- Números generados por el código (tables/numeros.tex) ------------
+% Cada \macro de este archivo la escribe liga1.export.guardar_numero().
+\IfFileExists{../tables/numeros.tex}{\input{../tables/numeros.tex}}{}
+
+% Marca visible para lo que aún falta completar
+\newcommand{\pendiente}[1]{\textcolor{red}{[Pendiente: #1]}}
+
+% Notación
+\newcommand{\lamL}{\lambda_L}
+\newcommand{\lamV}{\lambda_V}
+\newcommand{\Pois}{\operatorname{Poisson}}
+\newcommand{\Bin}{\operatorname{Binomial}}
+
+% --- Portada (modo estudiante APA 7) ----------------------------------
+\title{¿Anota más el local? La ventaja de local en la Liga~1 peruana bajo un modelo Poisson}
+\shorttitle{Ventaja de local en la Liga 1}
+
+\authorsnames{Danilo David Estrella Guerra (20220763), Jose Enmanuel Vargas Cespedes (20191317)}
+\authorsaffiliations{Universidad Nacional Agraria La Molina}
+\course{Inferencia Estadística (EP-4041)}
+\professor{Prof.\ Bullón}
+\duedate{1 de diciembre de 2026}
+
+\abstract{\pendiente{resumen de 150 a 250 palabras, se redacta al final con los resultados del código}}
+\keywords{distribución Poisson, máxima verosimilitud, prueba binomial condicional, ventaja de local, fútbol peruano}
+
+\begin{document}
+\maketitle
+
+\input{secciones/01_problema}
+\input{secciones/02_poblacion_muestra}
+\input{secciones/03_exploratorio}
+\input{secciones/04_estimacion}
+\input{secciones/05_intervalos_pruebas}
+\input{secciones/06_potencia}
+\input{secciones/07_codigo}
+\input{secciones/08_interpretacion}
+
+\printbibliography
+
+\appendix
+\input{secciones/anexo_codigo}
+
+\end{document}
